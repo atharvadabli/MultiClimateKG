@@ -649,9 +649,13 @@ def synthesize(spec: QuerySpec, paths: list[dict[str, Any]], ranked: list[dict[s
         if item.kind == "spatial_guidance" and item.support_query_facet_ids and not any(spatial_report(corpus.claims[c], corpus)["allowed"] for c in item.support_claim_ids): okay = False
         if okay: valid.append(item)
         else: warnings.append("UNSUPPORTED_SYNTHESIS_ITEM")
+    limitation_only = [item for item in valid if item.kind == "limitation"]
     if not any(x.kind in scientific for x in valid):
-        warnings.append("FINAL_GROUNDING_VALIDATION_FAILED")
-        return "Retrieved evidence could not support a grounded answer to this question.", {"items": [], "limitations": [item.model_dump() for item in output.conditions_and_limitations]}, warnings
+        if limitation_only:
+            warnings.append("ANSWER_LIMITATION_ONLY")
+        else:
+            warnings.append("FINAL_GROUNDING_VALIDATION_FAILED")
+            return "Retrieved evidence could not support a grounded answer to this question.", {"items": [], "limitations": [item.model_dump() for item in output.conditions_and_limitations]}, warnings
     rendered_items = []
     provenance = {}
     for item in valid:
@@ -663,7 +667,12 @@ def synthesize(spec: QuerySpec, paths: list[dict[str, Any]], ranked: list[dict[s
             citation = f"{paper.title} ({paper.year or 'n.d.'}), pp. {','.join(map(str, pages))}, Claim {claim_id}"
             citations.append(citation)
             provenance[claim_id] = {"paper_id": paper.id, "title": paper.title, "doi": paper.doi, "source_block_ids": claim.evidence_block_ids, "pages": pages}
-        rendered_items.append(f"{item.text} [{'; '.join(citations)}]")
+        if citations:
+            rendered_items.append(f"{item.text} [{'; '.join(citations)}]")
+        elif item.support_query_facet_ids:
+            rendered_items.append(f"{item.text} [User-stated conditions: {', '.join(item.support_query_facet_ids)}]")
+        else:
+            rendered_items.append(item.text)
     return "\n\n".join(rendered_items), {"items": [x.model_dump() for x in valid], "provenance": provenance}, warnings
 
 
@@ -713,3 +722,4 @@ def run_query(
     (artifact_dir / "answer.md").write_text(answer, encoding="utf-8")
     stage("artifacts_written", {"query_report": str(artifact_dir / "query_report.json"), "answer": str(artifact_dir / "answer.md")})
     return report
+

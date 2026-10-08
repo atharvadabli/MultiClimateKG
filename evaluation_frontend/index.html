@@ -1,0 +1,60 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ClimateKG Evaluation Comparator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">ClimateKG regional evaluation</p>
+      <h1>Response Comparator</h1>
+    </div>
+    <div class="run-meta" id="runMeta"></div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="panel compact">
+        <h2>Categories</h2>
+        <div id="categoryTabs" class="tabs"></div>
+      </div>
+      <div class="panel compact">
+        <h2>Winner Board</h2>
+        <div id="winnerBoard" class="winner-board"></div>
+      </div>
+      <div class="panel compact">
+        <h2>Scoring</h2>
+        <p class="muted">Score each region response from 0 to 2. Totals are saved locally in this browser.</p>
+        <button id="resetScores" class="danger">Reset scores</button>
+      </div>
+    </aside>
+
+    <section class="content">
+      <div class="toolbar">
+        <label>
+          Variant
+          <select id="variantSelect">
+            <option value="with_data">With data</option>
+            <option value="without_data">Without data</option>
+            <option value="both">Both side by side</option>
+          </select>
+        </label>
+        <label>
+          Search answers
+          <input id="searchInput" type="search" placeholder="claim, runoff, heat, rainfall..." />
+        </label>
+      </div>
+      <div id="comparisonRoot"></div>
+    </section>
+  </main>
+
+  <template id="metricTemplate">
+    <span class="metric"><strong></strong><em></em></span>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
