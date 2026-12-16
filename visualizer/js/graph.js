@@ -113,6 +113,71 @@ export function contextGraph(data) {
   return { nodes: contexts, edges, width: Math.max(1040, (columns.size + 1) * 310), height, count: contexts.length };
 }
 
+export function communityGraph(data) {
+  const groups = [
+    ["context", data.contexts], ["facet", data.facets], ["transition", data.transitions],
+    ["claim", data.claims], ["state", data.states], ["source_block", data.source_blocks],
+  ];
+  const nodes = [];
+  const lookup = new Map();
+  groups.forEach(([type, objects]) => objects.forEach((object) => {
+    const node = {
+      key: object.id, ref: object.id, type, object,
+      label: object.label || object.notion || object.description || object.text || object.statement || object.title || (object.concept && object.state ? `${object.concept} · ${object.state}` : object.id),
+      degree: 0,
+    };
+    nodes.push(node); lookup.set(object.id, node);
+  }));
+  const edges = [];
+  const link = (fromId, toId, type, ref, label) => {
+    const from = lookup.get(fromId); const to = lookup.get(toId);
+    if (!from || !to || from === to) return;
+    const key = `${from.key}:${type}:${to.key}:${ref || ""}`;
+    if (edges.some((edge) => edge.key === key)) return;
+    edges.push({ key, from, to, type, ref: ref || from.key, label: label || type });
+    from.degree += 1; to.degree += 1;
+  };
+  data.contexts.forEach((item) => item.parent_ids.forEach((id) => link(id, item.id, "parent", item.id, "parent context")));
+  data.facets.forEach((item) => link(item.context_id, item.id, "facet", item.id, "context has facet"));
+  data.transitions.forEach((item) => { link(item.from_context_id, item.id, "transition", item.id, item.label); link(item.id, item.to_context_id, "transition", item.id, item.label); });
+  data.claims.forEach((item) => {
+    link(item.scope_id, item.id, "scope", item.id, "claim scope");
+    item.conditioning_facet_ids.forEach((id) => link(id, item.id, "conditions", item.id, "conditioning facet"));
+    item.evidence_block_ids.forEach((id) => link(item.id, id, "evidence", item.id, "supporting SourceBlock"));
+    const stateId = (endpoint) => data.states.find((state) => state.concept.toLowerCase() === endpoint.concept.toLowerCase() && state.state.toLowerCase() === endpoint.state.toLowerCase())?.id;
+    const source = stateId(item.from); const target = stateId(item.to);
+    if (source) link(source, item.id, item.relation || "claim", item.id, "claim source state");
+    if (target) link(item.id, target, item.relation || "claim", item.id, "claim target state");
+  });
+
+  // Stable connected components give the user a useful community overview.
+  // The graph and inspector contract is ready for a Leiden assignment later.
+  const adjacent = new Map(nodes.map((node) => [node.key, []]));
+  edges.forEach((edge) => { adjacent.get(edge.from.key).push(edge.to); adjacent.get(edge.to.key).push(edge.from); });
+  const components = []; const seen = new Set();
+  nodes.forEach((node) => {
+    if (seen.has(node.key)) return;
+    const component = []; const queue = [node]; seen.add(node.key);
+    while (queue.length) { const current = queue.shift(); component.push(current); adjacent.get(current.key).forEach((next) => { if (!seen.has(next.key)) { seen.add(next.key); queue.push(next); } }); }
+    components.push(component);
+  });
+  components.sort((a, b) => b.length - a.length || a[0].key.localeCompare(b[0].key));
+  const columns = Math.max(1, Math.ceil(Math.sqrt(components.length)));
+  components.forEach((component, community) => {
+    const centerX = 180 + (community % columns) * 330;
+    const centerY = 150 + Math.floor(community / columns) * 270;
+    const orbit = component.length === 1 ? 0 : Math.min(105, 24 + component.length * 5);
+    component.forEach((node, index) => {
+      node.community = community;
+      const angle = index / Math.max(1, component.length) * Math.PI * 2;
+      node.x = centerX + Math.cos(angle) * orbit;
+      node.y = centerY + Math.sin(angle) * orbit * 0.72;
+      node.radius = Math.max(8, Math.min(26, 8 + Math.sqrt(node.degree) * 3));
+    });
+  });
+  return { nodes, edges, width: Math.max(980, columns * 330 + 180), height: Math.max(620, Math.ceil(components.length / columns) * 270 + 100), count: nodes.length, communities: components.length };
+}
+
 export function provenanceGraph(data, claimId) {
   const claim = data.claims.find((item) => item.id === claimId) || data.claims[0];
   if (!claim) return { nodes: [], edges: [], width: 1040, height: 620, count: 0 };
@@ -177,21 +242,26 @@ export class GraphRenderer {
       path.append(svgElement("title", {}, edge.label || edge.ref || edge.type));
       if (edge.ref) {
         path.classList.add("selectable");
-        path.addEventListener("click", () => this.onSelect(edge.ref));
+        path.addEventListener("click", () => this.onSelect(edge.ref, null, edge));
       }
       edgeLayer.append(path);
     });
     this.svg.append(edgeLayer);
     const nodeLayer = svgElement("g", { class: "node-layer" });
     model.nodes.forEach((node) => {
-      const group = svgElement("g", { class: `graph-node ${node.type}${(node.ref || node.key) === selectedRef ? " selected" : ""}`, transform: `translate(${node.x} ${node.y})`, tabindex: "0", role: "button" });
+      const communityClass = node.community === undefined ? "" : ` community-${node.community % 7}`;
+      const group = svgElement("g", { class: `graph-node ${node.type}${communityClass}${(node.ref || node.key) === selectedRef ? " selected" : ""}`, transform: `translate(${node.x} ${node.y})`, tabindex: "0", role: "button" });
       group.setAttribute("aria-label", `${node.type}: ${node.label}`);
       group.append(svgElement("title", {}, `${node.label}${node.ref ? ` (${node.ref})` : ""}`));
-      const width = node.type === "claim" ? 126 : 250;
-      const height = node.type === "claim" ? 52 : 64;
-      group.append(svgElement("rect", { x: -width / 2, y: -height / 2, width, height, rx: "5" }));
+      if (node.radius) group.append(svgElement("circle", { r: node.radius }));
+      else {
+        const width = node.type === "claim" ? 126 : 250;
+        const height = node.type === "claim" ? 52 : 64;
+        group.append(svgElement("rect", { x: -width / 2, y: -height / 2, width, height, rx: "5" }));
+      }
       group.append(svgElement("text", { x: "0", y: node.type === "claim" ? "-2" : "-7", "text-anchor": "middle" }, shorten(node.label, node.type === "claim" ? 18 : 34)));
-      if (node.type === "claim") group.append(svgElement("text", { x: "0", y: "16", "text-anchor": "middle", class: "node-subtitle" }, node.claim?.relation || "claim"));
+      if (node.radius) group.append(svgElement("text", { x: "0", y: "4", "text-anchor": "middle", class: "node-subtitle" }, `${node.type} · d${node.degree}`));
+      else if (node.type === "claim") group.append(svgElement("text", { x: "0", y: "16", "text-anchor": "middle", class: "node-subtitle" }, node.claim?.relation || "claim"));
       else group.append(svgElement("text", { x: "0", y: "14", "text-anchor": "middle", class: "node-subtitle" }, node.ref || node.type));
       group.addEventListener("click", () => this.onSelect(node.ref || node.key, node));
       group.addEventListener("keydown", (event) => { if (event.key === "Enter" || event.key === " ") this.onSelect(node.ref || node.key, node); });

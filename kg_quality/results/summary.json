@@ -1,0 +1,140 @@
+{
+  "as_of": 2026,
+  "window": 5,
+  "regions": {
+    "IN_AM_TROPICAL_MONSOON": {
+      "status": "no graph"
+    },
+    "IN_AW_TROPICAL_SAVANNA": {
+      "status": "no graph"
+    },
+    "IN_BSH_SEMI_ARID": {
+      "unique_states": 235,
+      "claims": 157,
+      "papers": 12,
+      "accuracy": {
+        "review_status": {
+          "pending": 153,
+          "supported": 3,
+          "unclear": 1
+        },
+        "pilot_support": {
+          "count": 3,
+          "denominator": 3,
+          "percent": 100.0
+        },
+        "resolvable": {
+          "count": 157,
+          "denominator": 157,
+          "percent": 100.0
+        }
+      },
+      "consistency": {
+        "count": 157,
+        "denominator": 157,
+        "percent": 100.0
+      },
+      "completeness": {
+        "count": 78,
+        "denominator": 83,
+        "percent": 93.98
+      },
+      "timeliness": {
+        "recent_stored_year_screen": {
+          "count": 2,
+          "denominator": 12,
+          "percent": 16.67
+        },
+        "spot_checked_conflicts": [
+          "P000011"
+        ],
+        "latest_literature_coverage": null
+      },
+      "redundancy": {
+        "count": 0,
+        "denominator": 157,
+        "percent": 0.0
+      }
+    },
+    "IN_BWH_HOT_DESERT": {
+      "status": "no graph"
+    },
+    "IN_CWA_HUMID_SUBTROPICAL": {
+      "unique_states": 221,
+      "claims": 168,
+      "papers": 12,
+      "accuracy": {
+        "review_status": {
+          "partial": 3,
+          "pending": 165
+        },
+        "pilot_support": {
+          "count": 0,
+          "denominator": 3,
+          "percent": 0.0
+        },
+        "resolvable": {
+          "count": 168,
+          "denominator": 168,
+          "percent": 100.0
+        }
+      },
+      "consistency": {
+        "count": 168,
+        "denominator": 168,
+        "percent": 100.0
+      },
+      "completeness": {
+        "count": 90,
+        "denominator": 91,
+        "percent": 98.9
+      },
+      "timeliness": {
+        "recent_stored_year_screen": {
+          "count": 1,
+          "denominator": 12,
+          "percent": 8.33
+        },
+        "spot_checked_conflicts": [
+          "P000002"
+        ],
+        "latest_literature_coverage": null
+      },
+      "redundancy": {
+        "count": 0,
+        "denominator": 168,
+        "percent": 0.0
+      }
+    },
+    "IN_CWB_CWC_HIGHLAND": {
+      "status": "no graph"
+    },
+    "IN_D_ET_HIGH_HIMALAYA": {
+      "status": "no graph"
+    }
+  },
+  "possible_shared_studies": {
+    "10.1016/j.gloplacha.2008.12.007": [
+      "IN_BSH_SEMI_ARID/P000005",
+      "IN_CWA_HUMID_SUBTROPICAL/P000005"
+    ],
+    "10.1029/2006gl026550": [
+      "IN_BSH_SEMI_ARID/P000006",
+      "IN_CWA_HUMID_SUBTROPICAL/P000006"
+    ],
+    "10.1029/2018jd029132": [
+      "IN_BSH_SEMI_ARID/P000007",
+      "IN_CWA_HUMID_SUBTROPICAL/P000007"
+    ],
+    "10.1175/jcli-d-17-0762.1": [
+      "IN_BSH_SEMI_ARID/P000009",
+      "IN_CWA_HUMID_SUBTROPICAL/P000008"
+    ],
+    "10.1029/2019gl083875": [
+      "IN_BSH_SEMI_ARID/P000010",
+      "IN_CWA_HUMID_SUBTROPICAL/P000009"
+    ]
+  },
+  "unique_pdf_files": 24,
+  "shared_files": {}
+}

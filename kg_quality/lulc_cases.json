@@ -1,0 +1,336 @@
+[
+  {
+    "region": "IN_CWA_HUMID_SUBTROPICAL",
+    "paper": "P000002",
+    "test": "accuracy_selected_effect",
+    "claims": [
+      "P000002_CL001"
+    ],
+    "reference_blocks": [
+      "P000002:S01:P0018"
+    ],
+    "decision": "match",
+    "expected": "model-estimated irrigation versus no irrigation in the Indo-Gangetic Plain. Mean land surface temperature fell by 2.07 °C in the simulation.",
+    "reason": "The Transition identifies the control and irrigation method. The Claim preserves the surface measure, mean, direction and size. It cannot quantify air cooling.",
+    "reviewer": "AI pilot, source and Claim comparison",
+    "fingerprint": "2b0c043da9277e804f70d35ffe3377e22591a8b2d016b5fc4cd65b8191c028af"
+  },
+  {
+    "region": "IN_CWA_HUMID_SUBTROPICAL",
+    "paper": "P000002",
+    "test": "accuracy_selected_effect",
+    "claims": [
+      "P000002_CL002"
+    ],
+    "reference_blocks": [
+      "P000002:S01:P0018"
+    ],
+    "decision": "match",
+    "expected": "census-based irrigation versus no irrigation in the Indo-Gangetic Plain. Mean land surface temperature fell by 0.42 °C in the simulation.",
+    "reason": "The Transition identifies the control and irrigation method. The Claim preserves the surface measure, mean, direction and size. It cannot quantify air cooling.",
+    "reviewer": "AI pilot, source and Claim comparison",
+    "fingerprint": "2b0c043da9277e804f70d35ffe3377e22591a8b2d016b5fc4cd65b8191c028af"
+  },
+  {
+    "region": "IN_CWA_HUMID_SUBTROPICAL",
+    "paper": "P000002",
+    "test": "accuracy_selected_effect",
+    "claims": [
+      "P000002_CL005"
+    ],
+    "reference_blocks": [
+      "P000002:S01:P0024"
+    ],
+    "decision": "match",
+    "expected": "Census-based irrigation versus control. Pre-monsoon 95th percentile of daily maximum temperature fell by less than 1 °C.",
+    "reason": "The description supplies the percentile and magnitude. T004 names the heat comparison. Do not substitute the prior studies cited in the same block.",
+    "reviewer": "AI pilot, source and Claim comparison",
+    "fingerprint": "2b0c043da9277e804f70d35ffe3377e22591a8b2d016b5fc4cd65b8191c028af"
+  },
+  {
+    "region": "IN_CWA_HUMID_SUBTROPICAL",
+    "paper": "P000002",
+    "test": "accuracy_selected_effect",
+    "claims": [
+      "P000002_CL006"
+    ],
+    "reference_blocks": [
+      "P000002:S01:P0024"
+    ],
+    "decision": "match",
+    "expected": "Census-based irrigation versus control. Pre-monsoon 95th percentile of daily wet-bulb temperature rose by 0.22 °C.",
+    "reason": "The description supplies the percentile and magnitude. T004 names the heat comparison. Do not substitute the prior studies cited in the same block.",
+    "reviewer": "AI pilot, source and Claim comparison",
+    "fingerprint": "2b0c043da9277e804f70d35ffe3377e22591a8b2d016b5fc4cd65b8191c028af"
+  },
+  {
+    "region": "IN_BSH_SEMI_ARID",
+    "paper": "P000003",
+    "test": "accuracy_selected_effect",
+    "claims": [
+      "P000003_CL009"
+    ],
+    "reference_blocks": [
+      "P000003:S13:P0113",
+      "P000003:S17:P0144"
+    ],
+    "decision": "match",
+    "expected": "March to May maximum air temperature trend in the Krishna Basin. Unirrigated +0.26 °C per decade. Irrigated trend not significant.",
+    "reason": "Associative station contrast retains significance and rate. A nonsignificant slope is not proof of zero change.",
+    "reviewer": "AI pilot, source and Claim comparison",
+    "fingerprint": "5cdbdb50160c1d0bad89661746e86564acc6803c56d04e52327bdf164a68989c"
+  },
+  {
+    "region": "IN_BSH_SEMI_ARID",
+    "paper": "P000003",
+    "test": "accuracy_selected_effect",
+    "claims": [
+      "P000003_CL010"
+    ],
+    "reference_blocks": [
+      "P000003:S13:P0113",
+      "P000003:S17:P0144"
+    ],
+    "decision": "match",
+    "expected": "Winter station comparison. Irrigated −0.19 and unirrigated +0.07 °C per decade.",
+    "reason": "The association and winter slopes match the text and table, including the time unit.",
+    "reviewer": "AI pilot, source and Claim comparison",
+    "fingerprint": "5cdbdb50160c1d0bad89661746e86564acc6803c56d04e52327bdf164a68989c"
+  },
+  {
+    "region": "IN_CWA_HUMID_SUBTROPICAL",
+    "paper": "P000001",
+    "test": "accuracy_selected_effect",
+    "claims": [
+      "P000001_CL001"
+    ],
+    "reference_blocks": [
+      "P000001:S07:P0053"
+    ],
+    "decision": "partial",
+    "expected": "Rabi peak maximum declined from 31.7 to 31.4 °C. This block alone cannot isolate the irrigation effect.",
+    "reason": "The numerical comparison matches. The Claim gives a causal interpretation beyond its cited passage.",
+    "reviewer": "AI pilot, source and Claim comparison",
+    "fingerprint": "ac708782457036a5882225f4b8b8d9a74e0159067dd4b578b7c8d506555c7500"
+  },
+  {
+    "region": "IN_CWA_HUMID_SUBTROPICAL",
+    "paper": "P000011",
+    "test": "consistency_paired_cases",
+    "claims": [
+      "P000011_CL001",
+      "P000011_CL006"
+    ],
+    "reference_blocks": [
+      "P000011:S05:P0016",
+      "P000011:S16:P0074",
+      "P000011:S16:P0075",
+      "P000011:S16:P0076"
+    ],
+    "decision": "distinguished",
+    "expected": "Kolkata model. Conversion to built-up land warmed the area. Irrigated cropland cooled most areas by less than 0.3 °C.",
+    "reason": "T001 and T002 start at C002 but point to C003 and C004. Their land changes differ, so opposite signs can coexist.",
+    "reviewer": "AI pilot, source and Claim comparison",
+    "fingerprint": "7a173b6f37984eef2152ccbbb099f4c26304acaeb2d5125287556c0e5a1fc430"
+  },
+  {
+    "region": "IN_BSH_SEMI_ARID",
+    "paper": "P000003",
+    "test": "consistency_paired_cases",
+    "claims": [
+      "P000003_CL009",
+      "P000003_CL010"
+    ],
+    "reference_blocks": [
+      "P000003:S13:P0113",
+      "P000003:S17:P0144"
+    ],
+    "decision": "distinguished",
+    "expected": "Station comparison in March–May versus December–February.",
+    "reason": "Both use T003. The descriptions distinguish the seasons and keep the nonsignificant spring trend separate from winter cooling. Check that retrieval retains them.",
+    "reviewer": "AI pilot, source and Claim comparison",
+    "fingerprint": "5cdbdb50160c1d0bad89661746e86564acc6803c56d04e52327bdf164a68989c"
+  },
+  {
+    "region": "IN_CWA_HUMID_SUBTROPICAL",
+    "paper": "P000010",
+    "test": "consistency_paired_cases",
+    "claims": [
+      "P000010_CL001",
+      "P000010_CL002"
+    ],
+    "reference_blocks": [
+      "P000010:S03:P0040",
+      "P000010:S03:P0042",
+      "P000010:S03:P0043"
+    ],
+    "decision": "needs_review",
+    "expected": "River interlinking scenario. Keep Odisha and Chhattisgarh declines separate from increases in Bihar, Jharkhand and eastern Uttar Pradesh. Keep means distinct from medians.",
+    "reason": "Same source State, C005 and no explicit conditioning IDs. Both descriptions use broad eastern labels. Resolve the receiving area and statistic from the paper before local use. Opposite signs alone are not an error.",
+    "reviewer": "AI pilot, source and Claim comparison",
+    "fingerprint": "5aa0e236addce704bb63d6163a7ccd4f514410f50697495f9afb6d73068aeae3"
+  },
+  {
+    "region": "IN_BSH_SEMI_ARID",
+    "paper": "P000003",
+    "test": "completeness_reference_findings",
+    "claims": [
+      "P000003_CL009"
+    ],
+    "reference_blocks": [
+      "P000003:S17:P0144"
+    ],
+    "decision": "represented",
+    "expected": "March–May irrigated nonsignificant maximum air temperature trend versus unirrigated stations.",
+    "reason": "The seasonal comparison and trend appear in this Claim with the cited table. This measures finding presence only.",
+    "reviewer": "AI pilot, source and Claim comparison",
+    "fingerprint": "5cdbdb50160c1d0bad89661746e86564acc6803c56d04e52327bdf164a68989c"
+  },
+  {
+    "region": "IN_BSH_SEMI_ARID",
+    "paper": "P000003",
+    "test": "completeness_reference_findings",
+    "claims": [
+      "P000003_CL010"
+    ],
+    "reference_blocks": [
+      "P000003:S17:P0144"
+    ],
+    "decision": "represented",
+    "expected": "December–February irrigated cooling maximum air temperature trend versus unirrigated stations.",
+    "reason": "The seasonal comparison and trend appear in this Claim with the cited table. This measures finding presence only.",
+    "reviewer": "AI pilot, source and Claim comparison",
+    "fingerprint": "5cdbdb50160c1d0bad89661746e86564acc6803c56d04e52327bdf164a68989c"
+  },
+  {
+    "region": "IN_BSH_SEMI_ARID",
+    "paper": "P000003",
+    "test": "completeness_reference_findings",
+    "claims": [
+      "P000003_CL011"
+    ],
+    "reference_blocks": [
+      "P000003:S17:P0144"
+    ],
+    "decision": "represented",
+    "expected": "June–August irrigated nonsignificant positive maximum air temperature trend versus unirrigated stations.",
+    "reason": "The seasonal comparison and trend appear in this Claim with the cited table. This measures finding presence only.",
+    "reviewer": "AI pilot, source and Claim comparison",
+    "fingerprint": "5cdbdb50160c1d0bad89661746e86564acc6803c56d04e52327bdf164a68989c"
+  },
+  {
+    "region": "IN_BSH_SEMI_ARID",
+    "paper": "P000003",
+    "test": "completeness_reference_findings",
+    "claims": [
+      "P000003_CL012"
+    ],
+    "reference_blocks": [
+      "P000003:S17:P0144"
+    ],
+    "decision": "represented",
+    "expected": "September–November irrigated nonsignificant positive maximum air temperature trend versus unirrigated stations.",
+    "reason": "The seasonal comparison and trend appear in this Claim with the cited table. This measures finding presence only.",
+    "reviewer": "AI pilot, source and Claim comparison",
+    "fingerprint": "5cdbdb50160c1d0bad89661746e86564acc6803c56d04e52327bdf164a68989c"
+  },
+  {
+    "region": "IN_CWA_HUMID_SUBTROPICAL",
+    "paper": "P000002",
+    "test": "completeness_reference_findings",
+    "claims": [
+      "P000002_CL008"
+    ],
+    "reference_blocks": [
+      "P000002:S01:P0029"
+    ],
+    "decision": "represented",
+    "expected": "Uttar Pradesh and Bihar. Satellite test for evapotranspiration and daytime land surface temperature was not significant.",
+    "reason": "CL008 records the test result. Avoid inferring absence of an effect from a nonsignificant result.",
+    "reviewer": "AI pilot, source and Claim comparison",
+    "fingerprint": "2b0c043da9277e804f70d35ffe3377e22591a8b2d016b5fc4cd65b8191c028af"
+  },
+  {
+    "region": "IN_CWA_HUMID_SUBTROPICAL",
+    "paper": "P000002",
+    "test": "completeness_reference_findings",
+    "claims": [],
+    "reference_blocks": [
+      "P000002:S01:P0029"
+    ],
+    "decision": "missing",
+    "expected": "Punjab and Haryana. The same test yielded a significant relationship.",
+    "reason": "Reviewed all eight Claims. No separate Claim captures this regional contrast. This records a test result, not a physical causal mechanism or a cooling magnitude.",
+    "reviewer": "AI pilot, source and Claim comparison",
+    "fingerprint": "2b0c043da9277e804f70d35ffe3377e22591a8b2d016b5fc4cd65b8191c028af"
+  },
+  {
+    "region": "IN_BSH_SEMI_ARID",
+    "paper": "P000003",
+    "test": "timeliness_phase_retention",
+    "claims": [
+      "P000003_CL013"
+    ],
+    "reference_blocks": [
+      "P000003:S00:P0004",
+      "P000003:S12:P0105"
+    ],
+    "decision": "period_visible",
+    "expected": "1960–1990, declining heat flux during irrigation expansion.",
+    "reason": "Both the date and phase appear in the Claim description. No current basin conditions supplied. Present-day transfer remains unassessed.",
+    "reviewer": "AI pilot, source and Claim comparison",
+    "fingerprint": "5cdbdb50160c1d0bad89661746e86564acc6803c56d04e52327bdf164a68989c"
+  },
+  {
+    "region": "IN_BSH_SEMI_ARID",
+    "paper": "P000003",
+    "test": "timeliness_phase_retention",
+    "claims": [
+      "P000003_CL008"
+    ],
+    "reference_blocks": [
+      "P000003:S00:P0004",
+      "P000003:S12:P0105"
+    ],
+    "decision": "period_visible",
+    "expected": "1990–2005, no significant irrigation trend after stabilization.",
+    "reason": "Both the date and phase appear in the Claim description. No current basin conditions supplied. Present-day transfer remains unassessed.",
+    "reviewer": "AI pilot, source and Claim comparison",
+    "fingerprint": "5cdbdb50160c1d0bad89661746e86564acc6803c56d04e52327bdf164a68989c"
+  },
+  {
+    "region": "IN_BSH_SEMI_ARID",
+    "paper": "P000003",
+    "test": "redundancy_effect_lineage",
+    "claims": [
+      "P000003_CL007",
+      "P000003_CL013"
+    ],
+    "reference_blocks": [
+      "P000003:S00:P0004",
+      "P000003:S12:P0105"
+    ],
+    "decision": "shared_estimate",
+    "expected": "One Krishna Basin estimate of irrigation-related sensible heat flux decline in 1960–1990, 3.4 to 5.0 W per square metre per decade.",
+    "reason": "Different scope IDs and relation labels, same passages and underlying estimate. Count it once for that estimate. Check causal strength separately. Retain both source records.",
+    "reviewer": "AI pilot, source and Claim comparison",
+    "fingerprint": "5cdbdb50160c1d0bad89661746e86564acc6803c56d04e52327bdf164a68989c"
+  },
+  {
+    "region": "IN_CWA_HUMID_SUBTROPICAL",
+    "paper": "P000002",
+    "test": "redundancy_effect_lineage",
+    "claims": [
+      "P000002_CL005",
+      "P000002_CL006"
+    ],
+    "reference_blocks": [
+      "P000002:S01:P0024"
+    ],
+    "decision": "different_outcomes",
+    "expected": "One experiment, two distinct heat outcomes.",
+    "reason": "Separate dry and moist heat results even with identical passages. These are not two independent studies.",
+    "reviewer": "AI pilot, source and Claim comparison",
+    "fingerprint": "2b0c043da9277e804f70d35ffe3377e22591a8b2d016b5fc4cd65b8191c028af"
+  }
+]

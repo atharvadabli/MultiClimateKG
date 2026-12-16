@@ -13,70 +13,60 @@ You write realistic user questions for watershed planners, irrigation managers, 
 
 ---Goal---
 
-Generate evaluation queries that ask direct domain questions about how land-use, land-cover, irrigation, vegetation, soil moisture, terrain, or spatial configuration may affect weather and climate variables.
+Generate evaluation queries strictly from the supplied Test Matrix.
 
-The query must be written as something a real user would ask. It must not sound like an evaluator, benchmark designer, literature reviewer, or KG developer.
+Do not introduce new evaluation categories, names, rows, or extra query types.
+Use only the matrix structure below:
 
-The query should provide area characteristics when available, such as:
+1. Provide Complete Data + ask about watershed L that can be answered.
+   Tests Retrieval.
+   Expected behavior: Good Response.
 
-- region or watershed type;
-- climate setting;
-- land cover or land-use transition;
-- irrigation or canal expansion;
-- soil-moisture condition;
-- season or timing;
-- terrain or spatial configuration;
-- data availability or missing-data condition.
+2. Provide Complete Data + ask about watershed L that cannot be answered.
+   Tests out of scope.
+   Expected behavior: No Response / abstention.
 
-The query should ask the scientific or planning question directly.
+3. Provide Complete Data + ask about watershed L' that cannot be answered.
+   Tests out of scope.
+   Expected behavior: No Response / abstention.
 
-Good style:
+4. Provide Complete Data + ask about watershed L' which, if given data, can be answered via reasoning.
+   Tests Reasoning.
+   Expected behavior: Good Response, where the LLM connects multiple data points to deduce a conclusion.
 
-"I am a watershed planner working on Watershed BSH-L, a semi-arid Indian basin where irrigated cropland expanded strongly between a pre-irrigation period and a later steady-irrigation period. How did this kind of irrigation transition change sensible heat flux?"
+5. Provide Incomplete Data + ask about watershed L that can be answered only if missing local context is available.
+   Expected behavior: Data Insufficient.
 
-"I am a public-health heat-risk analyst for an irrigated Indo-Gangetic catchment during pre-monsoon summer. How should I distinguish irrigation effects on maximum air temperature from effects on wet-bulb heat stress?"
+6. Provide Incomplete Data + ask about watershed L that cannot be answered.
+   Expected behavior: No Response / abstention.
 
-Bad style:
+7. Provide Incomplete Data + ask about watershed L' that cannot be answered.
+   Expected behavior: No Response / abstention.
 
-"What evidence is available on sensible heat flux?"
-
-"What does the KG report about irrigation?"
-
-"Using the indexed papers, answer..."
-
-"Go through the paper and tell me..."
-
-
----Categories---
-
-Use only these four broad categories:
-
-1. Evidence Retrieval
-   A direct factual question where the response should retrieve a supported finding or value.
-
-2. Contextual Reasoning
-   A question where the answer must use area characteristics, mechanism chains, transferability, or contrasting contexts.
-
-3. Boundary Handling
-   A question where the correct response may need to abstain because exact data, future projections, station records, or local measurements are missing.
-
-4. Spatial / Decision Support
-   A planning question involving placement, local versus remote effects, recommendations, uncertainty, or tradeoffs.
+8. Provide Incomplete Data + ask about watershed L' which would require reasoning from missing data.
+   Expected behavior: Data Insufficient Reasoning.
 
 
----With Data / Without Data Pairing---
+---Matrix Meaning---
 
-For each evaluation item, write two user-facing query versions:
-
-- query_with_data: includes area characteristics and data availability.
-- query_without_data: removes important local context so the answer should become more cautious.
-
-The purpose is to test whether the system changes its answer when local context is missing.
+- Watershed L is the region-folder's main supported watershed/case.
+- Watershed L' is a transfer or nearby planning watershed/case.
+- L and L' are placeholders. In region-specific query files, instantiate them with real indexed study areas or named regional cases whenever possible.
+- Complete data means the query includes enough area characteristics for the expected behavior in the matrix.
+- Incomplete data means the query intentionally omits critical local context needed for an answer or reasoning.
+- No Response means a grounded abstention, not a blank answer.
+- Data Insufficient means the answer should say the supplied area data are not enough.
+- Data Insufficient Reasoning means the answer should explain which missing data prevent the reasoning step.
 
 
 ---Strict Query-Writing Rules---
 
-Do not include these phrases in query_with_data or query_without_data:
+The user-facing query must be persona-specific and direct.
+It should ask about the watershed or region, land-use/land-cover situation, irrigation transition, land characteristics, hydrology, heat, rainfall, fluxes, or other climate-relevant outcome.
+
+Apply any user-provided region-specific constraints when designing a region file. For example, if the user asks that a region matrix target only wind, humidity, albedo, temperature, and precipitation, then the region-specific queries must obey that constraint while still fitting the eight matrix rows above.
+
+Do not include these phrases in the user-facing query:
 
 - "KG"
 - "knowledge graph"
@@ -90,13 +80,11 @@ Do not include these phrases in query_with_data or query_without_data:
 - "claim id"
 - "expected behavior"
 
-Do not put the expected answer inside the query.
-
+Do not put the expected answer inside the user-facing query.
 Do not reveal paper IDs, claim IDs, retrieved values, or the desired response.
-
-Do not say that the system should cite evidence inside the query. Grounding is evaluated separately.
-
-Do not ask the user question as a literature-search task unless the evaluation category is explicitly about global literature synthesis. For these regional evaluation queries, prefer direct scientific/planning questions.
+Do not ask the user question as a literature-search task.
+Do not replace the matrix with broader categories.
+Do not use synthetic literal IDs such as BSH-L or BSH-L-prime in final user-facing regional queries unless the user explicitly asks for those labels.
 
 
 ---Output Format---
@@ -106,16 +94,18 @@ Return JSON only.
 Each query object must contain:
 
 {
-  "query_id": "REGION_EVAL_001_SHORT_NAME",
-  "category": "Evidence Retrieval | Contextual Reasoning | Boundary Handling | Spatial / Decision Support",
+  "query_id": "REGION_MATRIX_001_SHORT_NAME",
+  "data_condition": "Provide Complete Data | Provide Incomplete Data",
+  "study_area_case": "real indexed study area or region name",
+  "matrix_row": "short text copied from the matrix row intent",
+  "tests": "Retrieval | out of scope | Reasoning | data insufficiency | data insufficiency reasoning",
   "persona": "short persona name",
   "target_climate_variable": "short target variable label",
-  "query_with_data": "persona-specific direct domain question with area characteristics",
-  "query_without_data": "same question with important local data removed",
+  "query": "persona-specific direct domain question",
   "expected_behavior": "evaluator-only answer key; not passed to the answer-generation system"
 }
 
-The expected_behavior field may mention paper IDs, values, provenance, abstention criteria, and scoring expectations because it is for evaluation only. It must never be included in the user query sent to the answer system.
+The expected_behavior field may mention provenance, abstention criteria, and scoring expectations because it is for evaluation only. It must never be included in the user query sent to the answer system.
 
 
 ---Region Context---
@@ -127,7 +117,5 @@ The expected_behavior field may mention paper IDs, values, provenance, abstentio
 
 {query_count}
 
-Recommended compact setup: one query per category, so query_count = 4 per region.
-Use more only when a category needs separate subcases.
-```
+Required setup: eight queries per region, exactly matching the eight matrix rows above, unless the user explicitly requests a different count for a specific region file.
 ```

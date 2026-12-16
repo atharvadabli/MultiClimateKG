@@ -1,4 +1,4 @@
-from __future__ import annotations
+﻿from __future__ import annotations
 
 import json
 import time
@@ -47,6 +47,8 @@ class OllamaClient:
         return [l2_normalize(vector) for vector in result["embeddings"]]
 
     def structured(self, *, stage: str, system: str, user: str, schema: type[T], model: str, temperature: float, thinking: str, artifact_dir: Path, paper_id: str, input_block_ids: list[str], retries: int = 2) -> T:
+        # Query runners may pass a relative output root; resolve once so artifact writes remain stable even if the caller or a worker changes cwd.
+        artifact_dir = artifact_dir.resolve()
         artifact_dir.mkdir(parents=True, exist_ok=True)
         call_id = str(uuid.uuid4())
         prompt = user

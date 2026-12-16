@@ -1,0 +1,36 @@
+{
+  "query_id": "BQ01",
+  "mode": "a_to_b",
+  "context": {
+    "spatial_support": {
+      "kind": "watershed",
+      "name": "Krishna Basin",
+      "geometry": null,
+      "resolution": "unresolved"
+    },
+    "facets": [
+      {
+        "id": "BQ01_F001",
+        "domain": "climate",
+        "notion": "seasonal temperature concern",
+        "description": "The temperature concern is seasonal: pre-monsoon heat and winter cooling.",
+        "origin": "user",
+        "source": null,
+        "supporting_text_span": "The temperature concern is seasonal: pre-monsoon heat and winter cooling.",
+        "notion_embedding": null,
+        "content_embedding": null
+      }
+    ]
+  },
+  "source": {
+    "concept": "irrigated land surface",
+    "state": ""
+  },
+  "target": {
+    "concept": "local air temperature",
+    "state": ""
+  },
+  "intervention_description": "How the irrigated land surface affects local air temperature, specifically regarding seasonal pre-monsoon heat and winter cooling.",
+  "user_question": "I am planning water management in the Krishna Basin. How could the irrigated land surface affect local air temperature?\n\nProvided land characteristics:\n- Semi-arid river basin with a large cultivated area made up of rainfed and irrigated crops.\n- Rainfed crops include lentils, sorghum, millet, groundnut, and oilseeds.\n- Irrigated cropland expanded substantially and later stabilized.\n- Local station groups distinguish irrigated areas from unirrigated areas.\n- The temperature concern is seasonal: pre-monsoon heat and winter cooling.",
+  "ambiguities": []
+}

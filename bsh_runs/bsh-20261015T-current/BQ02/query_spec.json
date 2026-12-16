@@ -1,0 +1,66 @@
+{
+  "query_id": "BQ02",
+  "mode": "backward",
+  "context": {
+    "spatial_support": {
+      "kind": "watershed",
+      "name": "Krishna Basin",
+      "geometry": null,
+      "resolution": "unresolved"
+    },
+    "facets": [
+      {
+        "id": "BQ02_F001",
+        "domain": "land_surface",
+        "notion": "Semi-arid river basin land use",
+        "description": "Semi-arid river basin with mixed rainfed crops and irrigated command areas.",
+        "origin": "user",
+        "source": null,
+        "supporting_text_span": "Semi-arid river basin with mixed rainfed crops and irrigated command areas.",
+        "notion_embedding": null,
+        "content_embedding": null
+      },
+      {
+        "id": "BQ02_F002",
+        "domain": "land_surface",
+        "notion": "Rainfed crop types",
+        "description": "Rainfed crops include sorghum, millet, groundnut, and oilseeds.",
+        "origin": "user",
+        "source": null,
+        "supporting_text_span": "Rainfed crops include sorghum, millet, groundnut, and oilseeds.",
+        "notion_embedding": null,
+        "content_embedding": null
+      },
+      {
+        "id": "BQ02_F003",
+        "domain": "spatial_configuration",
+        "notion": "Irrigated cropland organization",
+        "description": "Irrigated cropland is organized around reservoir and canal-command infrastructure.",
+        "origin": "user",
+        "source": null,
+        "supporting_text_span": "Irrigated cropland is organized around reservoir and canal-command infrastructure.",
+        "notion_embedding": null,
+        "content_embedding": null
+      },
+      {
+        "id": "BQ02_F004",
+        "domain": "spatial_configuration",
+        "notion": "Available spatial data",
+        "description": "The basin boundary and current irrigated-cropland extent are available.",
+        "origin": "user",
+        "source": null,
+        "supporting_text_span": "The basin boundary and current irrigated-cropland extent are available.",
+        "notion_embedding": null,
+        "content_embedding": null
+      }
+    ]
+  },
+  "source": null,
+  "target": {
+    "concept": "10 m wind speed",
+    "state": "exact hourly"
+  },
+  "intervention_description": "Expectation of wind conditions over each reservoir gate during an upcoming operating period.",
+  "user_question": "I am a reservoir operations officer in the Krishna Basin. What exact hourly 10 m wind speed should I expect over each reservoir gate during an upcoming operating period?\n\nProvided land characteristics:\n- Semi-arid river basin with mixed rainfed crops and irrigated command areas.\n- Rainfed crops include sorghum, millet, groundnut, and oilseeds.\n- Irrigated cropland is organized around reservoir and canal-command infrastructure.\n- The basin boundary and current irrigated-cropland extent are available.",
+  "ambiguities": []
+}

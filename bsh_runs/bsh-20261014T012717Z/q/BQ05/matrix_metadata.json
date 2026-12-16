@@ -1,0 +1,6 @@
+{
+  "matrix_query_id": "BSH_MATRIX_005_INCOMPLETE_L_HUMIDITY_DATA_INSUFFICIENT",
+  "run_query_id": "BQ05",
+  "target_climate_variable": "humidity",
+  "matrix_row": "Ask about watershed L that needs missing data"
+}

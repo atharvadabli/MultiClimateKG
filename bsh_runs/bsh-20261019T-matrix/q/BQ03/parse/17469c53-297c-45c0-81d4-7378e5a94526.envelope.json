@@ -1,0 +1,14 @@
+{
+  "call_id": "17469c53-297c-45c0-81d4-7378e5a94526",
+  "paper_id": "BQ03",
+  "stage": "query_parse",
+  "model": "qwen3.6:27b",
+  "prompt_version": "query_parse_v3",
+  "thinking_level": "no",
+  "input_block_ids": [],
+  "request_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ03\\parse\\17469c53-297c-45c0-81d4-7378e5a94526.attempt0.request.json",
+  "raw_response_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ03\\parse\\17469c53-297c-45c0-81d4-7378e5a94526.attempt0.json",
+  "validated": true,
+  "retry_number": 0,
+  "elapsed_seconds": 23.18129801750183
+}

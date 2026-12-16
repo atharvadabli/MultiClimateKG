@@ -1,0 +1,115 @@
+{
+  "issues": {},
+  "contexts_without_facets": [
+    "P000001_C010"
+  ],
+  "paper_dates": [
+    {
+      "id": "P000001",
+      "title": "## Impacts of the agricultural Green Revolution-induced land use changes on air temperatures in India",
+      "doi_candidate": "10.1029/2007jd008834",
+      "stored": 2007,
+      "checked": null,
+      "sha256": "93987947844c879936a3720ec96682c8a56c65cc084e712ab6fd6a7e4f691722"
+    },
+    {
+      "id": "P000002",
+      "title": "# Limited influence of irrigation on pre-monsoon heat stress in the Indo-Gangetic Plain",
+      "doi_candidate": "10.1038/s41467-022-31962-5",
+      "stored": 1981,
+      "checked": {
+        "year": 2022,
+        "source": "PDF page 1, Nature Communications 13:4275"
+      },
+      "sha256": "edd0c574df7b2ddf3f2faa3b48850f845aa2eae42774a09e06e70000681157aa"
+    },
+    {
+      "id": "P000003",
+      "title": "# Moist heat stress extremes in India enhanced by irrigation",
+      "doi_candidate": "10.1038/s41561-020-00650-8",
+      "stored": 1970,
+      "checked": null,
+      "sha256": "2819a56b939284cab356d1c4036d2ea5bf04d939c2634b61c4940c677acb11b1"
+    },
+    {
+      "id": "P000004",
+      "title": "# A case-study of land–atmosphere coupling during monsoon onset in northern India",
+      "doi_candidate": "10.1002/qj.3538",
+      "stored": 2019,
+      "checked": null,
+      "sha256": "e902f7b3c6b2e24674421a01abcf52b8cb61dacf26fd410efc5edde8f8d8332e"
+    },
+    {
+      "id": "P000005",
+      "title": "# Global and Planetary Change",
+      "doi_candidate": "10.1016/j.gloplacha.2008.12.007",
+      "stored": 2008,
+      "checked": null,
+      "sha256": "b0c2febef820b0648906f78697a8008042e0c99d0c5a973185666b55828da9ae"
+    },
+    {
+      "id": "P000006",
+      "title": "## Changes in moisture and energy fluxes due to agricultural land use and irrigation in the Indian Monsoon Belt",
+      "doi_candidate": "10.1029/2006gl026550",
+      "stored": 2006,
+      "checked": null,
+      "sha256": "dc3cb548993b283ec2588ca1526c546d30c1acb6035e56fa8eb973fec140a1c8"
+    },
+    {
+      "id": "P000007",
+      "title": "# JGR Atmospheres",
+      "doi_candidate": "10.1029/2018jd029132",
+      "stored": 2019,
+      "checked": null,
+      "sha256": "0b4c96bc91a2396c3b7b3fca606234c6d6dc760ef9a97861ea36142be64639af"
+    },
+    {
+      "id": "P000008",
+      "title": "# Irrigation-Induced Land–Atmosphere Feedbacks and Their Impacts on Indian Summer Monsoon<sup>©</sup>",
+      "doi_candidate": "10.1175/jcli-d-17-0762.1",
+      "stored": 2017,
+      "checked": null,
+      "sha256": "bb81b9adfc1f79d119fbadd2702491820afb6e4b4a94925b23796421a3f33217"
+    },
+    {
+      "id": "P000009",
+      "title": "Geophysical Research Letters",
+      "doi_candidate": "10.1029/2019gl083875",
+      "stored": 2019,
+      "checked": null,
+      "sha256": "8ec1a92991f5b43e00503ac3837718c322b15a9c62e4c9803788a3962db58a0c"
+    },
+    {
+      "id": "P000010",
+      "title": "River interlinking alters land-atmosphere feedback and changes the Indian summer monsoon",
+      "doi_candidate": "10.1038/s41467-023-41668-x",
+      "stored": 2022,
+      "checked": null,
+      "sha256": "1ca81d9b7bfbb92fac22eee75a0ab2fc430541c7a6b775609e39c88910861f16"
+    },
+    {
+      "id": "P000011",
+      "title": "# Physics and Chemistry of the Earth",
+      "doi_candidate": "10.1016/j.pce.2017.01.017",
+      "stored": 2016,
+      "checked": null,
+      "sha256": "017a1e2cd0d9f5b6fe86cebee2ee6df3db81cd51ee2fa70615ae5b9b5169d503"
+    },
+    {
+      "id": "P000012",
+      "title": "SCIENTIFIC REPORTS",
+      "doi_candidate": "10.1038/s41598-019-45213-z",
+      "stored": 2018,
+      "checked": null,
+      "sha256": "8d8fb6e8e30f2ce4458d6c587ca5aab52e2c66bd4d047b90c78f6d1a203e03ca"
+    }
+  ],
+  "year_conflicts": [
+    "P000002"
+  ],
+  "recent_record_ids": [
+    "P000010"
+  ],
+  "repeated_claims": [],
+  "repeated_pdfs": []
+}

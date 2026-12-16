@@ -1,5 +1,5 @@
 import { api } from "./api.js";
-import { GraphRenderer, claimGraph, contextGraph, provenanceGraph } from "./graph.js";
+import { GraphRenderer, claimGraph, communityGraph, contextGraph, provenanceGraph } from "./graph.js";
 
 const $ = (selector) => document.querySelector(selector);
 const $$ = (selector) => [...document.querySelectorAll(selector)];
@@ -16,7 +16,7 @@ const state = {
   currentArtifactId: null,
 };
 
-const graph = new GraphRenderer($("#knowledge-graph"), (ref, graphNode) => openReference(ref, graphNode));
+const graph = new GraphRenderer($("#knowledge-graph"), (ref, graphNode, graphEdge) => openReference(ref, graphNode, graphEdge));
 
 function escapeHTML(value) {
   return String(value ?? "")
@@ -121,12 +121,18 @@ function renderGraph() {
     model = provenanceGraph(state.paper, state.selectedRef);
     $("#graph-kicker").textContent = "Claim to cited evidence";
     $("#graph-title").textContent = model.claim ? `Provenance · ${model.claim.id}` : "Provenance";
+  } else if (state.graphMode === "communities") {
+    model = communityGraph(state.paper);
+    $("#graph-kicker").textContent = "Connected knowledge communities";
+    $("#graph-title").textContent = "Community graph";
   } else {
     model = claimGraph(state.paper, graphOptions());
     $("#graph-kicker").textContent = "Scientific relationships";
     $("#graph-title").textContent = "Claim graph";
   }
-  $("#graph-status").textContent = `${model.count} ${state.graphMode === "claims" ? "relationships" : "objects"}`;
+  $("#graph-status").textContent = state.graphMode === "communities"
+    ? `${model.count} nodes · ${model.edges.length} relations · ${model.communities} communities`
+    : `${model.count} ${state.graphMode === "claims" ? "relationships" : "objects"}`;
   $("#graph-empty").hidden = model.nodes.length > 0;
   $("#graph-empty").textContent = "No objects match the current filters.";
   graph.render(model, state.selectedRef);
@@ -278,13 +284,19 @@ function paperIdFromReference(ref) {
   return /^P\d{6}/.exec(ref)?.[0] || null;
 }
 
-async function openReference(ref, graphNode = null) {
+async function openReference(ref, graphNode = null, graphEdge = null) {
   if (!ref) return;
   const paperId = paperIdFromReference(ref);
   if (paperId && state.paper?.paper.id !== paperId && state.manifest.papers.some((paper) => paper.id === paperId)) {
     const target = state.manifest.papers.find((paper) => paper.id === paperId);
     $("#paper-select").value = target.artifact_id;
     await loadPaper(target.artifact_id);
+  }
+  if (graphEdge) {
+    state.selectedRef = graphEdge.key;
+    showRelationship(graphEdge);
+    if ($("#graph-view").classList.contains("active")) renderGraph();
+    return;
   }
   const indexed = state.index.get(ref);
   if (!indexed) {
@@ -302,6 +314,13 @@ async function openReference(ref, graphNode = null) {
   state.selectedRef = ref;
   showInspector(indexed.type, indexed.object);
   if ($("#graph-view").classList.contains("active")) renderGraph();
+}
+
+function showRelationship(edge) {
+  $("#inspector").classList.add("open");
+  $("#inspector-type").textContent = "Relationship";
+  $("#inspector-id").textContent = edge.key;
+  $("#inspector-body").innerHTML = `<h3>${escapeHTML(edge.label || edge.type)}</h3>${field("Relationship", `<span class="badge neutral">${escapeHTML(edge.type)}</span>`)}${field("From", refButton(edge.from.ref, edge.from.label))}${field("To", refButton(edge.to.ref, edge.to.label))}${edge.ref ? field("Supporting object", refButton(edge.ref)) : ""}`;
 }
 
 function renderQueryList() {

@@ -1,0 +1,17 @@
+{
+  "model": "qwen3.6:27b",
+  "created_at": "2026-10-14T01:36:27.7452279Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"source\": {\n    \"concept\": \"land-cover\",\n    \"state\": \"irrigation-related change\",\n    \"supporting_text_span\": \"irrigation-related land-cover change\"\n  },\n  \"target\": {\n    \"concept\": \"specific humidity\",\n    \"state\": \"\",\n    \"supporting_text_span\": \"specific humidity\"\n  },\n  \"intervention_description\": \"Effect of irrigation-related land-cover change on specific humidity at a site in Rajasthan.\",\n  \"explicit_context_facets\": [],\n  \"spatial_reference\": {\n    \"text\": \"Rajasthan\",\n    \"kind_hint\": \"region\"\n  },\n  \"global_requested\": false,\n  \"ambiguities\": [\n    \"The user states the exact land setting is unknown and lists multiple unknown variables (canal-command district status, specific land conversion type, crop-area change, irrigation status, season), making it impossible to define precise source/target states or environmental conditions beyond the general location and broad intervention type.\"\n  ]\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 8926447900,
+  "load_duration": 12918900,
+  "prompt_eval_count": 933,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 1076600000,
+  "eval_count": 227,
+  "eval_duration": 7603137000
+}

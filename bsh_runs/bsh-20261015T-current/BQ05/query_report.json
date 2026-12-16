@@ -1,0 +1,4851 @@
+{
+  "query_id": "BQ05",
+  "query_pipeline_version": "0.1",
+  "query_spec": {
+    "query_id": "BQ05",
+    "mode": "a_to_b",
+    "context": {
+      "spatial_support": {
+        "kind": "region",
+        "name": "Rajasthan",
+        "geometry": null,
+        "resolution": "unresolved"
+      },
+      "facets": []
+    },
+    "source": {
+      "concept": "land-cover",
+      "state": ""
+    },
+    "target": {
+      "concept": "specific humidity",
+      "state": ""
+    },
+    "intervention_description": "Effect of irrigation-related land-cover change on specific humidity at a site in Rajasthan.",
+    "user_question": "I am evaluating humidity risk somewhere in Rajasthan. How did irrigation-related land-cover change affect specific humidity at this site?\n\nProvided land characteristics:\n- The site is in Rajasthan.\n- The exact land setting is unknown.\n- I do not know whether the site is in a western canal-command district.\n- I do not know whether desert, scrubland, or semi-arid land converted to agricultural cropland.\n- I do not know the crop-area change, irrigation status, or relevant season.",
+    "ambiguities": [
+      "The user states the exact land setting is unknown and lists multiple unknown variables (canal-command district status, specific land conversion type, crop-area change, irrigation status, season), making it impossible to define precise source/target states or environmental conditions beyond the general location and broad intervention type."
+    ]
+  },
+  "context_gate_disabled_reason": "empty_query_context",
+  "context_candidates": [],
+  "state_mapping": {
+    "source_seeds": [
+      [
+        "state::land_cover_change::potential_vegetation_to_rainfed_cropland",
+        0.897390933942568
+      ],
+      [
+        "state::land_cover_transformation::barren_to_agricultural_conversion",
+        0.8931467264746302
+      ],
+      [
+        "state::land_cover_conversion::potential_vegetation_to_irrigated_cropland",
+        0.8856120418203843
+      ],
+      [
+        "state::land_cover_conversion::pre_agricultural_to_contemporary",
+        0.8856120418203843
+      ],
+      [
+        "state::land_cover_transition::barren_land_replaced_by_snow_cover",
+        0.8664688956312908
+      ]
+    ],
+    "target_seeds": [
+      [
+        "state::specific_humidity::temporal_trend",
+        1.0
+      ]
+    ]
+  },
+  "claim_candidates": [
+    {
+      "claim_id": "P000005_CL004",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "source_endpoint",
+        "transition_ann"
+      ],
+      "R_claim": 0.6118949926711936,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.5803465677512331,
+      "S_claim_hybrid": 0.8451532430506059,
+      "S_transition": 0.5184833597651906,
+      "S_endpoint": 0.448695466971284,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C002"
+    },
+    {
+      "claim_id": "P000005_CL001",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "source_endpoint",
+        "transition_ann"
+      ],
+      "R_claim": 0.5973646516327208,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.5475542486886134,
+      "S_claim_hybrid": 0.8051948051948052,
+      "S_transition": 0.5184833597651906,
+      "S_endpoint": 0.448695466971284,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C002"
+    },
+    {
+      "claim_id": "P000006_CL004",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "source_endpoint",
+        "transition_ann"
+      ],
+      "R_claim": 0.5708671702652532,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4555559221373671,
+      "S_claim_hybrid": 0.6876431585292344,
+      "S_transition": 0.5859140517200264,
+      "S_endpoint": 0.44280602091019217,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C002"
+    },
+    {
+      "claim_id": "P000006_CL001",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "source_endpoint",
+        "transition_ann"
+      ],
+      "R_claim": 0.5684632627874175,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.47568673241345816,
+      "S_claim_hybrid": 0.681032412965186,
+      "S_transition": 0.5859140517200264,
+      "S_endpoint": 0.44280602091019217,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C002"
+    },
+    {
+      "claim_id": "P000006_CL002",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "source_endpoint",
+        "transition_ann"
+      ],
+      "R_claim": 0.566331068826039,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4769505381860515,
+      "S_claim_hybrid": 0.6751688795713953,
+      "S_transition": 0.5859140517200264,
+      "S_endpoint": 0.44280602091019217,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C002"
+    },
+    {
+      "claim_id": "P000005_CL012",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "source_endpoint",
+        "transition_ann"
+      ],
+      "R_claim": 0.5622227961690982,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.5366136442182233,
+      "S_claim_hybrid": 0.6938344594594595,
+      "S_transition": 0.545962945460491,
+      "S_endpoint": 0.44280602091019217,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C002"
+    },
+    {
+      "claim_id": "P000005_CL010",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "source_endpoint",
+        "transition_ann"
+      ],
+      "R_claim": 0.5503485804333709,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.5118443288538144,
+      "S_claim_hybrid": 0.6611803661862096,
+      "S_transition": 0.545962945460491,
+      "S_endpoint": 0.44280602091019217,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C002"
+    },
+    {
+      "claim_id": "P000001_CL006",
+      "channels": [
+        "claim_lexical",
+        "target_endpoint",
+        "transition_ann"
+      ],
+      "R_claim": 0.5502591601191674,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3316892335048965,
+      "S_claim_hybrid": 0.49206349206349204,
+      "S_transition": 0.6948655976856244,
+      "S_endpoint": 0.5,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000001_C004"
+    },
+    {
+      "claim_id": "P000005_CL005",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "source_endpoint",
+        "transition_ann"
+      ],
+      "R_claim": 0.5382106742969252,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.47266226960642055,
+      "S_claim_hybrid": 0.6425213675213676,
+      "S_transition": 0.5184833597651906,
+      "S_endpoint": 0.448695466971284,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C002"
+    },
+    {
+      "claim_id": "P000005_CL002",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "source_endpoint",
+        "transition_ann"
+      ],
+      "R_claim": 0.5323216426936079,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4604338333893209,
+      "S_claim_hybrid": 0.6263265306122449,
+      "S_transition": 0.5184833597651906,
+      "S_endpoint": 0.448695466971284,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C002"
+    },
+    {
+      "claim_id": "P000005_CL006",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "source_endpoint",
+        "transition_ann"
+      ],
+      "R_claim": 0.5273433744109337,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4533460688772798,
+      "S_claim_hybrid": 0.612636292834891,
+      "S_transition": 0.5184833597651906,
+      "S_endpoint": 0.448695466971284,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C002"
+    },
+    {
+      "claim_id": "P000005_CL003",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "source_endpoint",
+        "transition_ann"
+      ],
+      "R_claim": 0.523876178383482,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4700191412163356,
+      "S_claim_hybrid": 0.6031015037593985,
+      "S_transition": 0.5184833597651906,
+      "S_endpoint": 0.448695466971284,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C002"
+    },
+    {
+      "claim_id": "P000005_CL009",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "source_endpoint",
+        "transition_ann"
+      ],
+      "R_claim": 0.5200808968642775,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4727100793368783,
+      "S_claim_hybrid": 0.5779442363712026,
+      "S_transition": 0.545962945460491,
+      "S_endpoint": 0.44280602091019217,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C002"
+    },
+    {
+      "claim_id": "P000004_CL008",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.517176177314545,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.5524823745046622,
+      "S_claim_hybrid": 1.0,
+      "S_transition": 0.5629793168199984,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000004_C002"
+    },
+    {
+      "claim_id": "P000006_CL003",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "source_endpoint",
+        "transition_ann"
+      ],
+      "R_claim": 0.5123735541767005,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.44884828329230025,
+      "S_claim_hybrid": 0.5267857142857143,
+      "S_transition": 0.5859140517200264,
+      "S_endpoint": 0.44280602091019217,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C002"
+    },
+    {
+      "claim_id": "P000010_CL009",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.5085467405973937,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.5109762009083276,
+      "S_claim_hybrid": 0.9119619294830197,
+      "S_transition": 0.6487221428797508,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000005_CL008",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "source_endpoint",
+        "transition_ann"
+      ],
+      "R_claim": 0.4962265731639706,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4512930607764769,
+      "S_claim_hybrid": 0.5123448461953589,
+      "S_transition": 0.545962945460491,
+      "S_endpoint": 0.44280602091019217,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C002"
+    },
+    {
+      "claim_id": "P000005_CL007",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "source_endpoint",
+        "transition_ann"
+      ],
+      "R_claim": 0.4876122152144761,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4552256953492266,
+      "S_claim_hybrid": 0.4886553618342489,
+      "S_transition": 0.545962945460491,
+      "S_endpoint": 0.44280602091019217,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C002"
+    },
+    {
+      "claim_id": "P000010_CL008",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.47914727095925647,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.46795388864567045,
+      "S_claim_hybrid": 0.8311133879781422,
+      "S_transition": 0.6487221428797508,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000010_CL014",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.4782801139535524,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.48439200865919163,
+      "S_claim_hybrid": 0.8555386372287782,
+      "S_transition": 0.6129755681913216,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000012_CL009",
+      "channels": [
+        "claim_lexical",
+        "source_endpoint",
+        "transition_ann"
+      ],
+      "R_claim": 0.4506193258141752,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3481015805901097,
+      "S_claim_hybrid": 0.303921568627451,
+      "S_transition": 0.6516109521656209,
+      "S_endpoint": 0.4465733632373151,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": 0.0,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C001"
+    },
+    {
+      "claim_id": "P000004_CL007",
+      "channels": [
+        "claim_lexical",
+        "source_endpoint",
+        "transition_ann"
+      ],
+      "R_claim": 0.43773946988080625,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3366679431590298,
+      "S_claim_hybrid": 0.34831460674157305,
+      "S_transition": 0.5629793168199984,
+      "S_endpoint": 0.4332344478156454,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000004_C002"
+    },
+    {
+      "claim_id": "P000001_CL001",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.43462757466494434,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.43502997128903087,
+      "S_claim_hybrid": 0.7448792016806722,
+      "S_transition": 0.6004621715305662,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000001_C006"
+    },
+    {
+      "claim_id": "P000011_CL010",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.4345255414677787,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4733780450653101,
+      "S_claim_hybrid": 0.7431811656617858,
+      "S_transition": 0.6023520978328077,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C005"
+    },
+    {
+      "claim_id": "P000006_CL008",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.4319540867047432,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4816852088532773,
+      "S_claim_hybrid": 0.7630625188764724,
+      "S_transition": 0.5664149594154286,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C004"
+    },
+    {
+      "claim_id": "P000009_CL003",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.42230412026197317,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.44798191427073486,
+      "S_claim_hybrid": 0.682231020027946,
+      "S_transition": 0.6388070809233071,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C002"
+    },
+    {
+      "claim_id": "P000006_CL012",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.42063842327491485,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4783301715393822,
+      "S_claim_hybrid": 0.7319444444444444,
+      "S_transition": 0.5664149594154286,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C004"
+    },
+    {
+      "claim_id": "P000012_CL003",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.41963112489634236,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.46367076651581196,
+      "S_claim_hybrid": 0.7329209621993128,
+      "S_transition": 0.5614195083541718,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C004"
+    },
+    {
+      "claim_id": "P000005_CL017",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.417016108614498,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.506827603198715,
+      "S_claim_hybrid": 0.7055690072639226,
+      "S_transition": 0.5883003885679293,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C003"
+    },
+    {
+      "claim_id": "P000005_CL013",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.41375005463051845,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4882481756009763,
+      "S_claim_hybrid": 0.6965873588079788,
+      "S_transition": 0.5883003885679293,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C003"
+    },
+    {
+      "claim_id": "P000006_CL006",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.4137407953242429,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.5317233291122277,
+      "S_claim_hybrid": 0.6983516483516483,
+      "S_transition": 0.5859140517200264,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C002"
+    },
+    {
+      "claim_id": "P000011_CL015",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.41172726262338866,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4399978728378849,
+      "S_claim_hybrid": 0.7464882943143812,
+      "S_transition": 0.5143489038665836,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": 0.0,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C013"
+    },
+    {
+      "claim_id": "P000011_CL009",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.4043663567572788,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4569672017433524,
+      "S_claim_hybrid": 0.6602434077079108,
+      "S_transition": 0.6023520978328077,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C005"
+    },
+    {
+      "claim_id": "P000007_CL010",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.40405730519305394,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4727368525702835,
+      "S_claim_hybrid": 0.6393097643097643,
+      "S_transition": 0.6291304332948454,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": 0.0,
+        "matches": []
+      },
+      "scope_context_id": "P000007_C002"
+    },
+    {
+      "claim_id": "P000004_CL001",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.4034923222794013,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.43515381938180164,
+      "S_claim_hybrid": 0.6873693986533549,
+      "S_transition": 0.5629793168199984,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000004_C002"
+    },
+    {
+      "claim_id": "P000012_CL001",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.40011589473443926,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4497376994416019,
+      "S_claim_hybrid": 0.6792540792540792,
+      "S_transition": 0.5614195083541718,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C004"
+    },
+    {
+      "claim_id": "P000006_CL011",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.39864706280724194,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.5038505382381596,
+      "S_claim_hybrid": 0.6714682031583441,
+      "S_transition": 0.5664149594154286,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C004"
+    },
+    {
+      "claim_id": "P000006_CL005",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.39857664912561397,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.40870912142939625,
+      "S_claim_hybrid": 0.6566502463054187,
+      "S_transition": 0.5859140517200264,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C002"
+    },
+    {
+      "claim_id": "P000009_CL007",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.39670815125659564,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4822786294990701,
+      "S_claim_hybrid": 0.6118421052631579,
+      "S_transition": 0.6388070809233071,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C002"
+    },
+    {
+      "claim_id": "P000012_CL004",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.3961002732109429,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4085071773115111,
+      "S_claim_hybrid": 0.6682111200644641,
+      "S_transition": 0.5614195083541718,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C004"
+    },
+    {
+      "claim_id": "P000010_CL012",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.38556595955897066,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.47146896248166886,
+      "S_claim_hybrid": 0.6005747126436782,
+      "S_transition": 0.6129755681913216,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000005_CL011",
+      "channels": [
+        "claim_ann",
+        "source_endpoint",
+        "transition_ann"
+      ],
+      "R_claim": 0.3831188841106406,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4056026537934287,
+      "S_claim_hybrid": 0.2012987012987013,
+      "S_transition": 0.545962945460491,
+      "S_endpoint": 0.44280602091019217,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C002"
+    },
+    {
+      "claim_id": "P000010_CL004",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.38018357111066303,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.45796499068227364,
+      "S_claim_hybrid": 0.5589632133945103,
+      "S_transition": 0.6487221428797508,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000007_CL009",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.3795819815318416,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.47247644717190795,
+      "S_claim_hybrid": 0.5720026242414302,
+      "S_transition": 0.6291304332948454,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": 0.0,
+        "matches": []
+      },
+      "scope_context_id": "P000007_C002"
+    },
+    {
+      "claim_id": "P000008_CL006",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.37908898375482303,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.41710805329481176,
+      "S_claim_hybrid": 0.6121376811594204,
+      "S_transition": 0.5738093655551241,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000008_C003"
+    },
+    {
+      "claim_id": "P000007_CL003",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.3707693990104632,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4260260211684223,
+      "S_claim_hybrid": 0.5177408177408177,
+      "S_transition": 0.6691667060506082,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000007_C002"
+    },
+    {
+      "claim_id": "P000012_CL005",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.36910267686253556,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4517725777943912,
+      "S_claim_hybrid": 0.5939677301063441,
+      "S_transition": 0.5614195083541718,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C004"
+    },
+    {
+      "claim_id": "P000012_CL012",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.36820901554142343,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.43250363146526694,
+      "S_claim_hybrid": 0.5859855811499913,
+      "S_transition": 0.5687856154518974,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C001"
+    },
+    {
+      "claim_id": "P000007_CL005",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.364330018132058,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.43129082075718866,
+      "S_claim_hybrid": 0.5000325203252034,
+      "S_transition": 0.6691667060506082,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000007_C002"
+    },
+    {
+      "claim_id": "P000001_CL003",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.35443014975773285,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.43094962415652865,
+      "S_claim_hybrid": 0.5243362831858407,
+      "S_transition": 0.6004621715305662,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000001_C006"
+    },
+    {
+      "claim_id": "P000011_CL007",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.35158557259675266,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4104486259761548,
+      "S_claim_hybrid": 0.5150962512664641,
+      "S_transition": 0.6023520978328077,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C005"
+    },
+    {
+      "claim_id": "P000009_CL016",
+      "channels": [
+        "claim_ann",
+        "claim_lexical"
+      ],
+      "R_claim": 0.34444444444444433,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.489748947440538,
+      "S_claim_hybrid": 0.6888888888888888,
+      "S_transition": null,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C005"
+    },
+    {
+      "claim_id": "P000007_CL001",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.3437028791195158,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4257339035760392,
+      "S_claim_hybrid": 0.44330788804071247,
+      "S_transition": 0.6691667060506082,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000007_C002"
+    },
+    {
+      "claim_id": "P000009_CL004",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.34360273658843116,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.40673025218473186,
+      "S_claim_hybrid": 0.4658022149257054,
+      "S_transition": 0.6388070809233071,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C002"
+    },
+    {
+      "claim_id": "P000003_CL006",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.33932180053561456,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.40761917739731635,
+      "S_claim_hybrid": 0.4716239316239317,
+      "S_transition": 0.6153480264653446,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C008"
+    },
+    {
+      "claim_id": "P000010_CL006",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.3391175829787488,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4301121481965301,
+      "S_claim_hybrid": 0.446031746031746,
+      "S_transition": 0.6487221428797508,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000007_CL006",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.3390656673067315,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3848916716422536,
+      "S_claim_hybrid": 0.4305555555555555,
+      "S_transition": 0.6691667060506082,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000007_C002"
+    },
+    {
+      "claim_id": "P000009_CL005",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.3380798871917991,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4309430005905031,
+      "S_claim_hybrid": 0.4506143790849674,
+      "S_transition": 0.6388070809233071,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C002"
+    },
+    {
+      "claim_id": "P000001_CL002",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.3345613084890525,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.39465715075129726,
+      "S_claim_hybrid": 0.4696969696969697,
+      "S_transition": 0.6004621715305662,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000001_C006"
+    },
+    {
+      "claim_id": "P000010_CL003",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.3330114490651282,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.421606337576818,
+      "S_claim_hybrid": 0.42923987776928957,
+      "S_transition": 0.6487221428797508,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000007_CL004",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.33280304104410524,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.48423360079037375,
+      "S_claim_hybrid": 0.4133333333333334,
+      "S_transition": 0.6691667060506082,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000007_C002"
+    },
+    {
+      "claim_id": "P000005_CL014",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.3312444585901515,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.518446905803184,
+      "S_claim_hybrid": 0.4696969696969697,
+      "S_transition": 0.5883003885679293,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C003"
+    },
+    {
+      "claim_id": "P000010_CL011",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.33123584607638135,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3980352846315023,
+      "S_claim_hybrid": 0.45116690056655756,
+      "S_transition": 0.6129755681913216,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000011_CL008",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.33008897339013876,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4289489379361889,
+      "S_claim_hybrid": 0.45598060344827585,
+      "S_transition": 0.6023520978328077,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C005"
+    },
+    {
+      "claim_id": "P000005_CL016",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.32869522130550044,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.5176611520172859,
+      "S_claim_hybrid": 0.4626865671641791,
+      "S_transition": 0.5883003885679293,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C003"
+    },
+    {
+      "claim_id": "P000009_CL002",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.3281588289983367,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4091821127129399,
+      "S_claim_hybrid": 0.4233314690529456,
+      "S_transition": 0.6388070809233071,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C002"
+    },
+    {
+      "claim_id": "P000001_CL008",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.32434876925592204,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.42287085804066027,
+      "S_claim_hybrid": 0.5157469533068603,
+      "S_transition": 0.5016162161959006,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000001_C002"
+    },
+    {
+      "claim_id": "P000012_CL008",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.324265621403092,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4082075069985428,
+      "S_claim_hybrid": 0.40302224473428727,
+      "S_transition": 0.6516109521656209,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": 0.0,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C001"
+    },
+    {
+      "claim_id": "P000003_CL008",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.32378282588972707,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4059530405325161,
+      "S_claim_hybrid": 0.42889175134774105,
+      "S_transition": 0.6153480264653446,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C008"
+    },
+    {
+      "claim_id": "P000009_CL001",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.3229574867164575,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3978844880997513,
+      "S_claim_hybrid": 0.40902777777777777,
+      "S_transition": 0.6388070809233071,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C002"
+    },
+    {
+      "claim_id": "P000001_CL005",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.31717641898101895,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.351085953933584,
+      "S_claim_hybrid": 0.351085953933584,
+      "S_transition": 0.6948655976856244,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000001_C004"
+    },
+    {
+      "claim_id": "P000004_CL006",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.31691267270321427,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.34950363651071636,
+      "S_claim_hybrid": 0.4492753623188406,
+      "S_transition": 0.5629793168199984,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000004_C002"
+    },
+    {
+      "claim_id": "P000010_CL013",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.31169729948341396,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4808754377143827,
+      "S_claim_hybrid": 0.3974358974358974,
+      "S_transition": 0.6129755681913216,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000004_CL004",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.309610436549609,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4099880535065878,
+      "S_claim_hybrid": 0.4291942128964262,
+      "S_transition": 0.5629793168199984,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000004_C002"
+    },
+    {
+      "claim_id": "P000009_CL014",
+      "channels": [
+        "claim_ann",
+        "claim_lexical"
+      ],
+      "R_claim": 0.30917942900359235,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4768609443769934,
+      "S_claim_hybrid": 0.6183588580071847,
+      "S_transition": null,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C005"
+    },
+    {
+      "claim_id": "P000010_CL010",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.308275304750833,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3880254119212997,
+      "S_claim_hybrid": 0.3880254119212997,
+      "S_transition": 0.6129755681913216,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000003_CL013",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.306397331841914,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.40331789184561057,
+      "S_claim_hybrid": 0.4167832167832168,
+      "S_transition": 0.5677459277093956,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C002"
+    },
+    {
+      "claim_id": "P000007_CL007",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.3057801614613648,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4763524941289628,
+      "S_claim_hybrid": 0.369047619047619,
+      "S_transition": 0.6291304332948454,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": 0.0,
+        "matches": []
+      },
+      "scope_context_id": "P000007_C002"
+    },
+    {
+      "claim_id": "P000006_CL014",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.30523412250880305,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.39787815238807506,
+      "S_claim_hybrid": 0.39787815238807506,
+      "S_transition": 0.588687579348178,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C007"
+    },
+    {
+      "claim_id": "P000003_CL012",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.3042042876095721,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3822109141791406,
+      "S_claim_hybrid": 0.3822109141791406,
+      "S_transition": 0.6058011689962436,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C006"
+    },
+    {
+      "claim_id": "P000005_CL015",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.3031383108062131,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4803059306942435,
+      "S_claim_hybrid": 0.3924050632911392,
+      "S_transition": 0.5883003885679293,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C003"
+    },
+    {
+      "claim_id": "P000003_CL011",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.30193748240297724,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.37597719986100486,
+      "S_claim_hybrid": 0.37597719986100486,
+      "S_transition": 0.6058011689962436,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C006"
+    },
+    {
+      "claim_id": "P000009_CL011",
+      "channels": [
+        "claim_ann",
+        "claim_lexical"
+      ],
+      "R_claim": 0.3002081636347181,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4731381909446781,
+      "S_claim_hybrid": 0.6004163272694362,
+      "S_transition": null,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C004"
+    },
+    {
+      "claim_id": "P000012_CL002",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.29951346685928415,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.35538008339984006,
+      "S_claim_hybrid": 0.4025974025974026,
+      "S_transition": 0.5614195083541718,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C004"
+    },
+    {
+      "claim_id": "P000003_CL009",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.2978388214909541,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.39351637868393274,
+      "S_claim_hybrid": 0.36470588235294116,
+      "S_transition": 0.6058011689962436,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C006"
+    },
+    {
+      "claim_id": "P000010_CL001",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.296846851346315,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.47103150715665365,
+      "S_claim_hybrid": 0.32978723404255317,
+      "S_transition": 0.6487221428797508,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000006_CL017",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.2963671492417265,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4768018912543377,
+      "S_claim_hybrid": 0.3734939759036145,
+      "S_transition": 0.588687579348178,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C007"
+    },
+    {
+      "claim_id": "P000011_CL006",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.2945154192253882,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.36055828631542136,
+      "S_claim_hybrid": 0.41891891891891897,
+      "S_transition": 0.5213313119345315,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C003"
+    },
+    {
+      "claim_id": "P000003_CL010",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.29357968199248524,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3529932487321519,
+      "S_claim_hybrid": 0.3529932487321519,
+      "S_transition": 0.6058011689962436,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C006"
+    },
+    {
+      "claim_id": "P000011_CL004",
+      "channels": [
+        "claim_ann",
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.2914660729942238,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.40918861450219957,
+      "S_claim_hybrid": 0.41053321678321686,
+      "S_transition": 0.5213313119345315,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C003"
+    },
+    {
+      "claim_id": "P000004_CL002",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.2893558049158593,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3667519182714348,
+      "S_claim_hybrid": 0.3734939759036145,
+      "S_transition": 0.5629793168199984,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000004_C002"
+    },
+    {
+      "claim_id": "P000006_CL013",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.28574607227410787,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.34428601424266314,
+      "S_claim_hybrid": 0.34428601424266314,
+      "S_transition": 0.588687579348178,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C007"
+    },
+    {
+      "claim_id": "P000006_CL007",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.2823243856469637,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4724543144439328,
+      "S_claim_hybrid": 0.33695652173913043,
+      "S_transition": 0.5859140517200264,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C002"
+    },
+    {
+      "claim_id": "P000011_CL012",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.28177655311564986,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.25816783143383,
+      "S_claim_hybrid": 0.3780487804878049,
+      "S_transition": 0.5291156541069763,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C015"
+    },
+    {
+      "claim_id": "P000008_CL012",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.28151988743627815,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.34382266628342184,
+      "S_claim_hybrid": 0.34382266628342184,
+      "S_transition": 0.5738093655551241,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000008_C003"
+    },
+    {
+      "claim_id": "P000012_CL011",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.28081340011029327,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3456476387143835,
+      "S_claim_hybrid": 0.3456476387143835,
+      "S_transition": 0.5687856154518974,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C001"
+    },
+    {
+      "claim_id": "P000012_CL010",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.28019141670632636,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.361831431231704,
+      "S_claim_hybrid": 0.2818181818181818,
+      "S_transition": 0.6516109521656209,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": 0.0,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C001"
+    },
+    {
+      "claim_id": "P000011_CL005",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.28003806812308374,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3791062033875818,
+      "S_claim_hybrid": 0.3791062033875818,
+      "S_transition": 0.5213313119345315,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C003"
+    },
+    {
+      "claim_id": "P000008_CL010",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.27999037210959904,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.33961649913505426,
+      "S_claim_hybrid": 0.33961649913505426,
+      "S_transition": 0.5738093655551241,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000008_C003"
+    },
+    {
+      "claim_id": "P000007_CL008",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.279972635653839,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4561761575899806,
+      "S_claim_hybrid": 0.29807692307692313,
+      "S_transition": 0.6291304332948454,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": 0.0,
+        "matches": []
+      },
+      "scope_context_id": "P000007_C002"
+    },
+    {
+      "claim_id": "P000003_CL005",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.27888615661741195,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3523638546966155,
+      "S_claim_hybrid": 0.3523638546966155,
+      "S_transition": 0.5527641013350231,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C002"
+    },
+    {
+      "claim_id": "P000004_CL003",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.2774159375543052,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.34883154497054614,
+      "S_claim_hybrid": 0.34065934065934067,
+      "S_transition": 0.5629793168199984,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000004_C002"
+    },
+    {
+      "claim_id": "P000008_CL001",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.2766940595876504,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3408809549806043,
+      "S_claim_hybrid": 0.3522727272727273,
+      "S_transition": 0.5448479154577485,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000008_C002"
+    },
+    {
+      "claim_id": "P000011_CL003",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.27638040109037004,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3802727970491203,
+      "S_claim_hybrid": 0.369047619047619,
+      "S_transition": 0.5213313119345315,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C003"
+    },
+    {
+      "claim_id": "P000008_CL005",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.2751537504145553,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.39617758226064537,
+      "S_claim_hybrid": 0.3263157894736842,
+      "S_transition": 0.5738093655551241,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000008_C003"
+    },
+    {
+      "claim_id": "P000009_CL015",
+      "channels": [
+        "claim_ann",
+        "claim_lexical"
+      ],
+      "R_claim": 0.27442224833529183,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4489487988357445,
+      "S_claim_hybrid": 0.5488444966705837,
+      "S_transition": null,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C005"
+    },
+    {
+      "claim_id": "P000010_CL002",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.27327231713348293,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4386277561425954,
+      "S_claim_hybrid": 0.264957264957265,
+      "S_transition": 0.6487221428797508,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000010_CL005",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.27086361472478054,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4339847526816199,
+      "S_claim_hybrid": 0.25833333333333336,
+      "S_transition": 0.6487221428797508,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000008_CL004",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.2698070072460526,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.38188332387459883,
+      "S_claim_hybrid": 0.33333333333333337,
+      "S_transition": 0.5448479154577485,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000008_C002"
+    },
+    {
+      "claim_id": "P000006_CL015",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.26909539835984825,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.29849666097844924,
+      "S_claim_hybrid": 0.29849666097844924,
+      "S_transition": 0.588687579348178,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C007"
+    },
+    {
+      "claim_id": "P000008_CL011",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.2689442606809951,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3092396927063935,
+      "S_claim_hybrid": 0.3092396927063935,
+      "S_transition": 0.5738093655551241,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000008_C003"
+    },
+    {
+      "claim_id": "P000004_CL012",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.26740574572593157,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4583283209394743,
+      "S_claim_hybrid": 0.31313131313131315,
+      "S_transition": 0.5629793168199984,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000004_C002"
+    },
+    {
+      "claim_id": "P000006_CL009",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.2672040798405714,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.45806718017397346,
+      "S_claim_hybrid": 0.31,
+      "S_transition": 0.5664149594154286,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C004"
+    },
+    {
+      "claim_id": "P000007_CL002",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.26301949126055546,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.411434399656337,
+      "S_claim_hybrid": 0.22142857142857142,
+      "S_transition": 0.6691667060506082,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000007_C002"
+    },
+    {
+      "claim_id": "P000004_CL005",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.2629837677823296,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.34289917818735527,
+      "S_claim_hybrid": 0.30097087378640774,
+      "S_transition": 0.5629793168199984,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000004_C002"
+    },
+    {
+      "claim_id": "P000004_CL011",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.2629837677823296,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.45678986646303926,
+      "S_claim_hybrid": 0.30097087378640774,
+      "S_transition": 0.5629793168199984,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000004_C002"
+    },
+    {
+      "claim_id": "P000008_CL008",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.26293054442328995,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.29270197299770445,
+      "S_claim_hybrid": 0.29270197299770445,
+      "S_transition": 0.5738093655551241,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000008_C003"
+    },
+    {
+      "claim_id": "P000001_CL004",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.2613096100231205,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4008194590631584,
+      "S_claim_hybrid": 0.19745222929936307,
+      "S_transition": 0.6948655976856244,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000001_C004"
+    },
+    {
+      "claim_id": "P000011_CL001",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.25839495011522834,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.37806792998544464,
+      "S_claim_hybrid": 0.3195876288659794,
+      "S_transition": 0.5213313119345315,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C003"
+    },
+    {
+      "claim_id": "P000008_CL009",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.2582094540573596,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.27971897449139593,
+      "S_claim_hybrid": 0.27971897449139593,
+      "S_transition": 0.5738093655551241,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000008_C003"
+    },
+    {
+      "claim_id": "P000010_CL007",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.25802297814313674,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.41263052804575395,
+      "S_claim_hybrid": 0.22302158273381298,
+      "S_transition": 0.6487221428797508,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000009_CL018",
+      "channels": [
+        "claim_ann",
+        "claim_lexical"
+      ],
+      "R_claim": 0.25663656267104545,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.43918568783750567,
+      "S_claim_hybrid": 0.5132731253420909,
+      "S_transition": null,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C005"
+    },
+    {
+      "claim_id": "P000008_CL002",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.2559421009921347,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.2952048411350591,
+      "S_claim_hybrid": 0.2952048411350591,
+      "S_transition": 0.5448479154577485,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000008_C002"
+    },
+    {
+      "claim_id": "P000008_CL003",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.2517327270492952,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.28362906279225053,
+      "S_claim_hybrid": 0.28362906279225053,
+      "S_transition": 0.5448479154577485,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000008_C002"
+    },
+    {
+      "claim_id": "P000009_CL006",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.25090533252144614,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4083922404570718,
+      "S_claim_hybrid": 0.21088435374149658,
+      "S_transition": 0.6388070809233071,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C002"
+    },
+    {
+      "claim_id": "P000012_CL006",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.24997315012442337,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3628775985046668,
+      "S_claim_hybrid": 0.1987179487179487,
+      "S_transition": 0.6516109521656209,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": 0.0,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C001"
+    },
+    {
+      "claim_id": "P000003_CL004",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.24963741838642572,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.44608036454513716,
+      "S_claim_hybrid": 0.2719298245614035,
+      "S_transition": 0.5527641013350231,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C002"
+    },
+    {
+      "claim_id": "P000012_CL007",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.24951288851766498,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3865161824168763,
+      "S_claim_hybrid": 0.19745222929936307,
+      "S_transition": 0.6516109521656209,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": 0.0,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C001"
+    },
+    {
+      "claim_id": "P000002_CL002",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.24602133131253673,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3394772507098655,
+      "S_claim_hybrid": 0.3394772507098655,
+      "S_transition": 0.44944188053281403,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000002_C002"
+    },
+    {
+      "claim_id": "P000012_CL014",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.24444201573244817,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.28667394325251994,
+      "S_claim_hybrid": 0.28667394325251994,
+      "S_transition": 0.5140554666822835,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C001"
+    },
+    {
+      "claim_id": "P000012_CL013",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.24370185917770326,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.2846385127269714,
+      "S_claim_hybrid": 0.2846385127269714,
+      "S_transition": 0.5140554666822835,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C001"
+    },
+    {
+      "claim_id": "P000003_CL003",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.2431532496934564,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.43161678052997043,
+      "S_claim_hybrid": 0.2540983606557377,
+      "S_transition": 0.5527641013350231,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C002"
+    },
+    {
+      "claim_id": "P000004_CL010",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.24160799549636314,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.36162607184738826,
+      "S_claim_hybrid": 0.2421875,
+      "S_transition": 0.5629793168199984,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000004_C002"
+    },
+    {
+      "claim_id": "P000003_CL007",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.2400832612970753,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.40285420737732575,
+      "S_claim_hybrid": 0.1987179487179487,
+      "S_transition": 0.6153480264653446,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C008"
+    },
+    {
+      "claim_id": "P000006_CL010",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.23987625614911137,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4251393884665361,
+      "S_claim_hybrid": 0.23484848484848486,
+      "S_transition": 0.5664149594154286,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C004"
+    },
+    {
+      "claim_id": "P000003_CL015",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.23959714638144142,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4246212587679481,
+      "S_claim_hybrid": 0.23308270676691728,
+      "S_transition": 0.5677459277093956,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C002"
+    },
+    {
+      "claim_id": "P000003_CL002",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.23951547788736133,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4291541533737527,
+      "S_claim_hybrid": 0.2440944881889764,
+      "S_transition": 0.5527641013350231,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C002"
+    },
+    {
+      "claim_id": "P000003_CL014",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.2383414819678823,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4224007268505128,
+      "S_claim_hybrid": 0.22962962962962966,
+      "S_transition": 0.5677459277093956,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C002"
+    },
+    {
+      "claim_id": "P000003_CL001",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.23746713253192933,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3675489430993973,
+      "S_claim_hybrid": 0.23846153846153847,
+      "S_transition": 0.5527641013350231,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C002"
+    },
+    {
+      "claim_id": "P000009_CL012",
+      "channels": [
+        "claim_ann",
+        "claim_lexical"
+      ],
+      "R_claim": 0.23669639214314855,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4272940095243882,
+      "S_claim_hybrid": 0.4733927842862971,
+      "S_transition": null,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C004"
+    },
+    {
+      "claim_id": "P000008_CL007",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.23587886666228094,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3372754972499212,
+      "S_claim_hybrid": 0.2183098591549296,
+      "S_transition": 0.5738093655551241,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000008_C003"
+    },
+    {
+      "claim_id": "P000004_CL009",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.2346385710359315,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.37849450129470125,
+      "S_claim_hybrid": 0.22302158273381298,
+      "S_transition": 0.5629793168199984,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000004_C002"
+    },
+    {
+      "claim_id": "P000012_CL016",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.23259634933361828,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3457550400175457,
+      "S_claim_hybrid": 0.2540983606557377,
+      "S_transition": 0.5140554666822835,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C001"
+    },
+    {
+      "claim_id": "P000006_CL016",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.23189753314789197,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4003408433070101,
+      "S_claim_hybrid": 0.1962025316455696,
+      "S_transition": 0.588687579348178,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C007"
+    },
+    {
+      "claim_id": "P000012_CL015",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.23184007586340208,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.2520186086126432,
+      "S_claim_hybrid": 0.2520186086126432,
+      "S_transition": 0.5140554666822835,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C001"
+    },
+    {
+      "claim_id": "P000002_CL001",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.22895144364928227,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.29253505963591575,
+      "S_claim_hybrid": 0.29253505963591575,
+      "S_transition": 0.44944188053281403,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000002_C002"
+    },
+    {
+      "claim_id": "P000011_CL014",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.22632832700872124,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3645197710290876,
+      "S_claim_hybrid": 0.2366412213740458,
+      "S_transition": 0.5143489038665836,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": 0.0,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C013"
+    },
+    {
+      "claim_id": "P000011_CL013",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.2242526896758549,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.37174082068674125,
+      "S_claim_hybrid": 0.2198581560283688,
+      "S_transition": 0.5291156541069763,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C015"
+    },
+    {
+      "claim_id": "P000001_CL007",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.2184908521113984,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3744458359862598,
+      "S_claim_hybrid": 0.2246376811594203,
+      "S_transition": 0.5016162161959006,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000001_C002"
+    },
+    {
+      "claim_id": "P000011_CL011",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.21846694872773992,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4060162479585026,
+      "S_claim_hybrid": 0.20394736842105263,
+      "S_transition": 0.5291156541069763,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C015"
+    },
+    {
+      "claim_id": "P000011_CL002",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.21834834305831202,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4083089416892231,
+      "S_claim_hybrid": 0.20945945945945948,
+      "S_transition": 0.5213313119345315,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C003"
+    },
+    {
+      "claim_id": "P000001_CL009",
+      "channels": [
+        "claim_lexical",
+        "transition_ann"
+      ],
+      "R_claim": 0.21401488337098654,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3576299676819745,
+      "S_claim_hybrid": 0.21232876712328766,
+      "S_transition": 0.5016162161959006,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000001_C002"
+    },
+    {
+      "claim_id": "P000009_CL010",
+      "channels": [
+        "claim_lexical"
+      ],
+      "R_claim": 0.14485981308411214,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3210977510661532,
+      "S_claim_hybrid": 0.2897196261682243,
+      "S_transition": null,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C004"
+    },
+    {
+      "claim_id": "P000009_CL017",
+      "channels": [
+        "claim_ann"
+      ],
+      "R_claim": 0.11313868613138686,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4203613685774804,
+      "S_claim_hybrid": 0.22627737226277372,
+      "S_transition": null,
+      "S_endpoint": 0.0,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C005"
+    }
+  ],
+  "paths": [
+    {
+      "claim_ids": [
+        "P000001_CL006"
+      ],
+      "state_ids": [
+        "state::specific_humidity::temporal_trend",
+        "state::period_1994_2007_relative_to_1979_1993::statistically_significant_increase"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.5502591601191674,
+      "length_factor": 1.0,
+      "R_path": 0.5502591601191674,
+      "context_unknown": true,
+      "coherence_unknown": false,
+      "retrieval_mode": "single_claim_fallback"
+    },
+    {
+      "claim_ids": [
+        "P000005_CL004"
+      ],
+      "state_ids": [
+        "state::land_cover_change::potential_vegetation_to_rainfed_cropland",
+        "state::precipitation::minimal_change_over_most_of_india"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.6118949926711936,
+      "length_factor": 1.0,
+      "R_path": 0.6118949926711936,
+      "context_unknown": true,
+      "coherence_unknown": false,
+      "retrieval_mode": "single_claim_fallback"
+    },
+    {
+      "claim_ids": [
+        "P000005_CL001"
+      ],
+      "state_ids": [
+        "state::land_cover_change::potential_vegetation_to_rainfed_cropland",
+        "state::surface_energy_budget_partitioning::minimal_change_over_most_of_india"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.5973646516327208,
+      "length_factor": 1.0,
+      "R_path": 0.5973646516327208,
+      "context_unknown": true,
+      "coherence_unknown": false,
+      "retrieval_mode": "single_claim_fallback"
+    },
+    {
+      "claim_ids": [
+        "P000005_CL005"
+      ],
+      "state_ids": [
+        "state::land_cover_change::potential_vegetation_to_rainfed_cropland",
+        "state::precipitation::decrease_near_ganges_mouth"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.5382106742969252,
+      "length_factor": 1.0,
+      "R_path": 0.5382106742969252,
+      "context_unknown": true,
+      "coherence_unknown": false,
+      "retrieval_mode": "single_claim_fallback"
+    },
+    {
+      "claim_ids": [
+        "P000005_CL002"
+      ],
+      "state_ids": [
+        "state::land_cover_change::potential_vegetation_to_rainfed_cropland",
+        "state::latent_heat_flux::decrease_near_ganges_mouth"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.5323216426936079,
+      "length_factor": 1.0,
+      "R_path": 0.5323216426936079,
+      "context_unknown": true,
+      "coherence_unknown": false,
+      "retrieval_mode": "single_claim_fallback"
+    },
+    {
+      "claim_ids": [
+        "P000005_CL006"
+      ],
+      "state_ids": [
+        "state::land_cover_change::potential_vegetation_to_rainfed_cropland",
+        "state::domain_averaged_latent_heat_flux::decrease_of_1_5_wm_2"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.5273433744109337,
+      "length_factor": 1.0,
+      "R_path": 0.5273433744109337,
+      "context_unknown": true,
+      "coherence_unknown": false,
+      "retrieval_mode": "single_claim_fallback"
+    },
+    {
+      "claim_ids": [
+        "P000005_CL003"
+      ],
+      "state_ids": [
+        "state::land_cover_change::potential_vegetation_to_rainfed_cropland",
+        "state::sensible_heat_flux::increase_near_ganges_mouth"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.523876178383482,
+      "length_factor": 1.0,
+      "R_path": 0.523876178383482,
+      "context_unknown": true,
+      "coherence_unknown": false,
+      "retrieval_mode": "single_claim_fallback"
+    },
+    {
+      "claim_ids": [
+        "P000012_CL009"
+      ],
+      "state_ids": [
+        "state::land_cover_transformation::barren_to_agricultural_conversion",
+        "state::vegetation_greenness::increase"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.4506193258141752,
+      "length_factor": 1.0,
+      "R_path": 0.4506193258141752,
+      "context_unknown": true,
+      "coherence_unknown": false,
+      "retrieval_mode": "single_claim_fallback"
+    },
+    {
+      "claim_ids": [
+        "P000006_CL004"
+      ],
+      "state_ids": [
+        "state::land_cover_conversion::pre_agricultural_to_contemporary",
+        "state::winter_rabi_vapor_fluxes::increased_by_55_percent"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.5708671702652532,
+      "length_factor": 1.0,
+      "R_path": 0.5708671702652532,
+      "context_unknown": true,
+      "coherence_unknown": false,
+      "retrieval_mode": "single_claim_fallback"
+    },
+    {
+      "claim_ids": [
+        "P000006_CL001"
+      ],
+      "state_ids": [
+        "state::land_cover_conversion::pre_agricultural_to_contemporary",
+        "state::mean_annual_vapor_fluxes::increased_by_17_percent"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.5684632627874175,
+      "length_factor": 1.0,
+      "R_path": 0.5684632627874175,
+      "context_unknown": true,
+      "coherence_unknown": false,
+      "retrieval_mode": "single_claim_fallback"
+    },
+    {
+      "claim_ids": [
+        "P000006_CL002"
+      ],
+      "state_ids": [
+        "state::land_cover_conversion::pre_agricultural_to_contemporary",
+        "state::area_averaged_latent_heat_flux::increased_by_9_w_m_2"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.566331068826039,
+      "length_factor": 1.0,
+      "R_path": 0.566331068826039,
+      "context_unknown": true,
+      "coherence_unknown": false,
+      "retrieval_mode": "single_claim_fallback"
+    },
+    {
+      "claim_ids": [
+        "P000005_CL012"
+      ],
+      "state_ids": [
+        "state::land_cover_conversion::potential_vegetation_to_irrigated_cropland",
+        "state::accumulated_precipitation::decrease"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.5622227961690982,
+      "length_factor": 1.0,
+      "R_path": 0.5622227961690982,
+      "context_unknown": true,
+      "coherence_unknown": false,
+      "retrieval_mode": "single_claim_fallback"
+    },
+    {
+      "claim_ids": [
+        "P000005_CL010"
+      ],
+      "state_ids": [
+        "state::land_cover_conversion::potential_vegetation_to_irrigated_cropland",
+        "state::lower_atmospheric_water_vapor_content::increase"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.5503485804333709,
+      "length_factor": 1.0,
+      "R_path": 0.5503485804333709,
+      "context_unknown": true,
+      "coherence_unknown": false,
+      "retrieval_mode": "single_claim_fallback"
+    },
+    {
+      "claim_ids": [
+        "P000005_CL009"
+      ],
+      "state_ids": [
+        "state::land_cover_conversion::potential_vegetation_to_irrigated_cropland",
+        "state::surface_air_temperature::decrease"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.5200808968642775,
+      "length_factor": 1.0,
+      "R_path": 0.5200808968642775,
+      "context_unknown": true,
+      "coherence_unknown": false,
+      "retrieval_mode": "single_claim_fallback"
+    },
+    {
+      "claim_ids": [
+        "P000006_CL003"
+      ],
+      "state_ids": [
+        "state::land_cover_conversion::pre_agricultural_to_contemporary",
+        "state::summer_kharif_vapor_fluxes::increased_by_7_percent"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.5123735541767005,
+      "length_factor": 1.0,
+      "R_path": 0.5123735541767005,
+      "context_unknown": true,
+      "coherence_unknown": false,
+      "retrieval_mode": "single_claim_fallback"
+    },
+    {
+      "claim_ids": [
+        "P000005_CL008"
+      ],
+      "state_ids": [
+        "state::land_cover_conversion::potential_vegetation_to_irrigated_cropland",
+        "state::daytime_bowen_ratio::decrease"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.4962265731639706,
+      "length_factor": 1.0,
+      "R_path": 0.4962265731639706,
+      "context_unknown": true,
+      "coherence_unknown": false,
+      "retrieval_mode": "single_claim_fallback"
+    },
+    {
+      "claim_ids": [
+        "P000005_CL007"
+      ],
+      "state_ids": [
+        "state::land_cover_conversion::potential_vegetation_to_irrigated_cropland",
+        "state::sensible_heat_flux::decrease"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.4876122152144761,
+      "length_factor": 1.0,
+      "R_path": 0.4876122152144761,
+      "context_unknown": true,
+      "coherence_unknown": false,
+      "retrieval_mode": "single_claim_fallback"
+    },
+    {
+      "claim_ids": [
+        "P000005_CL011"
+      ],
+      "state_ids": [
+        "state::land_cover_conversion::potential_vegetation_to_irrigated_cropland",
+        "state::planetary_boundary_layer_height::decrease"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.3831188841106406,
+      "length_factor": 1.0,
+      "R_path": 0.3831188841106406,
+      "context_unknown": true,
+      "coherence_unknown": false,
+      "retrieval_mode": "single_claim_fallback"
+    },
+    {
+      "claim_ids": [
+        "P000004_CL007"
+      ],
+      "state_ids": [
+        "state::land_cover_transition::barren_land_replaced_by_snow_cover",
+        "state::temperature::decrease_0_5_c"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.43773946988080625,
+      "length_factor": 1.0,
+      "R_path": 0.43773946988080625,
+      "context_unknown": true,
+      "coherence_unknown": false,
+      "retrieval_mode": "single_claim_fallback"
+    },
+    {
+      "claim_ids": [
+        "P000004_CL008"
+      ],
+      "state_ids": [
+        "state::land_cover_transition::shrubland_or_barren_land_converted_to_cropland",
+        "state::precipitation::increase_100_150_mm"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.517176177314545,
+      "length_factor": 1.0,
+      "R_path": 0.517176177314545,
+      "context_unknown": true,
+      "coherence_unknown": false,
+      "retrieval_mode": "single_claim_fallback"
+    }
+  ],
+  "contradictions_and_alternatives": [
+    {
+      "claim_id": "P000005_CL005",
+      "focal_claim_id": "P000005_CL004",
+      "classification": "alternative",
+      "claim": {
+        "id": "P000005_CL005",
+        "paper_id": "P000005",
+        "scope_type": "transition",
+        "scope_id": "P000005_T001",
+        "from": {
+          "concept": "land cover change",
+          "state": "potential vegetation to rainfed cropland"
+        },
+        "to": {
+          "concept": "precipitation",
+          "state": "decrease near ganges mouth"
+        },
+        "relation": "causal",
+        "description": "Near the mouth of the Ganges River, converting moist tropical forest to rainfed cropland reduces simulated precipitation by 20–60 mm.",
+        "evidence_role": "OWN_RESULT",
+        "conditioning_facet_ids": [],
+        "evidence_block_ids": [
+          "P000005:S12:P0071"
+        ]
+      },
+      "scores": {
+        "claim_id": "P000005_CL005",
+        "channels": [
+          "claim_ann",
+          "claim_lexical",
+          "source_endpoint",
+          "transition_ann"
+        ],
+        "R_claim": 0.5382106742969252,
+        "A_claim": null,
+        "applicability_known": false,
+        "context_coverage": 0.0,
+        "S_claim_semantic": 0.47266226960642055,
+        "S_claim_hybrid": 0.6425213675213676,
+        "S_transition": 0.5184833597651906,
+        "S_endpoint": 0.448695466971284,
+        "conditioning_match": {
+          "score": null,
+          "known_coverage": null,
+          "matches": []
+        },
+        "scope_context_id": "P000005_C002"
+      }
+    },
+    {
+      "claim_id": "P000005_CL004",
+      "focal_claim_id": "P000005_CL005",
+      "classification": "alternative",
+      "claim": {
+        "id": "P000005_CL004",
+        "paper_id": "P000005",
+        "scope_type": "transition",
+        "scope_id": "P000005_T001",
+        "from": {
+          "concept": "land cover change",
+          "state": "potential vegetation to rainfed cropland"
+        },
+        "to": {
+          "concept": "precipitation",
+          "state": "minimal change over most of india"
+        },
+        "relation": "causal",
+        "description": "Over most of India, converting potential vegetation to rainfed cropland changes simulated precipitation by only ±20 mm during the monsoon period, indicating a lack of substantial impact compared to irrigation effects.",
+        "evidence_role": "OWN_RESULT",
+        "conditioning_facet_ids": [],
+        "evidence_block_ids": [
+          "P000005:S12:P0070",
+          "P000005:S12:P0071"
+        ]
+      },
+      "scores": {
+        "claim_id": "P000005_CL004",
+        "channels": [
+          "claim_ann",
+          "claim_lexical",
+          "source_endpoint",
+          "transition_ann"
+        ],
+        "R_claim": 0.6118949926711936,
+        "A_claim": null,
+        "applicability_known": false,
+        "context_coverage": 0.0,
+        "S_claim_semantic": 0.5803465677512331,
+        "S_claim_hybrid": 0.8451532430506059,
+        "S_transition": 0.5184833597651906,
+        "S_endpoint": 0.448695466971284,
+        "conditioning_match": {
+          "score": null,
+          "known_coverage": null,
+          "matches": []
+        },
+        "scope_context_id": "P000005_C002"
+      }
+    }
+  ],
+  "synthesis_package": {
+    "paths": [
+      {
+        "claim_ids": [
+          "P000001_CL006"
+        ],
+        "state_ids": [
+          "state::specific_humidity::temporal_trend",
+          "state::period_1994_2007_relative_to_1979_1993::statistically_significant_increase"
+        ],
+        "A_path": null,
+        "C_path": 1.0,
+        "M_path": 0.5502591601191674,
+        "length_factor": 1.0,
+        "R_path": 0.5502591601191674,
+        "context_unknown": true,
+        "coherence_unknown": false,
+        "retrieval_mode": "single_claim_fallback"
+      },
+      {
+        "claim_ids": [
+          "P000005_CL004"
+        ],
+        "state_ids": [
+          "state::land_cover_change::potential_vegetation_to_rainfed_cropland",
+          "state::precipitation::minimal_change_over_most_of_india"
+        ],
+        "A_path": null,
+        "C_path": 1.0,
+        "M_path": 0.6118949926711936,
+        "length_factor": 1.0,
+        "R_path": 0.6118949926711936,
+        "context_unknown": true,
+        "coherence_unknown": false,
+        "retrieval_mode": "single_claim_fallback"
+      },
+      {
+        "claim_ids": [
+          "P000005_CL001"
+        ],
+        "state_ids": [
+          "state::land_cover_change::potential_vegetation_to_rainfed_cropland",
+          "state::surface_energy_budget_partitioning::minimal_change_over_most_of_india"
+        ],
+        "A_path": null,
+        "C_path": 1.0,
+        "M_path": 0.5973646516327208,
+        "length_factor": 1.0,
+        "R_path": 0.5973646516327208,
+        "context_unknown": true,
+        "coherence_unknown": false,
+        "retrieval_mode": "single_claim_fallback"
+      },
+      {
+        "claim_ids": [
+          "P000005_CL005"
+        ],
+        "state_ids": [
+          "state::land_cover_change::potential_vegetation_to_rainfed_cropland",
+          "state::precipitation::decrease_near_ganges_mouth"
+        ],
+        "A_path": null,
+        "C_path": 1.0,
+        "M_path": 0.5382106742969252,
+        "length_factor": 1.0,
+        "R_path": 0.5382106742969252,
+        "context_unknown": true,
+        "coherence_unknown": false,
+        "retrieval_mode": "single_claim_fallback"
+      },
+      {
+        "claim_ids": [
+          "P000005_CL002"
+        ],
+        "state_ids": [
+          "state::land_cover_change::potential_vegetation_to_rainfed_cropland",
+          "state::latent_heat_flux::decrease_near_ganges_mouth"
+        ],
+        "A_path": null,
+        "C_path": 1.0,
+        "M_path": 0.5323216426936079,
+        "length_factor": 1.0,
+        "R_path": 0.5323216426936079,
+        "context_unknown": true,
+        "coherence_unknown": false,
+        "retrieval_mode": "single_claim_fallback"
+      },
+      {
+        "claim_ids": [
+          "P000005_CL006"
+        ],
+        "state_ids": [
+          "state::land_cover_change::potential_vegetation_to_rainfed_cropland",
+          "state::domain_averaged_latent_heat_flux::decrease_of_1_5_wm_2"
+        ],
+        "A_path": null,
+        "C_path": 1.0,
+        "M_path": 0.5273433744109337,
+        "length_factor": 1.0,
+        "R_path": 0.5273433744109337,
+        "context_unknown": true,
+        "coherence_unknown": false,
+        "retrieval_mode": "single_claim_fallback"
+      },
+      {
+        "claim_ids": [
+          "P000005_CL003"
+        ],
+        "state_ids": [
+          "state::land_cover_change::potential_vegetation_to_rainfed_cropland",
+          "state::sensible_heat_flux::increase_near_ganges_mouth"
+        ],
+        "A_path": null,
+        "C_path": 1.0,
+        "M_path": 0.523876178383482,
+        "length_factor": 1.0,
+        "R_path": 0.523876178383482,
+        "context_unknown": true,
+        "coherence_unknown": false,
+        "retrieval_mode": "single_claim_fallback"
+      },
+      {
+        "claim_ids": [
+          "P000012_CL009"
+        ],
+        "state_ids": [
+          "state::land_cover_transformation::barren_to_agricultural_conversion",
+          "state::vegetation_greenness::increase"
+        ],
+        "A_path": null,
+        "C_path": 1.0,
+        "M_path": 0.4506193258141752,
+        "length_factor": 1.0,
+        "R_path": 0.4506193258141752,
+        "context_unknown": true,
+        "coherence_unknown": false,
+        "retrieval_mode": "single_claim_fallback"
+      },
+      {
+        "claim_ids": [
+          "P000006_CL004"
+        ],
+        "state_ids": [
+          "state::land_cover_conversion::pre_agricultural_to_contemporary",
+          "state::winter_rabi_vapor_fluxes::increased_by_55_percent"
+        ],
+        "A_path": null,
+        "C_path": 1.0,
+        "M_path": 0.5708671702652532,
+        "length_factor": 1.0,
+        "R_path": 0.5708671702652532,
+        "context_unknown": true,
+        "coherence_unknown": false,
+        "retrieval_mode": "single_claim_fallback"
+      },
+      {
+        "claim_ids": [
+          "P000006_CL001"
+        ],
+        "state_ids": [
+          "state::land_cover_conversion::pre_agricultural_to_contemporary",
+          "state::mean_annual_vapor_fluxes::increased_by_17_percent"
+        ],
+        "A_path": null,
+        "C_path": 1.0,
+        "M_path": 0.5684632627874175,
+        "length_factor": 1.0,
+        "R_path": 0.5684632627874175,
+        "context_unknown": true,
+        "coherence_unknown": false,
+        "retrieval_mode": "single_claim_fallback"
+      },
+      {
+        "claim_ids": [
+          "P000006_CL002"
+        ],
+        "state_ids": [
+          "state::land_cover_conversion::pre_agricultural_to_contemporary",
+          "state::area_averaged_latent_heat_flux::increased_by_9_w_m_2"
+        ],
+        "A_path": null,
+        "C_path": 1.0,
+        "M_path": 0.566331068826039,
+        "length_factor": 1.0,
+        "R_path": 0.566331068826039,
+        "context_unknown": true,
+        "coherence_unknown": false,
+        "retrieval_mode": "single_claim_fallback"
+      },
+      {
+        "claim_ids": [
+          "P000005_CL012"
+        ],
+        "state_ids": [
+          "state::land_cover_conversion::potential_vegetation_to_irrigated_cropland",
+          "state::accumulated_precipitation::decrease"
+        ],
+        "A_path": null,
+        "C_path": 1.0,
+        "M_path": 0.5622227961690982,
+        "length_factor": 1.0,
+        "R_path": 0.5622227961690982,
+        "context_unknown": true,
+        "coherence_unknown": false,
+        "retrieval_mode": "single_claim_fallback"
+      },
+      {
+        "claim_ids": [
+          "P000005_CL010"
+        ],
+        "state_ids": [
+          "state::land_cover_conversion::potential_vegetation_to_irrigated_cropland",
+          "state::lower_atmospheric_water_vapor_content::increase"
+        ],
+        "A_path": null,
+        "C_path": 1.0,
+        "M_path": 0.5503485804333709,
+        "length_factor": 1.0,
+        "R_path": 0.5503485804333709,
+        "context_unknown": true,
+        "coherence_unknown": false,
+        "retrieval_mode": "single_claim_fallback"
+      },
+      {
+        "claim_ids": [
+          "P000005_CL009"
+        ],
+        "state_ids": [
+          "state::land_cover_conversion::potential_vegetation_to_irrigated_cropland",
+          "state::surface_air_temperature::decrease"
+        ],
+        "A_path": null,
+        "C_path": 1.0,
+        "M_path": 0.5200808968642775,
+        "length_factor": 1.0,
+        "R_path": 0.5200808968642775,
+        "context_unknown": true,
+        "coherence_unknown": false,
+        "retrieval_mode": "single_claim_fallback"
+      },
+      {
+        "claim_ids": [
+          "P000006_CL003"
+        ],
+        "state_ids": [
+          "state::land_cover_conversion::pre_agricultural_to_contemporary",
+          "state::summer_kharif_vapor_fluxes::increased_by_7_percent"
+        ],
+        "A_path": null,
+        "C_path": 1.0,
+        "M_path": 0.5123735541767005,
+        "length_factor": 1.0,
+        "R_path": 0.5123735541767005,
+        "context_unknown": true,
+        "coherence_unknown": false,
+        "retrieval_mode": "single_claim_fallback"
+      },
+      {
+        "claim_ids": [
+          "P000005_CL008"
+        ],
+        "state_ids": [
+          "state::land_cover_conversion::potential_vegetation_to_irrigated_cropland",
+          "state::daytime_bowen_ratio::decrease"
+        ],
+        "A_path": null,
+        "C_path": 1.0,
+        "M_path": 0.4962265731639706,
+        "length_factor": 1.0,
+        "R_path": 0.4962265731639706,
+        "context_unknown": true,
+        "coherence_unknown": false,
+        "retrieval_mode": "single_claim_fallback"
+      }
+    ],
+    "contradictions_and_alternatives": [
+      {
+        "claim_id": "P000005_CL005",
+        "focal_claim_id": "P000005_CL004",
+        "classification": "alternative",
+        "claim": {
+          "id": "P000005_CL005",
+          "paper_id": "P000005",
+          "scope_type": "transition",
+          "scope_id": "P000005_T001",
+          "from": {
+            "concept": "land cover change",
+            "state": "potential vegetation to rainfed cropland"
+          },
+          "to": {
+            "concept": "precipitation",
+            "state": "decrease near ganges mouth"
+          },
+          "relation": "causal",
+          "description": "Near the mouth of the Ganges River, converting moist tropical forest to rainfed cropland reduces simulated precipitation by 20–60 mm.",
+          "evidence_role": "OWN_RESULT",
+          "conditioning_facet_ids": [],
+          "evidence_block_ids": [
+            "P000005:S12:P0071"
+          ]
+        },
+        "scores": {
+          "claim_id": "P000005_CL005",
+          "channels": [
+            "claim_ann",
+            "claim_lexical",
+            "source_endpoint",
+            "transition_ann"
+          ],
+          "R_claim": 0.5382106742969252,
+          "A_claim": null,
+          "applicability_known": false,
+          "context_coverage": 0.0,
+          "S_claim_semantic": 0.47266226960642055,
+          "S_claim_hybrid": 0.6425213675213676,
+          "S_transition": 0.5184833597651906,
+          "S_endpoint": 0.448695466971284,
+          "conditioning_match": {
+            "score": null,
+            "known_coverage": null,
+            "matches": []
+          },
+          "scope_context_id": "P000005_C002"
+        }
+      },
+      {
+        "claim_id": "P000005_CL004",
+        "focal_claim_id": "P000005_CL005",
+        "classification": "alternative",
+        "claim": {
+          "id": "P000005_CL004",
+          "paper_id": "P000005",
+          "scope_type": "transition",
+          "scope_id": "P000005_T001",
+          "from": {
+            "concept": "land cover change",
+            "state": "potential vegetation to rainfed cropland"
+          },
+          "to": {
+            "concept": "precipitation",
+            "state": "minimal change over most of india"
+          },
+          "relation": "causal",
+          "description": "Over most of India, converting potential vegetation to rainfed cropland changes simulated precipitation by only ±20 mm during the monsoon period, indicating a lack of substantial impact compared to irrigation effects.",
+          "evidence_role": "OWN_RESULT",
+          "conditioning_facet_ids": [],
+          "evidence_block_ids": [
+            "P000005:S12:P0070",
+            "P000005:S12:P0071"
+          ]
+        },
+        "scores": {
+          "claim_id": "P000005_CL004",
+          "channels": [
+            "claim_ann",
+            "claim_lexical",
+            "source_endpoint",
+            "transition_ann"
+          ],
+          "R_claim": 0.6118949926711936,
+          "A_claim": null,
+          "applicability_known": false,
+          "context_coverage": 0.0,
+          "S_claim_semantic": 0.5803465677512331,
+          "S_claim_hybrid": 0.8451532430506059,
+          "S_transition": 0.5184833597651906,
+          "S_endpoint": 0.448695466971284,
+          "conditioning_match": {
+            "score": null,
+            "known_coverage": null,
+            "matches": []
+          },
+          "scope_context_id": "P000005_C002"
+        }
+      }
+    ]
+  },
+  "source_blocks": {
+    "P000001_CL006": [
+      {
+        "id": "P000001:S16:P0066",
+        "paper_id": "P000001",
+        "order": 65,
+        "page": 6,
+        "section_path": [
+          "## 4.3. Variations in humidity"
+        ],
+        "block_type": "paragraph",
+        "text": "Douglas et al. (2009) carried out model study using Regional Atmospheric Modeling System (RAMS) and found that moisture and surface energy flux over the Indian monsoon region are sensitive to the irrigation intensity. Thus, irrigation increased the regional moisture flux, which modifies the convective available potential energy causing a reduction in surface temperature and changes in mesoscale precipitation. Fig. 7a and b shows the year-to-year variability of specific humidity for the period 1979–2007 as well as the annual variation and % differences between 1979–1993 and 1994–2007. A statistically significant increasing trend (\\(1.2\\times 10^{-4}\\) per year) is seen after 1993, while in the first period a neutral variation (\\(-1.4\\times 10^{-5}\\) per year) in specific humidity is observed. The mean annual variation of specific humidity shows a clear pattern with high values during monsoon and low during winter (Fig. 7b). The increase in specific humidity between the two periods is more pronounced during late pre-monsoon (May–June) and early post-monsoon (September–October) seasons revealing the influence of the LULC changes in the air humidity just before and after the peak of the rainy season.",
+        "source_locator": {
+          "page": 6
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000005_CL004": [
+      {
+        "id": "P000005:S12:P0071",
+        "paper_id": "P000005",
+        "order": 70,
+        "page": 8,
+        "section_path": [
+          "## 3.2. Effects of landcover change on atmospheric conditions"
+        ],
+        "block_type": "paragraph",
+        "text": "For most of India, the change from potential to rainfed cropland has resulted in a change in simulated precipitation of only ± 20 mm (Fig. 6a). An exception is near the mouth of the Ganges, where conversion of moist tropical forest has resulted in a reduction in precipitation of 20–60 mm. This supports the findings of Lohar and Pal (1995), who suggested that irrigation in the South West Bengal region reduces the intensity of sea breeze activity, resulting in decreased thunderstorm activity and rainfall. The conversion to irrigated crop- land has resulted in increased precipitation in some areas over the north central section of the model domain and decreased precipitation over northeastern section of the model domain. As previously noted, this appears to be somewhat of a terrain effect with lower precipitation occurring in low-lying the Ganges–Bramaputra basins and higher precipitation due to a ridge of higher terrain.",
+        "source_locator": {
+          "page": 8
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000005_CL001": [
+      {
+        "id": "P000005:S11:P0058",
+        "paper_id": "P000005",
+        "order": 57,
+        "page": 6,
+        "section_path": [
+          "### 3.1. Effects of landcover change on energy fluxes"
+        ],
+        "block_type": "paragraph",
+        "text": "Fig. 3 compares the differences in simulated surface energy budgets for the three land-cover scenarios and illustrates the impact of land-cover change on the partitioning of this energy between latent heat and sensible heat. The conversion of natural land cover (POT) to rainfed cropland (CRP) (CRP-POT, Fig. 3c) appears to have little effect on the surface energy budget for this monsoon rainfall case, except near the mouth of the Ganges River, where latent heat decreased 100- 150 Wm<sup>-2</sup> and sensible heat increased on the order of 100 Wm<sup>-2</sup>. In this area, moist tropical forests were almost completely converted to agricultural land use. This decrease is likely due to the two orders of magnitude reduction in roughness height (z<sub>0</sub> in Table 1) between forest and agricultural land cover. The higher z<sub>0</sub> permits a greater exchange of latent heat flux for a given set of meteorological conditions. If the nature of the surface changes, the change in surface roughness will directly affect the exchange of latent and sensible heat fluxes (Pitman, 2003). For most of the rest of India, changes in latent and sensible heat fluxes were between ±25 Wm<sup>-2</sup>. However, major differences can be seen when irrigation is added to the landscape.",
+        "source_locator": {
+          "page": 6
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000005_CL005": [
+      {
+        "id": "P000005:S12:P0071",
+        "paper_id": "P000005",
+        "order": 70,
+        "page": 8,
+        "section_path": [
+          "## 3.2. Effects of landcover change on atmospheric conditions"
+        ],
+        "block_type": "paragraph",
+        "text": "For most of India, the change from potential to rainfed cropland has resulted in a change in simulated precipitation of only ± 20 mm (Fig. 6a). An exception is near the mouth of the Ganges, where conversion of moist tropical forest has resulted in a reduction in precipitation of 20–60 mm. This supports the findings of Lohar and Pal (1995), who suggested that irrigation in the South West Bengal region reduces the intensity of sea breeze activity, resulting in decreased thunderstorm activity and rainfall. The conversion to irrigated crop- land has resulted in increased precipitation in some areas over the north central section of the model domain and decreased precipitation over northeastern section of the model domain. As previously noted, this appears to be somewhat of a terrain effect with lower precipitation occurring in low-lying the Ganges–Bramaputra basins and higher precipitation due to a ridge of higher terrain.",
+        "source_locator": {
+          "page": 8
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000005_CL002": [
+      {
+        "id": "P000005:S11:P0058",
+        "paper_id": "P000005",
+        "order": 57,
+        "page": 6,
+        "section_path": [
+          "### 3.1. Effects of landcover change on energy fluxes"
+        ],
+        "block_type": "paragraph",
+        "text": "Fig. 3 compares the differences in simulated surface energy budgets for the three land-cover scenarios and illustrates the impact of land-cover change on the partitioning of this energy between latent heat and sensible heat. The conversion of natural land cover (POT) to rainfed cropland (CRP) (CRP-POT, Fig. 3c) appears to have little effect on the surface energy budget for this monsoon rainfall case, except near the mouth of the Ganges River, where latent heat decreased 100- 150 Wm<sup>-2</sup> and sensible heat increased on the order of 100 Wm<sup>-2</sup>. In this area, moist tropical forests were almost completely converted to agricultural land use. This decrease is likely due to the two orders of magnitude reduction in roughness height (z<sub>0</sub> in Table 1) between forest and agricultural land cover. The higher z<sub>0</sub> permits a greater exchange of latent heat flux for a given set of meteorological conditions. If the nature of the surface changes, the change in surface roughness will directly affect the exchange of latent and sensible heat fluxes (Pitman, 2003). For most of the rest of India, changes in latent and sensible heat fluxes were between ±25 Wm<sup>-2</sup>. However, major differences can be seen when irrigation is added to the landscape.",
+        "source_locator": {
+          "page": 6
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000005_CL006": [
+      {
+        "id": "P000005:S13:P0080",
+        "paper_id": "P000005",
+        "order": 79,
+        "page": 9,
+        "section_path": [
+          "## 3.3. Sensitivity analysis"
+        ],
+        "block_type": "paragraph",
+        "text": "scenarios. This decrease in SH for the IRR scenario was outside the 95% confidence interval for the mean SH flux for the POT scenario, indicating that this changes was statistically significant. A domain- averaged decrease in LH of 1.5 Wm<sup>-2</sup> was observed between the POT and CRP scenarios; a domain-averaged increase in LH of 1.3 Wm<sup>-2</sup> was observed between the POT and IRR scenarios. Both of these changes were less than 1% over the entire domain, however, Fig. 3 shows that these changes are much larger in the northwest and along the southeastern coast. Domain-averaged PR decreased by 1.1 mm",
+        "source_locator": {
+          "page": 9
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000005_CL003": [
+      {
+        "id": "P000005:S11:P0058",
+        "paper_id": "P000005",
+        "order": 57,
+        "page": 6,
+        "section_path": [
+          "### 3.1. Effects of landcover change on energy fluxes"
+        ],
+        "block_type": "paragraph",
+        "text": "Fig. 3 compares the differences in simulated surface energy budgets for the three land-cover scenarios and illustrates the impact of land-cover change on the partitioning of this energy between latent heat and sensible heat. The conversion of natural land cover (POT) to rainfed cropland (CRP) (CRP-POT, Fig. 3c) appears to have little effect on the surface energy budget for this monsoon rainfall case, except near the mouth of the Ganges River, where latent heat decreased 100- 150 Wm<sup>-2</sup> and sensible heat increased on the order of 100 Wm<sup>-2</sup>. In this area, moist tropical forests were almost completely converted to agricultural land use. This decrease is likely due to the two orders of magnitude reduction in roughness height (z<sub>0</sub> in Table 1) between forest and agricultural land cover. The higher z<sub>0</sub> permits a greater exchange of latent heat flux for a given set of meteorological conditions. If the nature of the surface changes, the change in surface roughness will directly affect the exchange of latent and sensible heat fluxes (Pitman, 2003). For most of the rest of India, changes in latent and sensible heat fluxes were between ±25 Wm<sup>-2</sup>. However, major differences can be seen when irrigation is added to the landscape.",
+        "source_locator": {
+          "page": 6
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000012_CL009": [
+      {
+        "id": "P000012:S39:P0158",
+        "paper_id": "P000012",
+        "order": 157,
+        "page": 22,
+        "section_path": [
+          "## 4.3. Spatiotemporal Variation in Evapotranspiration"
+        ],
+        "block_type": "paragraph",
+        "text": "The estimation of the ET trend from the MK test and Sen’s slope estimator revealed that most of the area (98.24%) showed a positive trend (_S \\>_ 0), while 1.76% of the pixels had a negative trend (_S \\<_ 0). This significant increasing (_p \\<_ 0.05, _S \\>_ 0) trend was mainly concentrated in the southern, southeastern, and northern regions, and was highly dependent on native vegetation, soil properties, and climatic conditions. In addition to this, a significant increasing (_p \\<_ 0.05, _S \\>_ 0) trend was observed for the canal area, and this is mainly attributed to a proportionate increase in crop area as a result of the increasing canal networks [71]. Figure 24 depicts a part of the Indira Gandhi Canal (IGC) in the western dry lands that has entirely changed over time. Before human interference, this area was covered sandy barren land, but greenness spread with the distinctively visible expansion of agricultural fields as time passed. There is a decreasing trend for ET, particularly in the Jaipur district, which is experiencing vegetative degradation due to urbanization and industrialization over the years [63,81]. Extensive industrialization has caused substantial cropland losses [82,83] and regional climate change [84,85]. Google Earth images also confirm that the built-up areas and industries have expanded over the years (Figures 25 and 26).",
+        "source_locator": {
+          "page": 22
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000006_CL004": [
+      {
+        "id": "P000006:S07:P0043",
+        "paper_id": "P000006",
+        "order": 42,
+        "page": 4,
+        "section_path": [
+          "## 4. Summary and Conclusions"
+        ],
+        "block_type": "paragraph",
+        "text": "[10] In this paper, we investigated the changes across India in vapor and energy fluxes between a potential (pre- agricultural) and a contemporary agricultural land cover. We found that mean annual vapor fluxes have increased by 17% (340 km<sup>3</sup>) with a 7% increase (117 km<sup>3</sup>) in the summer (Kharif) and a 55% increase (223 km<sup>3</sup>) in winter (Rabi), indicating a dramatic influence of dry-season agriculture on atmospheric moisture and energy fluxes. Two-thirds of the annual increase was attributed to irrigation; groundwater- based irrigation contributed 14% of the vapor fluxes in Kharif and 35% in Rabi. The area-averaged change in latent heat flux across India was estimated to be 9 Wm<sup>-2</sup>, nearly three times the increase estimated by _de Rosnay et al_. [2003]. However, conversion to irrigated agriculture did not universally increase latent heat flux. In more humid southern India, latent heat flux from pre-conversion tropical forests was greater than from contemporary agriculture, even though roughly half the cropland in Tamil Nadu is irrigated, thus the region had an overall reduction in latent heat flux. In the drier north and north central India conversion to predominantly irrigated agriculture lead to significant increases in vapor and latent heat fluxes.",
+        "source_locator": {
+          "page": 4
+        },
+        "oversize_hard_split": false
+      },
+      {
+        "id": "P000006:S04:P0031",
+        "paper_id": "P000006",
+        "order": 30,
+        "page": 3,
+        "section_path": [
+          "### 3.1. Changes in Vapor and Energy Fluxes"
+        ],
+        "block_type": "paragraph",
+        "text": "[6] For the entire country, the mean annual increase in vapor fluxes between the contemporary and pre-agricultural scenarios was estimated at 340 km<sup>3</sup> (17% of pre-agricultural vapor fluxes). When converted to latent heat fluxes, this represents an areally-weighted average increase in latent heat flux of 9 W m<sup>-2</sup>. Approximately 64% (5.7 W m<sup>-2</sup>) of this increase can be attributed to contemporary irrigated cropland, which is nearly twice the mean annual increase of 3.2 W m<sup>-2</sup> reported by _de Rosnay et al._ [2003]. Our higher result is likely due to: (1) the use of PET to represent irrigation vapor fluxes assumes that irrigation water is always sufficient and hence, may have overestimated irrigation fluxes somewhat; and, (2) we accounted for the updated, spatially-varying effect of double-cropping, which occurred on about 35% of the cultivated area overall (Table 1). Seasonally, vapor fluxes increased by 7% (117 km<sup>3</sup>) in the summer (Kharif, wet season) and by 55% (223 km<sup>3</sup>) in the winter (Rabi, dry season), which also may explain our higher over all total increase. By state, the highest variability in vapor fluxes also occurred in the summer, with a maximum increase of 85 km<sup>3</sup> (Uttar Pradesh, in north central India) and a maximum decrease of 15 km<sup>3</sup> (Tamil Nadu, in southern India). Decreases in vapor fluxes predominantly occurred where tropical forest was converted to agriculture, a land use change that is generally understood to reduce ET. The largest percentage change in vapor fluxes occurred in the states of Haryana and Punjab, where ET fluxes increased by 137% and 128%, respectively, over the pre-agricultural scenario. These states, although small in",
+        "source_locator": {
+          "page": 3
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000006_CL001": [
+      {
+        "id": "P000006:S07:P0043",
+        "paper_id": "P000006",
+        "order": 42,
+        "page": 4,
+        "section_path": [
+          "## 4. Summary and Conclusions"
+        ],
+        "block_type": "paragraph",
+        "text": "[10] In this paper, we investigated the changes across India in vapor and energy fluxes between a potential (pre- agricultural) and a contemporary agricultural land cover. We found that mean annual vapor fluxes have increased by 17% (340 km<sup>3</sup>) with a 7% increase (117 km<sup>3</sup>) in the summer (Kharif) and a 55% increase (223 km<sup>3</sup>) in winter (Rabi), indicating a dramatic influence of dry-season agriculture on atmospheric moisture and energy fluxes. Two-thirds of the annual increase was attributed to irrigation; groundwater- based irrigation contributed 14% of the vapor fluxes in Kharif and 35% in Rabi. The area-averaged change in latent heat flux across India was estimated to be 9 Wm<sup>-2</sup>, nearly three times the increase estimated by _de Rosnay et al_. [2003]. However, conversion to irrigated agriculture did not universally increase latent heat flux. In more humid southern India, latent heat flux from pre-conversion tropical forests was greater than from contemporary agriculture, even though roughly half the cropland in Tamil Nadu is irrigated, thus the region had an overall reduction in latent heat flux. In the drier north and north central India conversion to predominantly irrigated agriculture lead to significant increases in vapor and latent heat fluxes.",
+        "source_locator": {
+          "page": 4
+        },
+        "oversize_hard_split": false
+      },
+      {
+        "id": "P000006:S04:P0031",
+        "paper_id": "P000006",
+        "order": 30,
+        "page": 3,
+        "section_path": [
+          "### 3.1. Changes in Vapor and Energy Fluxes"
+        ],
+        "block_type": "paragraph",
+        "text": "[6] For the entire country, the mean annual increase in vapor fluxes between the contemporary and pre-agricultural scenarios was estimated at 340 km<sup>3</sup> (17% of pre-agricultural vapor fluxes). When converted to latent heat fluxes, this represents an areally-weighted average increase in latent heat flux of 9 W m<sup>-2</sup>. Approximately 64% (5.7 W m<sup>-2</sup>) of this increase can be attributed to contemporary irrigated cropland, which is nearly twice the mean annual increase of 3.2 W m<sup>-2</sup> reported by _de Rosnay et al._ [2003]. Our higher result is likely due to: (1) the use of PET to represent irrigation vapor fluxes assumes that irrigation water is always sufficient and hence, may have overestimated irrigation fluxes somewhat; and, (2) we accounted for the updated, spatially-varying effect of double-cropping, which occurred on about 35% of the cultivated area overall (Table 1). Seasonally, vapor fluxes increased by 7% (117 km<sup>3</sup>) in the summer (Kharif, wet season) and by 55% (223 km<sup>3</sup>) in the winter (Rabi, dry season), which also may explain our higher over all total increase. By state, the highest variability in vapor fluxes also occurred in the summer, with a maximum increase of 85 km<sup>3</sup> (Uttar Pradesh, in north central India) and a maximum decrease of 15 km<sup>3</sup> (Tamil Nadu, in southern India). Decreases in vapor fluxes predominantly occurred where tropical forest was converted to agriculture, a land use change that is generally understood to reduce ET. The largest percentage change in vapor fluxes occurred in the states of Haryana and Punjab, where ET fluxes increased by 137% and 128%, respectively, over the pre-agricultural scenario. These states, although small in",
+        "source_locator": {
+          "page": 3
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000006_CL002": [
+      {
+        "id": "P000006:S07:P0043",
+        "paper_id": "P000006",
+        "order": 42,
+        "page": 4,
+        "section_path": [
+          "## 4. Summary and Conclusions"
+        ],
+        "block_type": "paragraph",
+        "text": "[10] In this paper, we investigated the changes across India in vapor and energy fluxes between a potential (pre- agricultural) and a contemporary agricultural land cover. We found that mean annual vapor fluxes have increased by 17% (340 km<sup>3</sup>) with a 7% increase (117 km<sup>3</sup>) in the summer (Kharif) and a 55% increase (223 km<sup>3</sup>) in winter (Rabi), indicating a dramatic influence of dry-season agriculture on atmospheric moisture and energy fluxes. Two-thirds of the annual increase was attributed to irrigation; groundwater- based irrigation contributed 14% of the vapor fluxes in Kharif and 35% in Rabi. The area-averaged change in latent heat flux across India was estimated to be 9 Wm<sup>-2</sup>, nearly three times the increase estimated by _de Rosnay et al_. [2003]. However, conversion to irrigated agriculture did not universally increase latent heat flux. In more humid southern India, latent heat flux from pre-conversion tropical forests was greater than from contemporary agriculture, even though roughly half the cropland in Tamil Nadu is irrigated, thus the region had an overall reduction in latent heat flux. In the drier north and north central India conversion to predominantly irrigated agriculture lead to significant increases in vapor and latent heat fluxes.",
+        "source_locator": {
+          "page": 4
+        },
+        "oversize_hard_split": false
+      },
+      {
+        "id": "P000006:S04:P0031",
+        "paper_id": "P000006",
+        "order": 30,
+        "page": 3,
+        "section_path": [
+          "### 3.1. Changes in Vapor and Energy Fluxes"
+        ],
+        "block_type": "paragraph",
+        "text": "[6] For the entire country, the mean annual increase in vapor fluxes between the contemporary and pre-agricultural scenarios was estimated at 340 km<sup>3</sup> (17% of pre-agricultural vapor fluxes). When converted to latent heat fluxes, this represents an areally-weighted average increase in latent heat flux of 9 W m<sup>-2</sup>. Approximately 64% (5.7 W m<sup>-2</sup>) of this increase can be attributed to contemporary irrigated cropland, which is nearly twice the mean annual increase of 3.2 W m<sup>-2</sup> reported by _de Rosnay et al._ [2003]. Our higher result is likely due to: (1) the use of PET to represent irrigation vapor fluxes assumes that irrigation water is always sufficient and hence, may have overestimated irrigation fluxes somewhat; and, (2) we accounted for the updated, spatially-varying effect of double-cropping, which occurred on about 35% of the cultivated area overall (Table 1). Seasonally, vapor fluxes increased by 7% (117 km<sup>3</sup>) in the summer (Kharif, wet season) and by 55% (223 km<sup>3</sup>) in the winter (Rabi, dry season), which also may explain our higher over all total increase. By state, the highest variability in vapor fluxes also occurred in the summer, with a maximum increase of 85 km<sup>3</sup> (Uttar Pradesh, in north central India) and a maximum decrease of 15 km<sup>3</sup> (Tamil Nadu, in southern India). Decreases in vapor fluxes predominantly occurred where tropical forest was converted to agriculture, a land use change that is generally understood to reduce ET. The largest percentage change in vapor fluxes occurred in the states of Haryana and Punjab, where ET fluxes increased by 137% and 128%, respectively, over the pre-agricultural scenario. These states, although small in",
+        "source_locator": {
+          "page": 3
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000005_CL012": [
+      {
+        "id": "P000005:S12:P0071",
+        "paper_id": "P000005",
+        "order": 70,
+        "page": 8,
+        "section_path": [
+          "## 3.2. Effects of landcover change on atmospheric conditions"
+        ],
+        "block_type": "paragraph",
+        "text": "For most of India, the change from potential to rainfed cropland has resulted in a change in simulated precipitation of only ± 20 mm (Fig. 6a). An exception is near the mouth of the Ganges, where conversion of moist tropical forest has resulted in a reduction in precipitation of 20–60 mm. This supports the findings of Lohar and Pal (1995), who suggested that irrigation in the South West Bengal region reduces the intensity of sea breeze activity, resulting in decreased thunderstorm activity and rainfall. The conversion to irrigated crop- land has resulted in increased precipitation in some areas over the north central section of the model domain and decreased precipitation over northeastern section of the model domain. As previously noted, this appears to be somewhat of a terrain effect with lower precipitation occurring in low-lying the Ganges–Bramaputra basins and higher precipitation due to a ridge of higher terrain.",
+        "source_locator": {
+          "page": 8
+        },
+        "oversize_hard_split": false
+      },
+      {
+        "id": "P000005:S13:P0082",
+        "paper_id": "P000005",
+        "order": 81,
+        "page": 9,
+        "section_path": [
+          "## 3.3. Sensitivity analysis"
+        ],
+        "block_type": "table",
+        "text": "| | Land cover scenario | Differences between scenarios |\n| --- | --- | --- |\n| | POT | CRP | IRR | CRP-POT | IRR-POT | IRR-CRP |\n| LH (Wm -2 ) | 160.5 | 159.0 | 161.8 | — 1.5 | 1.3 | 2.8 |\n| SH (Wm -2 ) | 41.9 | 40.3 | 30.3 | — 1.7 | — 11.7 | — 10.0 |\n| Precipitation (mm) | 45.2 | 45.2 | 44.1 | — 0.1 | — 1.1 | — 1.0 |\n| Vapor (g/kg) | 19.3 | 19.2 | 19.3 | — 0.01 | 0.08 | 0.09 |",
+        "source_locator": {
+          "page": 9
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000005_CL010": [
+      {
+        "id": "P000005:S12:P0070",
+        "paper_id": "P000005",
+        "order": 69,
+        "page": 8,
+        "section_path": [
+          "## 3.2. Effects of landcover change on atmospheric conditions"
+        ],
+        "block_type": "paragraph",
+        "text": "As shown in Fig. 5, the intensive irrigation in the northwest section of the model domain and along the southeast coast has suppressed the air temperature by 1 to 2 K (Fig. 5a) and has increased the water vapor content by about 1 g kg<sup>−1</sup> (Fig. 5b) in the lower atmospheric model layers. It has also resulted in a suppression of the average daytime planetary boundary layer (PBL) from 2800 to 2100 m between the POT and IRR cases (Fig. 5c). Note that the PBL suppression in this 3D case is consistent to the 1-D atmospheric modeling experiment performed by Douglas et al. (2006), who reported that the depth of the summertime PBL was proportional to the sensible heat flux, and irrigation will lead to lowered boundary layer heights. While the change from potential vegetation to a rainfed agricultural landscape did affect the surface energy fluxes, the impact on the precipitation was not substantial, indicating that the more organized nature of irrigation and the enhanced source of surface moisture through irrigation appear to have more dramatic impact on the regional precipitation.",
+        "source_locator": {
+          "page": 8
+        },
+        "oversize_hard_split": false
+      },
+      {
+        "id": "P000005:S13:P0082",
+        "paper_id": "P000005",
+        "order": 81,
+        "page": 9,
+        "section_path": [
+          "## 3.3. Sensitivity analysis"
+        ],
+        "block_type": "table",
+        "text": "| | Land cover scenario | Differences between scenarios |\n| --- | --- | --- |\n| | POT | CRP | IRR | CRP-POT | IRR-POT | IRR-CRP |\n| LH (Wm -2 ) | 160.5 | 159.0 | 161.8 | — 1.5 | 1.3 | 2.8 |\n| SH (Wm -2 ) | 41.9 | 40.3 | 30.3 | — 1.7 | — 11.7 | — 10.0 |\n| Precipitation (mm) | 45.2 | 45.2 | 44.1 | — 0.1 | — 1.1 | — 1.0 |\n| Vapor (g/kg) | 19.3 | 19.2 | 19.3 | — 0.01 | 0.08 | 0.09 |",
+        "source_locator": {
+          "page": 9
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000005_CL009": [
+      {
+        "id": "P000005:S12:P0070",
+        "paper_id": "P000005",
+        "order": 69,
+        "page": 8,
+        "section_path": [
+          "## 3.2. Effects of landcover change on atmospheric conditions"
+        ],
+        "block_type": "paragraph",
+        "text": "As shown in Fig. 5, the intensive irrigation in the northwest section of the model domain and along the southeast coast has suppressed the air temperature by 1 to 2 K (Fig. 5a) and has increased the water vapor content by about 1 g kg<sup>−1</sup> (Fig. 5b) in the lower atmospheric model layers. It has also resulted in a suppression of the average daytime planetary boundary layer (PBL) from 2800 to 2100 m between the POT and IRR cases (Fig. 5c). Note that the PBL suppression in this 3D case is consistent to the 1-D atmospheric modeling experiment performed by Douglas et al. (2006), who reported that the depth of the summertime PBL was proportional to the sensible heat flux, and irrigation will lead to lowered boundary layer heights. While the change from potential vegetation to a rainfed agricultural landscape did affect the surface energy fluxes, the impact on the precipitation was not substantial, indicating that the more organized nature of irrigation and the enhanced source of surface moisture through irrigation appear to have more dramatic impact on the regional precipitation.",
+        "source_locator": {
+          "page": 8
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000006_CL003": [
+      {
+        "id": "P000006:S07:P0043",
+        "paper_id": "P000006",
+        "order": 42,
+        "page": 4,
+        "section_path": [
+          "## 4. Summary and Conclusions"
+        ],
+        "block_type": "paragraph",
+        "text": "[10] In this paper, we investigated the changes across India in vapor and energy fluxes between a potential (pre- agricultural) and a contemporary agricultural land cover. We found that mean annual vapor fluxes have increased by 17% (340 km<sup>3</sup>) with a 7% increase (117 km<sup>3</sup>) in the summer (Kharif) and a 55% increase (223 km<sup>3</sup>) in winter (Rabi), indicating a dramatic influence of dry-season agriculture on atmospheric moisture and energy fluxes. Two-thirds of the annual increase was attributed to irrigation; groundwater- based irrigation contributed 14% of the vapor fluxes in Kharif and 35% in Rabi. The area-averaged change in latent heat flux across India was estimated to be 9 Wm<sup>-2</sup>, nearly three times the increase estimated by _de Rosnay et al_. [2003]. However, conversion to irrigated agriculture did not universally increase latent heat flux. In more humid southern India, latent heat flux from pre-conversion tropical forests was greater than from contemporary agriculture, even though roughly half the cropland in Tamil Nadu is irrigated, thus the region had an overall reduction in latent heat flux. In the drier north and north central India conversion to predominantly irrigated agriculture lead to significant increases in vapor and latent heat fluxes.",
+        "source_locator": {
+          "page": 4
+        },
+        "oversize_hard_split": false
+      },
+      {
+        "id": "P000006:S04:P0031",
+        "paper_id": "P000006",
+        "order": 30,
+        "page": 3,
+        "section_path": [
+          "### 3.1. Changes in Vapor and Energy Fluxes"
+        ],
+        "block_type": "paragraph",
+        "text": "[6] For the entire country, the mean annual increase in vapor fluxes between the contemporary and pre-agricultural scenarios was estimated at 340 km<sup>3</sup> (17% of pre-agricultural vapor fluxes). When converted to latent heat fluxes, this represents an areally-weighted average increase in latent heat flux of 9 W m<sup>-2</sup>. Approximately 64% (5.7 W m<sup>-2</sup>) of this increase can be attributed to contemporary irrigated cropland, which is nearly twice the mean annual increase of 3.2 W m<sup>-2</sup> reported by _de Rosnay et al._ [2003]. Our higher result is likely due to: (1) the use of PET to represent irrigation vapor fluxes assumes that irrigation water is always sufficient and hence, may have overestimated irrigation fluxes somewhat; and, (2) we accounted for the updated, spatially-varying effect of double-cropping, which occurred on about 35% of the cultivated area overall (Table 1). Seasonally, vapor fluxes increased by 7% (117 km<sup>3</sup>) in the summer (Kharif, wet season) and by 55% (223 km<sup>3</sup>) in the winter (Rabi, dry season), which also may explain our higher over all total increase. By state, the highest variability in vapor fluxes also occurred in the summer, with a maximum increase of 85 km<sup>3</sup> (Uttar Pradesh, in north central India) and a maximum decrease of 15 km<sup>3</sup> (Tamil Nadu, in southern India). Decreases in vapor fluxes predominantly occurred where tropical forest was converted to agriculture, a land use change that is generally understood to reduce ET. The largest percentage change in vapor fluxes occurred in the states of Haryana and Punjab, where ET fluxes increased by 137% and 128%, respectively, over the pre-agricultural scenario. These states, although small in",
+        "source_locator": {
+          "page": 3
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000005_CL008": [
+      {
+        "id": "P000005:S11:P0061",
+        "paper_id": "P000005",
+        "order": 60,
+        "page": 6,
+        "section_path": [
+          "### 3.1. Effects of landcover change on energy fluxes"
+        ],
+        "block_type": "paragraph",
+        "text": "In response to changes in the partitioning of energy fluxes, the Bowen ratio progressively decreases from POT to CRP to IRR (Fig. 4), indicating that more of the available energy is going towards latent heating. In general, the most dramatic changes in energy fluxes and partitioning occur in the regions that were classified as arid landscapes according to the CMI (Willmott and Feddema, 1992). The Bowen ratio in north central India can vary with monsoon (Krishna-",
+        "source_locator": {
+          "page": 6
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000012_F018": [
+      {
+        "id": "P000012:S39:P0158",
+        "paper_id": "P000012",
+        "order": 157,
+        "page": 22,
+        "section_path": [
+          "## 4.3. Spatiotemporal Variation in Evapotranspiration"
+        ],
+        "block_type": "paragraph",
+        "text": "The estimation of the ET trend from the MK test and Sen’s slope estimator revealed that most of the area (98.24%) showed a positive trend (_S \\>_ 0), while 1.76% of the pixels had a negative trend (_S \\<_ 0). This significant increasing (_p \\<_ 0.05, _S \\>_ 0) trend was mainly concentrated in the southern, southeastern, and northern regions, and was highly dependent on native vegetation, soil properties, and climatic conditions. In addition to this, a significant increasing (_p \\<_ 0.05, _S \\>_ 0) trend was observed for the canal area, and this is mainly attributed to a proportionate increase in crop area as a result of the increasing canal networks [71]. Figure 24 depicts a part of the Indira Gandhi Canal (IGC) in the western dry lands that has entirely changed over time. Before human interference, this area was covered sandy barren land, but greenness spread with the distinctively visible expansion of agricultural fields as time passed. There is a decreasing trend for ET, particularly in the Jaipur district, which is experiencing vegetative degradation due to urbanization and industrialization over the years [63,81]. Extensive industrialization has caused substantial cropland losses [82,83] and regional climate change [84,85]. Google Earth images also confirm that the built-up areas and industries have expanded over the years (Figures 25 and 26).",
+        "source_locator": {
+          "page": 22
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000012_F020": [
+      {
+        "id": "P000012:S40:P0166",
+        "paper_id": "P000012",
+        "order": 165,
+        "page": 24,
+        "section_path": [
+          "## 4.4. Spatiotemporal Variation in NDVI"
+        ],
+        "block_type": "paragraph",
+        "text": "<tbc>Sriganganagar, Hanumangarh, Bikaner, Jodhpur, and Jaisalmer, and has brought about tremendous changes over time [14]. After 2012, the canal’s impact was felt widely over the western drylands, resulting in a substantial surge in agricultural productivity due to improved irrigation facilities. Sur and Chauhan (2019) [71] also reported a significant change (1–78%) in the net primary productivity (NPP) during 1982–2012 across the IGC area. Figure 24 illustrates an area of the IGNP canal located in the western drylands, which has undergone significant transformations over a period of time. Some of the pixels exhibit a noticeable decrease in the NDVI, particularly within the Jaipur district. This decline may be attributed to factors such as industrialization, urbanization, groundwater depletion, inadequate irrigation practices, and alterations in cropping patterns. According to Dangayach et al. [92], there has been a significant decrease in agricultural land, which reduced from 47.20% to 25.50%, while the built-up land recorded a rise from 22.80% to 44.2% during the period of the past two decades (2000–2020). Urbanization and industrialization have led to significant reductions in cropland [82,83], and have also contributed to regional climate change [84,85]. Google Earth images (Figures 25 and 26) have also confirmed that the built-up areas and industries have expanded over the years.",
+        "source_locator": {
+          "page": 24
+        },
+        "oversize_hard_split": false
+      }
+    ]
+  },
+  "synthesis": {
+    "items": [
+      {
+        "text": "Because the exact land setting, canal-command district status, baseline vegetation type, crop-area change, irrigation status, and season at your site are unknown, it is not possible to definitively determine how irrigation-related land-cover change affected specific humidity at this location. However, literature findings indicate that when potential vegetation is converted to irrigated cropland, lower atmospheric water vapor content increases by approximately 1 g kg⁻¹ in localized regions and by 0.08 g kg⁻¹ on average across the domain. Observational records also show that specific humidity exhibited a statistically significant increasing trend after 1993 compared to earlier periods, with pronounced increases during late pre-monsoon and early post-monsoon seasons.",
+        "support_claim_ids": [
+          "P000005_CL010",
+          "P000001_CL006"
+        ],
+        "support_query_facet_ids": [],
+        "kind": "direct_finding"
+      },
+      {
+        "text": "The increase in atmospheric moisture driven by irrigation stems from altered surface energy partitioning. Replacing potential vegetation with irrigated cropland progressively decreases the daytime Bowen ratio across the domain, indicating a shift in surface energy partitioning toward latent heating rather than sensible heating. This shift results in an areally-weighted average increase in latent heat flux of 9 watts per square meter across India and drives substantial increases in vapor fluxes, including a mean annual rise of 17 percent and a 55 percent increase during the winter Rabi dry season following agricultural conversion. Enhanced evapotranspiration from these fluxes directly supplies moisture to the lower atmosphere.",
+        "support_claim_ids": [
+          "P000005_CL008",
+          "P000006_CL002",
+          "P000006_CL001",
+          "P000006_CL004"
+        ],
+        "support_query_facet_ids": [],
+        "kind": "mechanism"
+      },
+      {
+        "text": "Localized increases in water vapor content occur in specific regions under irrigation scenarios, while domain averages mask these spatial variations. Intensive irrigation has been shown to suppress air temperature in northwestern regions during summer monsoons, which may influence local humidity dynamics, but spatial transfer of these findings to your unspecified site in Rajasthan is not supported due to insufficient query geometry and environmental data.",
+        "support_claim_ids": [
+          "P000005_CL010",
+          "P000005_CL009"
+        ],
+        "support_query_facet_ids": [],
+        "kind": "spatial_guidance"
+      },
+      {
+        "text": "The applicability of these findings to your site is highly constrained by missing information regarding the exact land setting, whether the site lies within a western canal-command district, the specific baseline-to-replacement land-cover transition, crop-area change magnitude, irrigation status, and relevant season. Without these states, precise source/target conditions cannot be defined. Furthermore, spatial transfer is explicitly blocked for the supplied evidence due to insufficient query spatial data, meaning domain-averaged or generalized regional results cannot be reliably translated to your specific coordinates.",
+        "support_claim_ids": [],
+        "support_query_facet_ids": [],
+        "kind": "limitation"
+      },
+      {
+        "text": "While irrigation generally increases lower atmospheric moisture, land-cover change impacts vary significantly by water management type and location. Converting potential vegetation to rainfed cropland changes simulated precipitation by only ±20 mm during the monsoon period over most of India, indicating a lack of substantial impact compared to irrigation effects. Additionally, domain-averaged accumulated precipitation decreases by 1.1 mm when converting potential vegetation to irrigated cropland, though localized increases occur in north-central regions and decreases in northeastern basins due to terrain and circulation changes. These variations underscore that humidity responses are not uniform and depend heavily on local hydrology and atmospheric circulation patterns.",
+        "support_claim_ids": [
+          "P000005_CL004",
+          "P000005_CL012"
+        ],
+        "support_query_facet_ids": [],
+        "kind": "direct_finding"
+      }
+    ],
+    "provenance": {
+      "P000005_CL010": {
+        "paper_id": "P000005",
+        "title": "# Global and Planetary Change",
+        "doi": null,
+        "source_block_ids": [
+          "P000005:S12:P0070",
+          "P000005:S13:P0082"
+        ],
+        "pages": [
+          8,
+          9
+        ]
+      },
+      "P000001_CL006": {
+        "paper_id": "P000001",
+        "title": "# Journal of Arid Environments",
+        "doi": null,
+        "source_block_ids": [
+          "P000001:S16:P0066"
+        ],
+        "pages": [
+          6
+        ]
+      },
+      "P000005_CL008": {
+        "paper_id": "P000005",
+        "title": "# Global and Planetary Change",
+        "doi": null,
+        "source_block_ids": [
+          "P000005:S11:P0061"
+        ],
+        "pages": [
+          6
+        ]
+      },
+      "P000006_CL002": {
+        "paper_id": "P000006",
+        "title": "## Changes in moisture and energy fluxes due to agricultural land use and irrigation in the Indian Monsoon Belt",
+        "doi": "10.1029/2006GL026550",
+        "source_block_ids": [
+          "P000006:S04:P0031",
+          "P000006:S07:P0043"
+        ],
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "P000006_CL001": {
+        "paper_id": "P000006",
+        "title": "## Changes in moisture and energy fluxes due to agricultural land use and irrigation in the Indian Monsoon Belt",
+        "doi": "10.1029/2006GL026550",
+        "source_block_ids": [
+          "P000006:S04:P0031",
+          "P000006:S07:P0043"
+        ],
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "P000006_CL004": {
+        "paper_id": "P000006",
+        "title": "## Changes in moisture and energy fluxes due to agricultural land use and irrigation in the Indian Monsoon Belt",
+        "doi": "10.1029/2006GL026550",
+        "source_block_ids": [
+          "P000006:S04:P0031",
+          "P000006:S07:P0043"
+        ],
+        "pages": [
+          3,
+          4
+        ]
+      },
+      "P000005_CL009": {
+        "paper_id": "P000005",
+        "title": "# Global and Planetary Change",
+        "doi": null,
+        "source_block_ids": [
+          "P000005:S12:P0070"
+        ],
+        "pages": [
+          8
+        ]
+      },
+      "P000005_CL004": {
+        "paper_id": "P000005",
+        "title": "# Global and Planetary Change",
+        "doi": null,
+        "source_block_ids": [
+          "P000005:S12:P0070",
+          "P000005:S12:P0071"
+        ],
+        "pages": [
+          8
+        ]
+      },
+      "P000005_CL012": {
+        "paper_id": "P000005",
+        "title": "# Global and Planetary Change",
+        "doi": null,
+        "source_block_ids": [
+          "P000005:S12:P0071",
+          "P000005:S13:P0082"
+        ],
+        "pages": [
+          8,
+          9
+        ]
+      }
+    }
+  },
+  "answer": "Because the exact land setting, canal-command district status, baseline vegetation type, crop-area change, irrigation status, and season at your site are unknown, it is not possible to definitively determine how irrigation-related land-cover change affected specific humidity at this location. However, literature findings indicate that when potential vegetation is converted to irrigated cropland, lower atmospheric water vapor content increases by approximately 1 g kg⁻¹ in localized regions and by 0.08 g kg⁻¹ on average across the domain. Observational records also show that specific humidity exhibited a statistically significant increasing trend after 1993 compared to earlier periods, with pronounced increases during late pre-monsoon and early post-monsoon seasons. [# Global and Planetary Change (2008), pp. 8,9, Claim P000005_CL010; # Journal of Arid Environments (2012), pp. 6, Claim P000001_CL006]\n\nThe increase in atmospheric moisture driven by irrigation stems from altered surface energy partitioning. Replacing potential vegetation with irrigated cropland progressively decreases the daytime Bowen ratio across the domain, indicating a shift in surface energy partitioning toward latent heating rather than sensible heating. This shift results in an areally-weighted average increase in latent heat flux of 9 watts per square meter across India and drives substantial increases in vapor fluxes, including a mean annual rise of 17 percent and a 55 percent increase during the winter Rabi dry season following agricultural conversion. Enhanced evapotranspiration from these fluxes directly supplies moisture to the lower atmosphere. [# Global and Planetary Change (2008), pp. 6, Claim P000005_CL008; ## Changes in moisture and energy fluxes due to agricultural land use and irrigation in the Indian Monsoon Belt (2006), pp. 3,4, Claim P000006_CL002; ## Changes in moisture and energy fluxes due to agricultural land use and irrigation in the Indian Monsoon Belt (2006), pp. 3,4, Claim P000006_CL001; ## Changes in moisture and energy fluxes due to agricultural land use and irrigation in the Indian Monsoon Belt (2006), pp. 3,4, Claim P000006_CL004]\n\nLocalized increases in water vapor content occur in specific regions under irrigation scenarios, while domain averages mask these spatial variations. Intensive irrigation has been shown to suppress air temperature in northwestern regions during summer monsoons, which may influence local humidity dynamics, but spatial transfer of these findings to your unspecified site in Rajasthan is not supported due to insufficient query geometry and environmental data. [# Global and Planetary Change (2008), pp. 8,9, Claim P000005_CL010; # Global and Planetary Change (2008), pp. 8, Claim P000005_CL009]\n\nThe applicability of these findings to your site is highly constrained by missing information regarding the exact land setting, whether the site lies within a western canal-command district, the specific baseline-to-replacement land-cover transition, crop-area change magnitude, irrigation status, and relevant season. Without these states, precise source/target conditions cannot be defined. Furthermore, spatial transfer is explicitly blocked for the supplied evidence due to insufficient query spatial data, meaning domain-averaged or generalized regional results cannot be reliably translated to your specific coordinates.\n\nWhile irrigation generally increases lower atmospheric moisture, land-cover change impacts vary significantly by water management type and location. Converting potential vegetation to rainfed cropland changes simulated precipitation by only ±20 mm during the monsoon period over most of India, indicating a lack of substantial impact compared to irrigation effects. Additionally, domain-averaged accumulated precipitation decreases by 1.1 mm when converting potential vegetation to irrigated cropland, though localized increases occur in north-central regions and decreases in northeastern basins due to terrain and circulation changes. These variations underscore that humidity responses are not uniform and depend heavily on local hydrology and atmospheric circulation patterns. [# Global and Planetary Change (2008), pp. 8, Claim P000005_CL004; # Global and Planetary Change (2008), pp. 8,9, Claim P000005_CL012]",
+  "prompt_versions": {
+    "query_parse": "v3",
+    "final_synthesis": "v4"
+  },
+  "models": {
+    "generation": "qwen3.6:27b",
+    "embedding": {
+      "model": "qwen3-embedding:4b",
+      "dimension": 2048,
+      "normalize": true
+    }
+  },
+  "state_alias_registry_version": "0.4",
+  "effective_parameters": {
+    "ollama": {
+      "model": "qwen3.6:27b",
+      "structured_output": true,
+      "stages": {
+        "query_parse": {
+          "temperature": 0.0,
+          "thinking": "no"
+        },
+        "final_synthesis": {
+          "temperature": 0.0,
+          "thinking": "low"
+        },
+        "final_synthesis_complex": {
+          "temperature": 0.0,
+          "thinking": "medium"
+        }
+      }
+    },
+    "embeddings": {
+      "model": "qwen3-embedding:4b",
+      "dimension": 2048,
+      "normalize": true
+    },
+    "state_mapping": {
+      "top_k": 5,
+      "seed_top_k": 5,
+      "candidate_margin": 0.05
+    },
+    "context_retrieval": {
+      "ann_top_k": 100,
+      "lexical_top_k": 100,
+      "rerank_top_k": 30,
+      "notion_weight_alpha": 0.35,
+      "missing_coverage_penalty_lambda": 0.25,
+      "domain_weights": {
+        "spatial_configuration": 1.0,
+        "land_surface": 1.0,
+        "hydrology": 1.0,
+        "atmosphere": 1.0,
+        "climate": 1.0,
+        "substrate_terrain": 1.0,
+        "other": 0.5
+      },
+      "min_context_score": null
+    },
+    "conditioning": {
+      "weight_beta": 0.25,
+      "min_known_conditioning_score": null
+    },
+    "mechanism_retrieval": {
+      "claim_semantic_top_k": 100,
+      "claim_lexical_top_k": 100,
+      "rrf_k": 60,
+      "transition_top_k": 50,
+      "candidate_claim_top_k": 200
+    },
+    "claim_ranking": {
+      "weights": {
+        "context": 0.45,
+        "mechanism": 0.2,
+        "intervention": 0.15,
+        "endpoint": 0.2
+      }
+    },
+    "path_search": {
+      "max_path_length": 4,
+      "beam_width": 40,
+      "max_paths": 20,
+      "cross_edge_context_threshold": null,
+      "path_length_penalty": 0.08,
+      "tie_margin": 0.02
+    },
+    "synthesis": {
+      "top_paths": 16,
+      "max_claims": 24,
+      "max_source_blocks_per_claim": 2,
+      "evidence_input_budget_tokens": 16000,
+      "hard_llm_input_budget_tokens": 20000
+    },
+    "spatial": {
+      "directional_persistence_threshold": 0.55,
+      "spatial_transfer_min_score": null,
+      "sector_quantile": 0.33,
+      "terrain_barrier_relief_m": 300,
+      "terrain_barrier_search_km": 50,
+      "terrain_barrier_min_fraction": 0.5
+    },
+    "contradictions": {
+      "per_focal_claim_top_k": 3
+    },
+    "evidence_selection": {
+      "direct_weight": 0.7,
+      "query_weight": 0.3,
+      "results_section_bonus": 0.05,
+      "discussion_section_bonus": 0.02
+    }
+  },
+  "warnings": [
+    "QUERY_UNSUPPORTED_SOURCE_STATE_CLEARED",
+    "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT",
+    "CONTEXT_GATE_DISABLED_EMPTY_QUERY_CONTEXT",
+    "STATE_MAPPING_AMBIGUOUS"
+  ]
+}

@@ -15,9 +15,13 @@ from urllib.parse import unquote, urlparse
 
 VISUALIZER_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = VISUALIZER_DIR.parent
-DEFAULT_PAPER_ROOT = PROJECT_ROOT / "climatekg" / "runtime" / "data" / "papers"
+DEFAULT_PAPER_ROOT = PROJECT_ROOT / "climatekg" / "runtime" / "india_koppen" / "graphs" / "IN_BSH_SEMI_ARID" / "data"
+DEFAULT_ADDITIONAL_PAPER_ROOTS = [
+    PROJECT_ROOT / "climatekg" / "runtime" / "india_koppen" / "graphs" / "IN_CWA_HUMID_SUBTROPICAL" / "data",
+]
 DEFAULT_PROMPT_EXAMPLE_ROOT = PROJECT_ROOT / "climatekg" / "runtime" / "prompt_examples"
-DEFAULT_QUERY_ROOT = PROJECT_ROOT / "climatekg" / "runtime" / "outputs"
+DEFAULT_QUERY_ROOT = PROJECT_ROOT / "climatekg" / "runtime" / "india_koppen" / "graphs"
+COMPARISON_ROOT = PROJECT_ROOT / "climatekg" / "runtime" / "evaluation" / "kg_comparison"
 
 
 def without_embeddings(value: Any) -> Any:
@@ -84,7 +88,7 @@ class ArtifactStore:
         self.paper_root = paper_root.resolve()
         self.query_root = query_root.resolve()
         if additional_paper_roots is None and self.paper_root == DEFAULT_PAPER_ROOT.resolve():
-            additional_paper_roots = [DEFAULT_PROMPT_EXAMPLE_ROOT]
+            additional_paper_roots = [*DEFAULT_ADDITIONAL_PAPER_ROOTS, DEFAULT_PROMPT_EXAMPLE_ROOT]
         self.additional_paper_roots = [root.resolve() for root in (additional_paper_roots or [])]
         self._paper_artifacts: dict[str, PaperArtifact] = {}
         self._query_artifacts: dict[str, QueryArtifact] = {}
@@ -215,6 +219,13 @@ class VisualizerHandler(SimpleHTTPRequestHandler):
             if path.startswith("/api/queries/"):
                 self._json(self.store.query(path.removeprefix("/api/queries/")))
                 return
+            if path.startswith("/api/comparison/"):
+                name = path.removeprefix("/api/comparison/")
+                comparison_path = (COMPARISON_ROOT / name).resolve()
+                if not str(comparison_path).startswith(str(COMPARISON_ROOT.resolve())):
+                    raise KeyError(name)
+                self._json(read_json(comparison_path))
+                return
         except KeyError:
             self._json({"error": "Artifact not found"}, HTTPStatus.NOT_FOUND)
             return
@@ -223,6 +234,8 @@ class VisualizerHandler(SimpleHTTPRequestHandler):
             return
         if path == "/":
             self.path = "/index.html"
+        elif path == "/comparison":
+            self.path = "/comparison.html"
         super().do_GET()
 
 
@@ -235,9 +248,13 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Explore ClimateKG artifacts in a local web application.")
     parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--port", default=8765, type=int)
+    parser.add_argument("--paper-root", type=Path, default=DEFAULT_PAPER_ROOT, help="Root containing P*/final/final_paper.json artifacts.")
+    parser.add_argument("--query-root", type=Path, default=DEFAULT_QUERY_ROOT, help="Root containing saved query_report.json artifacts.")
     parser.add_argument("--open", action="store_true", help="Open the visualizer in the default browser.")
     args = parser.parse_args()
-    server = create_server(args.host, args.port)
+    additional_roots = None if args.paper_root.resolve() == DEFAULT_PAPER_ROOT.resolve() else []
+    store = ArtifactStore(paper_root=args.paper_root, query_root=args.query_root, additional_paper_roots=additional_roots)
+    server = create_server(args.host, args.port, store=store)
     url = f"http://{args.host}:{server.server_port}"
     print(f"ClimateKG visualizer: {url}")
     if args.open:
@@ -252,3 +269,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+

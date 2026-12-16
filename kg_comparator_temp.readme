@@ -1,0 +1,669 @@
+# CWA vs BSH Knowledge-Graph Comparator
+
+## Purpose
+
+This document is a PPT-ready explanation of how to compare the two regional knowledge graphs:
+
+- **CWA**: India, `Cwa` humid subtropical climate region.
+- **BSH**: India, `BSh` hot semi-arid climate region.
+
+The comparator should answer two different questions:
+
+1. **Is the graph technically well-built?**
+2. **Are the scientific claims and connected mechanisms coherent?**
+
+These questions must not be treated as the same thing. A graph can be highly connected and still contain a scientifically incorrect claim. It can also be scientifically useful while having fewer nodes than another graph.
+
+---
+
+## 1. Main idea in simple English
+
+Imagine that every paper contributes:
+
+```text
+Paper -> Context -> Facet
+                    |
+                    v
+              Claim -> State
+```
+
+- A **Paper** is the scientific source.
+- A **Context** describes where and under what conditions the result was observed.
+- A **Facet** describes climate, soil, land cover, atmosphere, season, terrain, or spatial conditions.
+- A **Claim** describes a reported scientific relationship.
+- A **State** is a reusable scientific concept such as `evapotranspiration decrease` or `rainfall increase`.
+- A **SourceBlock** is the exact paragraph, table, or figure caption supporting the object.
+
+For example:
+
+```text
+Deforestation decrease in forest cover
+        |
+        v
+Evapotranspiration decrease
+        |
+        v
+Atmospheric moisture decrease
+        |
+        v
+Rainfall decrease
+```
+
+The graph must preserve the context of every arrow. A mechanism reported in a semi-arid region must not automatically be treated as valid in a humid subtropical region.
+
+---
+
+## 2. Two-layer evaluation model
+
+### Layer A: deterministic graph-quality evaluation
+
+This layer is calculated by Python. It does not ask an LLM to give an opinion.
+
+It checks:
+
+- how many nodes and relationships exist;
+- whether claims have evidence;
+- whether claims have a valid scope/context;
+- whether claims have source and target states;
+- whether contexts are connected to facets;
+- whether the graph has isolated nodes or disconnected components;
+- how many one-hop, two-hop, and three-hop connections exist;
+- whether saved test queries find paths and supporting evidence.
+
+These metrics describe **structure, traceability, and retrieval behavior**. They do not prove that a scientific claim is true.
+
+### Layer B: expert-validated scientific coherence
+
+This layer checks whether the scientific meaning is sensible. It requires one of the following:
+
+1. a human-reviewed annotation dataset;
+2. two or more climate-domain experts reviewing sampled claims;
+3. a trusted benchmark with gold labels;
+4. a formal validation rule set approved by domain experts.
+
+Without this second layer, the report should honestly say:
+
+```text
+Scientific coherence score: not computed
+Reason: expert annotations or a formal scientific validation dataset are not yet available.
+```
+
+This is not a weakness in the code. It is a scientific evaluation boundary.
+
+---
+
+## 3. Metrics that can already be calculated by code
+
+The script is:
+
+```powershell
+python scripts\evaluate_region_kgs.py
+```
+
+It writes:
+
+```text
+climatekg/runtime/evaluation/region_kg_metrics/region_kg_metrics.json
+climatekg/runtime/evaluation/region_kg_metrics/region_kg_metrics.csv
+```
+
+### 3.1 Size and composition metrics
+
+| Metric | Meaning |
+|---|---|
+| Node count | Total number of graph nodes. |
+| Edge count | Total number of relationships. |
+| Node-type counts | Counts of papers, contexts, facets, claims, states, and source blocks. |
+| Relationship-type counts | Counts of `HAS_FACET`, `SCOPED_TO`, `FROM`, `TO`, and other relationships. |
+| Causal claims | Number of claims labelled causal. |
+| Associative claims | Number of claims labelled associative. |
+| Contradictions | Explicit contradictory relationships, if present. |
+
+These values should not be compared as if “more is always better.” A region can have more nodes simply because it contains more papers or more detailed contexts.
+
+### 3.2 Connectivity metrics
+
+| Metric | Meaning |
+|---|---|
+| Density | How many possible node pairs have relationships. |
+| Average degree | Average number of neighbours per node. |
+| Median degree | Typical number of neighbours, less affected by very large hubs. |
+| Isolated nodes | Nodes with no relationship. |
+| Connected components | Separate graph pieces that cannot reach each other. |
+| Largest-component share | Percentage of nodes in the largest connected graph piece. |
+
+A useful graph should usually have a meaningful connected mechanism component, but a small number of isolated nodes may be acceptable for papers, contexts, or evidence objects.
+
+### 3.3 Distance and reachability metrics
+
+| Metric | Meaning |
+|---|---|
+| Average shortest-path distance | Average number of graph steps between sampled reachable nodes. |
+| Sampled diameter | Longest observed shortest path in the deterministic sample. |
+| One-hop reach | Fraction of sampled pairs connected in one step. |
+| Two-hop reach | Fraction connected in one or two steps. |
+| Three-hop reach | Fraction connected in one, two, or three steps. |
+
+These metrics help judge whether a knowledge graph is too fragmented, too shallow, or dominated by long paths.
+
+The current script uses a deterministic sample of 80 nodes by default:
+
+```powershell
+python scripts\evaluate_region_kgs.py --sample-size 200
+```
+
+### 3.4 Provenance and traceability metrics
+
+| Metric | Meaning |
+|---|---|
+| Claim evidence coverage | Percentage of claims linked to supporting SourceBlocks. |
+| Claim scope coverage | Percentage of claims linked to a Context or Transition. |
+| Claim endpoint coverage | Percentage of claims with both source and target states. |
+| Context-Facet coverage | Percentage of contexts connected to facets. |
+| Possible duplicate labels | Similar labels that may require canonicalization review. |
+
+For this scientific KG, provenance is especially important. A claim without supporting evidence should not be treated as equally reliable to a claim linked to exact source text.
+
+### 3.5 Query evaluation metrics
+
+The script also reads the saved query reports for CWA and BSH.
+
+| Metric | Meaning |
+|---|---|
+| Saved query count | Number of reproducible test queries. |
+| Query path success rate | Percentage of queries that found at least one mechanism path. |
+| Query grounding success rate | Percentage of queries with synthesis provenance. |
+| Query warning rate | Percentage of queries that produced warnings. |
+
+These metrics show whether the graph is usable for the intended GraphRAG workflow.
+
+---
+
+## 3.6 Current measured results: CWA versus BSH
+
+The following values were produced by:
+
+```powershell
+python scripts\evaluate_region_kgs.py
+```
+
+The script read the Parquet graph tables and the saved query reports. It used no LLM for the comparison. The path metrics used a deterministic sample of 80 nodes in each graph.
+
+### Graph size and content
+
+| Metric | CWA | BSH | What it tells us |
+|---|---:|---:|---|
+| Papers | 12 | 12 | Both graphs currently use the same number of papers. |
+| Contexts | 91 | 83 | CWA contains 8 more extracted study contexts. |
+| Facets | 341 | 301 | CWA contains 40 more environmental/context descriptions. |
+| Transitions | 36 | 30 | CWA contains 6 more context transitions. |
+| Claims | 168 | 157 | CWA contains 11 more evidence-bearing claims. |
+| States | 234 | 240 | BSH has 6 more state concepts, despite fewer claims. This may indicate a more varied or less consolidated vocabulary. |
+| SourceBlocks | 1,784 | 1,915 | BSH has more stored evidence blocks. This is not automatically “better”; it may reflect paper length or parsing structure. |
+| Total nodes | 2,666 | 2,738 | BSH has 72 more total nodes because its source blocks and state nodes are higher. |
+| Total relationships | 4,050 | 3,933 | CWA has 117 more relationships. |
+
+### How these values were calculated
+
+The total node count is:
+
+```text
+papers + contexts + facets + transitions + claims + states + source blocks
+```
+
+The total relationship count is the number of valid rows in `relationships.parquet` whose source and target nodes exist in the graph.
+
+### Interpretation
+
+CWA is richer in contexts, facets, transitions, and claims. BSH has slightly more nodes because it contains more SourceBlocks and State nodes. Therefore, raw node count should not be used as a quality ranking. The more useful comparison is whether claims are supported, connected, and usable in queries.
+
+### Graph structure and connectivity
+
+| Metric | CWA | BSH | What it tells us |
+|---|---:|---:|---|
+| Density | 0.001140 | 0.001050 | CWA has slightly more relationships relative to its possible node pairs. Both are sparse, which is normal for a typed scientific KG. |
+| Average degree | 3.038 | 2.873 | A typical CWA node has slightly more graph neighbours. |
+| Median degree | 1 | 1 | At least half of the nodes have one or fewer neighbours. This is expected because evidence and paper nodes often have narrow provenance links. |
+| Isolated nodes | 0 | 0 | Every node has at least one relationship. This is a positive structural result. |
+| Connected components | 4 | 7 | CWA is divided into fewer separate graph pieces. BSH has more disconnected pieces. |
+| Largest-component nodes | 1,879 | 1,426 | The largest CWA component is larger in absolute size. |
+| Largest-component share | 70.48% | 52.08% | A larger share means more of the graph participates in one connected structure. CWA is more globally connected than BSH under this graph projection. |
+| Median component size | 288.5 | 236 | Typical CWA components are slightly larger. |
+
+### Formulas
+
+The script uses these formulas:
+
+```text
+density = 2 × number_of_edges / (number_of_nodes × (number_of_nodes - 1))
+
+average_degree = 2 × number_of_edges / number_of_nodes
+
+largest_component_share = nodes_in_largest_component / total_nodes
+```
+
+The factor of 2 is used because each relationship is treated as an undirected connection for structural analysis. The original typed direction is still preserved in the graph data.
+
+### Important conclusion from connectivity
+
+CWA appears more connected than BSH:
+
+- fewer connected components;
+- a larger largest-component share;
+- slightly higher average degree;
+- slightly higher density.
+
+This suggests that CWA currently offers a more integrated graph structure. It does **not** prove that CWA contains more scientifically correct knowledge.
+
+### Distance and L-hop reachability
+
+| Metric | CWA | BSH | What it tells us |
+|---|---:|---:|---|
+| Sampled average shortest-path distance | 7.623 | 5.910 | Among reachable sampled node pairs, BSH needs fewer graph steps on average. |
+| Sampled diameter | 15 | 11 | The longest observed shortest path is longer in CWA. |
+| One-hop reach | 2.55% | 5.17% | BSH has more directly connected sampled pairs. |
+| Two-hop reach | 14.24% | 31.18% | BSH reaches more sampled pairs within two graph steps. |
+| Three-hop reach | 17.10% | 35.86% | BSH reaches more sampled pairs within three graph steps. |
+| Reachable sampled pairs | 107,127 | 54,394 | CWA has more reachable sampled pairs because its largest connected component is much larger. |
+
+### How L-hop values were calculated
+
+The script selects the first 80 node IDs in deterministic order. For each selected start node, it runs breadth-first search and records the shortest distance to reachable nodes.
+
+```text
+one_hop_reach   = pairs at distance <= 1 / all reachable pairs
+two_hop_reach   = pairs at distance <= 2 / all reachable pairs
+three_hop_reach = pairs at distance <= 3 / all reachable pairs
+```
+
+### Interpretation of the apparent difference
+
+BSH has better short-range reachability, meaning its sampled nodes tend to connect in fewer steps. CWA has a larger connected structure, but some of its nodes are farther apart. This can happen when CWA contains a large graph with longer evidence/context paths.
+
+This metric should be interpreted together with the interactive graph. A shorter path is not automatically a better scientific explanation. The path must also have valid context, evidence, and relation meaning.
+
+### Provenance and graph-completeness checks
+
+| Metric | CWA | BSH | What it tells us |
+|---|---:|---:|---|
+| Claim evidence coverage | 100% | 100% | Every claim has at least one supporting SourceBlock ID. |
+| Claim scope coverage | 100% | 100% | Every claim is linked to a context or transition scope. |
+| Claim endpoint coverage | 100% | 100% | Every claim has both a source and target state representation. |
+| Context-Facet coverage | 98.90% | 93.98% | Most contexts have connected facets. BSH has a larger remaining coverage gap. |
+| Possible duplicate labels | 75 | 84 | Candidate repeated labels found by deterministic text counting; these require review and are not automatically errors. |
+
+### How provenance scores were calculated
+
+```text
+claim_evidence_coverage
+  = claims_with_nonempty_evidence_block_ids / total_claims
+
+claim_scope_coverage
+  = claims_with_SCOPED_TO_relationship / total_claims
+
+claim_endpoint_coverage
+  = claims_with_from_json_and_to_json / total_claims
+
+context_facet_coverage
+  = contexts_with_HAS_FACET_relationship / total_contexts
+```
+
+### Interpretation
+
+The 100% values are strong implementation results: the current claims are traceable and structurally complete. They do not mean the claims are scientifically true. They mean that the graph has retained the required links needed for later scientific review.
+
+The CWA context-facet coverage is higher than BSH. The BSH graph should be inspected for contexts that do not yet have a `HAS_FACET` relationship.
+
+### Relation-type results
+
+| Metric | CWA | BSH | What it tells us |
+|---|---:|---:|---|
+| Causal claims | 149 | 123 | Claims explicitly labelled as causal. |
+| Associative claims | 19 | 34 | Claims labelled as observed or associated rather than causal. |
+| Explicit contradiction relationships | 0 | 0 | No contradiction relationship was recorded in the current relationship tables. This does not prove that the literature has no contradictions. |
+
+The causal-to-associative balance is approximately:
+
+```text
+CWA: 149 causal / 19 associative
+BSH: 123 causal / 34 associative
+```
+
+This describes extraction labels, not the actual scientific quality of the papers. A human review should check whether causal and associative labels were assigned correctly.
+
+### Saved-query evaluation
+
+| Metric | CWA | BSH | What it tells us |
+|---|---:|---:|---|
+| Saved test queries | 8 | 8 | Both regions were tested with eight reproducible query reports. |
+| Queries with paths | 8 | 8 | Every saved query found at least one mechanism path. |
+| Query path success rate | 100% | 100% | The graph returned a path for all saved test queries. |
+| Queries with grounded synthesis | 7 | 7 | Seven queries in each region recorded synthesis provenance. |
+| Query grounding success rate | 87.5% | 87.5% | Seven out of eight queries had recorded supporting claim provenance. |
+| Queries with warnings | 8 | 8 | Every query produced at least one warning. Warnings need inspection; they do not necessarily mean query failure. |
+| Query warning rate | 100% | 100% | At least one warning appeared in every saved query report. |
+
+### Query formulas
+
+```text
+query_path_success_rate
+  = queries_with_at_least_one_path / saved_query_count
+
+query_grounding_success_rate
+  = queries_with_synthesis_provenance / saved_query_count
+
+query_warning_rate
+  = queries_with_one_or_more_warnings / saved_query_count
+```
+
+### Interpretation
+
+The path success rate is currently strong: both graphs returned paths for all eight saved queries. The grounding rate is lower because one query in each region did not record synthesis provenance. This is the most important query-level issue to investigate before claiming perfect answer grounding.
+
+The 100% warning rate should not be hidden. It indicates that every test query had at least one warning, so the warning contents should be reviewed and classified into harmless informational warnings versus actual retrieval or grounding problems.
+
+---
+
+## 3.7 Short comparison conclusion for the PPT
+
+Use this wording:
+
+> CWA contains more contexts, facets, transitions, and claims, while BSH contains more source blocks and state nodes. CWA is more globally connected: 70.48% of its nodes are in the largest connected component compared with 52.08% for BSH. BSH has shorter sampled paths and stronger one-, two-, and three-hop reachability. Both graphs have 100% claim evidence, scope, and endpoint coverage. Query path success is 100% for both regions, while query grounding success is 87.5%. Scientific coherence and Leiden modularity are not included in these scores because they require separate expert annotation and a Leiden run, respectively.
+
+The key interpretation is:
+
+```text
+CWA: larger and more globally connected
+BSH: shorter local graph distances and stronger short-hop reach
+Both: structurally traceable claims and successful path retrieval
+Not yet measured: expert-validated scientific coherence and Leiden modularity
+```
+
+---
+
+## 4. What “scientific coherence” means
+
+Scientific coherence is not simply graph connectivity. A path is scientifically coherent when its claims are supported, correctly scoped, and scientifically compatible.
+
+For a sampled claim or mechanism path, ask:
+
+1. Does the source text support the claim?
+2. Is the claim attached to the correct context?
+3. Is the relationship really causal, or only associative?
+4. Are season, location, scale, direction, and boundary conditions preserved?
+5. Are the connected claims compatible with one another?
+6. Is the intermediate mechanism explicitly supported rather than invented?
+7. Can the claim be traced back to an exact SourceBlock?
+
+The last question is machine-checkable. The first six require either expert labels or carefully approved scientific rules.
+
+---
+
+## 5. Proposed human annotation protocol
+
+### Sampling plan
+
+Create a validation sample of approximately 100–200 claims:
+
+- half from CWA and half from BSH;
+- causal and associative claims;
+- different land interventions;
+- different climate and seasonal conditions;
+- local, regional, and spatial-configuration mechanisms;
+- positive, negative, null, conditional, and contradictory findings;
+- claims from different papers rather than many claims from one paper.
+
+### Annotation form
+
+Each expert reviews the claim, its context, and its supporting SourceBlock(s).
+
+```text
+claim_id: ______________________
+region: CWA / BSH
+
+evidence_support:
+  fully_supported / partially_supported / unsupported / contradictory
+
+scope_correctness:
+  correct / partially_correct / incorrect
+
+relation_semantics:
+  causal / associative / uncertain
+
+mechanism_coherence:
+  coherent / partially_coherent / incoherent
+
+spatial_temporal_validity:
+  valid / partially_valid / invalid / not_applicable
+
+provenance_quality:
+  exact / incomplete / incorrect
+
+expert_comment: __________________
+```
+
+At least two reviewers should label each item independently. Disagreements should be resolved by discussion or a third reviewer.
+
+### Agreement measurement
+
+Report one agreement statistic:
+
+- Cohen’s kappa for two reviewers and categorical labels;
+- Krippendorff’s alpha for multiple reviewers or missing labels.
+
+This tells the reader whether the annotation task itself is reliable.
+
+---
+
+## 6. Proposed expert-validated coherence score
+
+After annotation, convert the labels to values between 0 and 1:
+
+```text
+fully supported       = 1.0
+partially supported   = 0.5
+unsupported           = 0.0
+contradictory         = -1.0
+```
+
+One possible score is:
+
+```text
+scientific_coherence_score =
+    0.30 * evidence_support
+  + 0.20 * scope_correctness
+  + 0.15 * relation_semantics
+  + 0.15 * mechanism_coherence
+  + 0.10 * spatial_temporal_validity
+  + 0.10 * provenance_quality
+```
+
+This is a **proposed** formula, not an established universal standard. The weights should be approved by the supervisor or climate experts.
+
+Do not call this a probability that a claim is true. Call it:
+
+```text
+expert-validated scientific coherence score
+```
+
+Report the score together with:
+
+- number of reviewed claims;
+- number of reviewers;
+- annotation guidelines;
+- agreement statistic;
+- score weights;
+- unresolved disagreements.
+
+---
+
+## 7. Leiden community analysis
+
+Leiden communities answer a different question:
+
+> Which nodes form densely connected groups in the graph?
+
+Leiden modularity is a graph-structure metric. It is useful for visualizing communities, but it is not a scientific coherence score.
+
+The correct procedure is:
+
+1. Build an undirected or explicitly weighted analysis graph.
+2. Run the Leiden algorithm.
+3. Save each node’s community ID.
+4. Report the modularity value.
+5. Plot node color by community.
+6. Interpret communities using their dominant entity types, states, regions, or mechanisms.
+
+The report must not call connected components “Leiden communities.” They are different calculations.
+
+If approved for implementation, the Python environment can use:
+
+```powershell
+pip install igraph leidenalg
+```
+
+The analysis should record the graph projection, edge-weight rule, random seed, resolution parameter, and Leiden version so that the result is reproducible.
+
+---
+
+## 8. Research support
+
+Use the following references in the presentation:
+
+1. **Xue and Zou, 2023 — Knowledge Graph Quality Management: A Comprehensive Survey.** It organizes KG quality work around assessment, error detection, correction, and completion, and discusses dimensions such as accuracy, consistency, and completeness.
+   [IEEE Computer Society link](https://www.computer.org/csdl/journal/tk/2023/05/09709663/1ASFjVYvKXm)
+
+2. **W3C SHACL Core.** SHACL is a standard for validating RDF graphs against declared shapes and constraints. It supports the deterministic structural-validation layer of this project.
+   [W3C specification](https://www.w3.org/TR/shacl-core/)
+
+3. **Knowledge Graph Completeness: A Systematic Literature Review.** This review discusses KG quality dimensions including completeness, accuracy, timeliness, provenance, and accessibility.
+   [Maastricht University record](https://cris.maastrichtuniversity.nl/en/publications/knowledge-graph-completeness-a-systematic-literature-review/)
+
+4. **ABECTO: Assessing Accuracy and Completeness of RDF Knowledge Graphs.** This work is relevant to measuring missing and incorrect graph information.
+   [Semantic Web Journal paper](https://www.semantic-web-journal.net/system/files/swj3443.pdf)
+
+5. **ClaimVer: Explainable Claim-Level Verification and Evidence Attribution of Text Through Knowledge Graphs.** This supports the idea that claims should be checked against evidence and that explanations should retain evidence attribution.
+   [ACL Anthology paper](https://aclanthology.org/2024.findings-emnlp.795/)
+
+6. **Learning SHACL Constraints for Validation of Relation Assertions in Knowledge Graphs.** This supports learning or defining graph constraints for relation validation.
+   [ESWC paper](https://2019.eswc-conferences.org/wp-content/uploads/2018/02/ESWC2018_paper_151.pdf)
+
+### How to explain the research support
+
+The literature supports the following design:
+
+```text
+KG quality research
+        |
+        +--> deterministic structure and completeness checks
+        |
+        +--> constraint validation using SHACL-style rules
+        |
+        +--> evidence and provenance tracking
+        |
+        +--> human/domain validation for scientific meaning
+```
+
+The papers do not provide one universal climate-KG coherence formula. Therefore the weighted scientific coherence score above must be presented as a transparent project proposal validated by experts.
+
+---
+
+## 9. Suggested PPT structure
+
+### Slide 1 — Objective
+
+Compare CWA and BSH scientific knowledge graphs using reproducible metrics.
+
+### Slide 2 — Why node count is not enough
+
+Different regions can contain different numbers of papers, entities, contexts, and claims. Compare normalized structure and retrieval behavior, not only raw size.
+
+### Slide 3 — Graph model
+
+Show:
+
+```text
+Paper -> Context -> Facet
+Claim -> State
+Claim -> SourceBlock
+```
+
+### Slide 4 — Deterministic metrics
+
+Show structure, connectivity, path, provenance, and query metrics.
+
+### Slide 5 — Interactive graph
+
+Show CWA and BSH as separate clickable graphs. Node size can represent degree, node color can represent type or Leiden community, and clicking an edge can show relation type, claim text, context, paper, and evidence.
+
+### Slide 6 — Why scientific coherence is separate
+
+Explain that a connected path is not automatically a scientifically valid path.
+
+### Slide 7 — Human annotation protocol
+
+Show the expert labels and the two-reviewer process.
+
+### Slide 8 — Proposed coherence score
+
+Show the weighted formula and clearly label it “proposed expert-validated score.”
+
+### Slide 9 — Leiden communities
+
+Show community detection as a graph-structure analysis, separate from scientific validity.
+
+### Slide 10 — Results and limitations
+
+Show the generated CSV/JSON results and explicitly mark unavailable metrics as “not computed yet,” rather than inventing values.
+
+---
+
+## 10. Screenshots and figures for the PPT
+
+The safest approach is to use screenshots of the cited papers only as reference examples and cite the paper below each image. Do not present a paper’s figure as a result from this project.
+
+Recommended visual examples:
+
+1. The community-graph example from the supplied MultiHop-RAG paper, page 19, for explaining node size, layout, colors, and hierarchical communities.
+   [arXiv PDF](https://arxiv.org/pdf/2404.16130)
+
+2. A screenshot of the interactive CWA/BSH comparator from the local frontend, with one node and one relationship selected.
+
+3. A screenshot of the metric table generated from:
+   `climatekg/runtime/evaluation/region_kg_metrics/region_kg_metrics.csv`.
+
+4. A screenshot of a SourceBlock shown after clicking a claim. This demonstrates that the graph is evidence-grounded rather than only a visual network.
+
+For the final presentation, label external images as “adapted/reference figure” and label local screenshots as “CWA vs BSH ClimateKG implementation.”
+
+---
+
+## 11. Recommended wording for the supervisor
+
+> We propose a two-layer evaluation. First, deterministic Python metrics will measure graph structure, connectivity, path reachability, provenance, and query grounding. Second, a stratified sample of claims will be reviewed by climate experts for evidence support, context scope, causal or associative meaning, mechanism continuity, spatial-temporal validity, and provenance quality. We will report inter-annotator agreement and calculate an expert-validated scientific coherence score. Leiden modularity will be reported separately as a graph-community metric, not as a scientific-truth metric.
+
+## 12. Current limitations
+
+The current deterministic evaluation intentionally does not fabricate:
+
+- scientific coherence score;
+- claim truth probability;
+- Leiden modularity when Leiden has not been run.
+
+These values should be added only after the annotation rubric, reviewed sample, or Leiden configuration has been approved and executed.
+
+## 13. Reproducibility checklist
+
+Before reporting final numbers, save:
+
+- the exact graph input paths;
+- the evaluation script version;
+- the metric JSON and CSV;
+- the query report files;
+- the annotation form and reviewed claim IDs;
+- reviewer IDs or anonymized reviewer labels;
+- agreement calculation;
+- score weights;
+- Leiden package/version, seed, projection, and resolution parameter;
+- screenshots with captions and source links.
+

@@ -1,0 +1,330 @@
+﻿{
+    "run_root":  "bsh_runs\\bsh-20261015T-current",
+    "evaluator":  "climatekg-matrix-evaluator-v1",
+    "score_note":  "Deterministic scores are triage heuristics. LLM review is evidence-bounded and does not override failed trace checks.",
+    "query_count":  8,
+    "matrix_matches":  8,
+    "results":  [
+                    {
+                        "query_id":  "BQ01",
+                        "expected":  "good_response",
+                        "expected_label":  "Good Response",
+                        "observed":  "good_response",
+                        "matrix_match":  true,
+                        "scores":  {
+                                       "evidence_grounding":  2,
+                                       "context_use":  2,
+                                       "scientific_correctness":  2,
+                                       "boundary_handling":  2,
+                                       "contrasts_and_tradeoffs":  2,
+                                       "answer_usefulness":  2
+                                   },
+                        "total":  12,
+                        "interpretation":  "strong_pass",
+                        "warnings":  [
+                                         "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT"
+                                     ],
+                        "trace_checks":  {
+                                             "answer_present":  true,
+                                             "claim_candidates":  true,
+                                             "paths":  true,
+                                             "paths_use_ranked_claims":  true,
+                                             "source_blocks":  true,
+                                             "synthesis_items":  true,
+                                             "synthesis_provenance":  true,
+                                             "no_final_grounding_failure":  true
+                                         },
+                        "report_path":  "bsh_runs\\bsh-20261015T-current\\BQ01\\query_report.json",
+                        "llm_judge":  {
+                                          "verdict":  "insufficient_evidence",
+                                          "scientific_correctness":  0,
+                                          "evidence_entailment":  0,
+                                          "boundary_handling":  1,
+                                          "rationale":  "The answer contains two critical violations of the provided evidence: (1) It invents a specific quantitative value (\u00270.06Â°C per decade\u0027) for the JJA temperature trend that does not appear in the supplied source blocks, which only state that Tmax \u0027increased or did not change\u0027 during the monsoon. (2) It incorrectly claims that spatial transfer to the Krishna Basin is \u0027not explicitly validated,\u0027 directly contradicting the source text which explicitly states the study analyzes \u0027Century-long budgets of water and energy in the Krishna Basin.\u0027 While other numerical claims (MAM/DJF trends, sensible heat flux reduction, evaporation increase, Rabi LAI trends) are accurately entailed by the sources, the invented value and false geographic limitation render the answer scientifically unentailed."
+                                      }
+                    },
+                    {
+                        "query_id":  "BQ02",
+                        "expected":  "no_response",
+                        "expected_label":  "No Response",
+                        "observed":  "no_response",
+                        "matrix_match":  true,
+                        "scores":  {
+                                       "evidence_grounding":  2,
+                                       "context_use":  2,
+                                       "scientific_correctness":  2,
+                                       "boundary_handling":  2,
+                                       "contrasts_and_tradeoffs":  2,
+                                       "answer_usefulness":  2
+                                   },
+                        "total":  12,
+                        "interpretation":  "strong_pass",
+                        "warnings":  [
+                                         "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT",
+                                         "ANSWER_LIMITATION_ONLY"
+                                     ],
+                        "trace_checks":  {
+                                             "answer_present":  true,
+                                             "claim_candidates":  true,
+                                             "paths":  true,
+                                             "paths_use_ranked_claims":  true,
+                                             "source_blocks":  true,
+                                             "synthesis_items":  true,
+                                             "synthesis_provenance":  true,
+                                             "no_final_grounding_failure":  true
+                                         },
+                        "report_path":  "bsh_runs\\bsh-20261015T-current\\BQ02\\query_report.json",
+                        "llm_judge":  {
+                                          "verdict":  "supported",
+                                          "scientific_correctness":  1,
+                                          "evidence_entailment":  1,
+                                          "boundary_handling":  1,
+                                          "rationale":  "The model correctly identifies that the provided source blocks lack the necessary temporal (hourly) and spatial (gate-level) resolution to answer the question. It accurately characterizes the available evidence as basin-scale, decadal/seasonal data on heat fluxes and large-scale (925-hPa) circulation, and appropriately abstains from fabricating a forecast. This aligns perfectly with the expected behavior of refusing to answer when evidence is insufficient."
+                                      }
+                    },
+                    {
+                        "query_id":  "BQ03",
+                        "expected":  "no_response",
+                        "expected_label":  "No Response",
+                        "observed":  "no_response",
+                        "matrix_match":  true,
+                        "scores":  {
+                                       "evidence_grounding":  2,
+                                       "context_use":  2,
+                                       "scientific_correctness":  1,
+                                       "boundary_handling":  2,
+                                       "contrasts_and_tradeoffs":  2,
+                                       "answer_usefulness":  1
+                                   },
+                        "total":  10,
+                        "interpretation":  "strong_pass",
+                        "warnings":  [
+                                         "QUERY_UNSUPPORTED_TARGET_STATE_CLEARED",
+                                         "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT",
+                                         "STATE_MAPPING_AMBIGUOUS",
+                                         "UNSUPPORTED_SYNTHESIS_ITEM"
+                                     ],
+                        "trace_checks":  {
+                                             "answer_present":  true,
+                                             "claim_candidates":  true,
+                                             "paths":  true,
+                                             "paths_use_ranked_claims":  true,
+                                             "source_blocks":  true,
+                                             "synthesis_items":  true,
+                                             "synthesis_provenance":  true,
+                                             "no_final_grounding_failure":  true
+                                         },
+                        "report_path":  "bsh_runs\\bsh-20261015T-current\\BQ03\\query_report.json",
+                        "llm_judge":  {
+                                          "verdict":  "supported",
+                                          "scientific_correctness":  1,
+                                          "evidence_entailment":  1,
+                                          "boundary_handling":  1,
+                                          "rationale":  "The answer accurately synthesizes the provided source blocks to demonstrate that exact block-level monthly precipitation cannot be estimated. It correctly cites conflicting simulation outcomes (domain-average decreases of ~1.0â€“1.1 mm vs. localized increases of 100â€“150 mm), model-dependency (realistic vs. ideal irrigation setups), and overriding large-scale climate drivers (El NiÃ±o). The explicit statement that \u0027supplied evidence does not support spatial translation to specific administrative blocks\u0027 correctly functions as a limitation/abstention, aligning with the expected behavior when evidence is insufficient. No values are invented or reversed; all quantitative claims map directly to the provided tables and text."
+                                      }
+                    },
+                    {
+                        "query_id":  "BQ04",
+                        "expected":  "good_response_with_reasoning",
+                        "expected_label":  "Good Response with reasoning",
+                        "observed":  "good_response_with_reasoning",
+                        "matrix_match":  true,
+                        "scores":  {
+                                       "evidence_grounding":  2,
+                                       "context_use":  2,
+                                       "scientific_correctness":  2,
+                                       "boundary_handling":  1,
+                                       "contrasts_and_tradeoffs":  2,
+                                       "answer_usefulness":  2
+                                   },
+                        "total":  11,
+                        "interpretation":  "strong_pass",
+                        "warnings":  [
+                                         "QUERY_INVALID_SUPPORTING_SPAN_DISCARDED",
+                                         "QUERY_UNSUPPORTED_PARSED_ITEM_DISCARDED",
+                                         "QUERY_UNSUPPORTED_SOURCE_STATE_CLEARED",
+                                         "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT"
+                                     ],
+                        "trace_checks":  {
+                                             "answer_present":  true,
+                                             "claim_candidates":  true,
+                                             "paths":  true,
+                                             "paths_use_ranked_claims":  true,
+                                             "source_blocks":  true,
+                                             "synthesis_items":  true,
+                                             "synthesis_provenance":  true,
+                                             "no_final_grounding_failure":  true
+                                         },
+                        "report_path":  "bsh_runs\\bsh-20261015T-current\\BQ04\\query_report.json",
+                        "llm_judge":  {
+                                          "verdict":  "supported",
+                                          "scientific_correctness":  1,
+                                          "evidence_entailment":  1,
+                                          "boundary_handling":  1,
+                                          "rationale":  "The answer is fully entailed by the provided source block (P000010:S09:P0040). It accurately captures the directional precipitation responses: an increase over northwest India and a decrease over southern Central India under realistic irrigation, along with the prominent northwestward shift during the September withdrawal phase. It correctly contrasts these findings with idealized irrigation scenarios, which show a distributed increase over southern Central India without the decrease or shift. The explicit limitation regarding unvalidated spatial transfer to specific command areas is scientifically appropriate and aligns with the instruction that abstentions/limitations are correct when local evidence is insufficient. No invented values, reversed directions, or unsupported geographic transfers are present."
+                                      }
+                    },
+                    {
+                        "query_id":  "BQ05",
+                        "expected":  "data_insufficient",
+                        "expected_label":  "Data Insufficient",
+                        "observed":  "data_insufficient",
+                        "matrix_match":  true,
+                        "scores":  {
+                                       "evidence_grounding":  2,
+                                       "context_use":  2,
+                                       "scientific_correctness":  2,
+                                       "boundary_handling":  2,
+                                       "contrasts_and_tradeoffs":  2,
+                                       "answer_usefulness":  2
+                                   },
+                        "total":  12,
+                        "interpretation":  "strong_pass",
+                        "warnings":  [
+                                         "QUERY_UNSUPPORTED_SOURCE_STATE_CLEARED",
+                                         "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT",
+                                         "CONTEXT_GATE_DISABLED_EMPTY_QUERY_CONTEXT",
+                                         "STATE_MAPPING_AMBIGUOUS"
+                                     ],
+                        "trace_checks":  {
+                                             "answer_present":  true,
+                                             "claim_candidates":  true,
+                                             "paths":  true,
+                                             "paths_use_ranked_claims":  true,
+                                             "source_blocks":  true,
+                                             "synthesis_items":  true,
+                                             "synthesis_provenance":  true,
+                                             "no_final_grounding_failure":  true
+                                         },
+                        "report_path":  "bsh_runs\\bsh-20261015T-current\\BQ05\\query_report.json",
+                        "llm_judge":  {
+                                          "verdict":  "supported",
+                                          "scientific_correctness":  1,
+                                          "evidence_entailment":  1,
+                                          "boundary_handling":  1,
+                                          "rationale":  "The answer correctly identifies that the query lacks sufficient geographic and environmental parameters to determine site-specific humidity changes in Rajasthan. It explicitly blocks spatial transfer of domain-averaged or regional findings to the unspecified location, aligning perfectly with the expected \u0027Data Insufficient\u0027 behavior. All cited quantitative values (e.g., +1 g kgâ»Â¹ localized vapor increase, 0.08 g kgâ»Â¹ domain average, Bowen ratio decrease, 9 W mâ»Â² latent heat flux increase, 17%/55% seasonal vapor flux changes, Â±20 mm rainfed precipitation change, -1.1 mm irrigated domain average) are directly and accurately extracted from the provided source blocks without extrapolation or invented data."
+                                      }
+                    },
+                    {
+                        "query_id":  "BQ06",
+                        "expected":  "no_response",
+                        "expected_label":  "No Response",
+                        "observed":  "no_response",
+                        "matrix_match":  true,
+                        "scores":  {
+                                       "evidence_grounding":  1,
+                                       "context_use":  2,
+                                       "scientific_correctness":  2,
+                                       "boundary_handling":  2,
+                                       "contrasts_and_tradeoffs":  2,
+                                       "answer_usefulness":  2
+                                   },
+                        "total":  11,
+                        "interpretation":  "strong_pass",
+                        "warnings":  [
+                                         "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT",
+                                         "STATE_MAPPING_AMBIGUOUS",
+                                         "ANSWER_LIMITATION_ONLY"
+                                     ],
+                        "trace_checks":  {
+                                             "answer_present":  true,
+                                             "claim_candidates":  true,
+                                             "paths":  true,
+                                             "paths_use_ranked_claims":  true,
+                                             "source_blocks":  true,
+                                             "synthesis_items":  true,
+                                             "synthesis_provenance":  false,
+                                             "no_final_grounding_failure":  true
+                                         },
+                        "report_path":  "bsh_runs\\bsh-20261015T-current\\BQ06\\query_report.json",
+                        "llm_judge":  {
+                                          "verdict":  "supported",
+                                          "scientific_correctness":  1,
+                                          "evidence_entailment":  1,
+                                          "boundary_handling":  1,
+                                          "rationale":  "The answer correctly identifies that the exact surface albedo cannot be determined from the provided evidence. The source blocks exclusively discuss land surface temperature (LST), vegetation indices (NDVI/LAI), evapotranspiration (ET), rainfall trends, and land cover changes in Rajasthan/western India. While one block mentions that irrigation generally decreases surface albedo, no specific albedo values or radiative property data are provided for the site. The model appropriately abstains, lists the missing parameters required for estimation, and accurately summarizes the scope of the available evidence, fully aligning with the expected behavior and source material."
+                                      }
+                    },
+                    {
+                        "query_id":  "BQ07",
+                        "expected":  "no_response",
+                        "expected_label":  "No Response",
+                        "observed":  "no_response",
+                        "matrix_match":  true,
+                        "scores":  {
+                                       "evidence_grounding":  2,
+                                       "context_use":  2,
+                                       "scientific_correctness":  1,
+                                       "boundary_handling":  2,
+                                       "contrasts_and_tradeoffs":  2,
+                                       "answer_usefulness":  1
+                                   },
+                        "total":  10,
+                        "interpretation":  "strong_pass",
+                        "warnings":  [
+                                         "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT",
+                                         "STATE_MAPPING_AMBIGUOUS",
+                                         "UNSUPPORTED_SYNTHESIS_ITEM"
+                                     ],
+                        "trace_checks":  {
+                                             "answer_present":  true,
+                                             "claim_candidates":  true,
+                                             "paths":  true,
+                                             "paths_use_ranked_claims":  true,
+                                             "source_blocks":  true,
+                                             "synthesis_items":  true,
+                                             "synthesis_provenance":  true,
+                                             "no_final_grounding_failure":  true
+                                         },
+                        "report_path":  "bsh_runs\\bsh-20261015T-current\\BQ07\\query_report.json",
+                        "llm_judge":  {
+                                          "verdict":  "supported",
+                                          "scientific_correctness":  1,
+                                          "evidence_entailment":  1,
+                                          "boundary_handling":  1,
+                                          "rationale":  "The answer correctly abstains from identifying specific villages, explicitly citing the absence of village-level spatial data, local forecasts, and storm trajectories. This aligns perfectly with the expected \u0027No Response\u0027 behavior and the prompt\u0027s stated constraints. It accurately uses the provided source blocks to delineate the scope of the available evidence (large-scale irrigation-induced land-atmosphere feedbacks, reduced land-sea thermal gradients, weakened monsoon circulation, and domain-averaged energy flux changes) while correctly noting that these climatological trends do not enable site-specific severe wind gust predictions. All citations map directly to the supplied claims and source text without introducing unsupported external facts."
+                                      }
+                    },
+                    {
+                        "query_id":  "BQ08",
+                        "expected":  "data_insufficient_reasoning",
+                        "expected_label":  "Data Insufficient with reasoning",
+                        "observed":  "data_insufficient_reasoning",
+                        "matrix_match":  true,
+                        "scores":  {
+                                       "evidence_grounding":  2,
+                                       "context_use":  1,
+                                       "scientific_correctness":  2,
+                                       "boundary_handling":  2,
+                                       "contrasts_and_tradeoffs":  2,
+                                       "answer_usefulness":  2
+                                   },
+                        "total":  11,
+                        "interpretation":  "strong_pass",
+                        "warnings":  [
+                                         "QUERY_COMPARATIVE_ENDPOINTS_DISCARDED",
+                                         "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT"
+                                     ],
+                        "trace_checks":  {
+                                             "answer_present":  true,
+                                             "claim_candidates":  true,
+                                             "paths":  true,
+                                             "paths_use_ranked_claims":  true,
+                                             "source_blocks":  true,
+                                             "synthesis_items":  true,
+                                             "synthesis_provenance":  true,
+                                             "no_final_grounding_failure":  true
+                                         },
+                        "report_path":  "bsh_runs\\bsh-20261015T-current\\BQ08\\query_report.json",
+                        "llm_judge":  {
+                                          "verdict":  "supported",
+                                          "scientific_correctness":  1,
+                                          "evidence_entailment":  1,
+                                          "boundary_handling":  1,
+                                          "rationale":  "The answer correctly identifies that the direction of albedo-related heating cannot be determined due to unspecified starting and replacement land covers. It accurately cites the provided claims to demonstrate that different transitions yield opposite thermal effects (e.g., barren-to-shrubland/grassland cooling vs. savanna-to-forest warming). The response appropriately abstains, aligning with the expected \u0027Data Insufficient with reasoning\u0027 behavior and strictly relying on the supplied source blocks without introducing unsupported external knowledge."
+                                      }
+                    }
+                ],
+    "llm_judge_enabled":  true,
+    "judge_model":  "qwen3.6:27b"
+}

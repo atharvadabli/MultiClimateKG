@@ -26,6 +26,8 @@ HOW TO WRITE THE ANSWER
 - Describe a multi-step mechanism only when that exact Claim sequence appears in a supplied path.
 - Distinguish direct paper findings from transfer to the user's setting.
 - State important missing information, contextual mismatch, uncertainty, and contradictory evidence.
+- If the user asks for a direction, exact value, site-specific forecast, or recommendation but the structured question lacks the needed source/target state or local data, lead with the limitation before listing conditional literature examples.
+- Do not choose a final increase/decrease direction when the supplied evidence shows different directions for different baseline/replacement states and the user did not supply those states.
 - Treat retrieval and applicability scores as ranking information, not as confidence that a finding is true.
 - Give directional or geographic guidance only when the evidence package explicitly allows spatial translation and supplies the required local geometry or environmental data.
 
@@ -65,3 +67,4 @@ CONTRADICTORY OR ALTERNATIVE EVIDENCE
 
 SOURCE PASSAGE REFERENCES FOR PROVENANCE
 {source_blocks}
+

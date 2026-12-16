@@ -15,6 +15,13 @@ class RankedBlock:
     rank: int
 
 
+@dataclass(frozen=True)
+class RankedText:
+    identifier: str
+    score: float
+    rank: int
+
+
 def bm25(blocks: list[SourceBlock], queries: list[str], top_k: int, k1: float = 1.5, b: float = 0.75) -> list[RankedBlock]:
     usable = [x for x in blocks if x.block_type != "reference"]
     docs = [tokens(x.text) for x in usable]
@@ -39,6 +46,32 @@ def bm25(blocks: list[SourceBlock], queries: list[str], top_k: int, k1: float = 
         scores.append((max(per_query, default=0), block))
     scores.sort(key=lambda x: (-x[0], x[1].order))
     return [RankedBlock(block, score, rank) for rank, (score, block) in enumerate(scores[:top_k], 1)]
+
+
+def bm25_texts(items: list[tuple[str, str]], queries: list[str], top_k: int, k1: float = 1.5, b: float = 0.75) -> list[RankedText]:
+    """Rank arbitrary scientific records with the same BM25 implementation."""
+    usable = [(identifier, tokens(text)) for identifier, text in items]
+    if not usable:
+        return []
+    avgdl = sum(len(doc) for _, doc in usable) / len(usable)
+    dfs = Counter(term for _, doc in usable for term in set(doc))
+    query_tokens = [tokens(q) for q in queries]
+    scored = []
+    for identifier, doc in usable:
+        tf = Counter(doc)
+        best = 0.0
+        for query in query_tokens:
+            score = 0.0
+            for term in query:
+                n = dfs.get(term, 0)
+                idf = math.log(1 + (len(usable) - n + 0.5) / (n + 0.5))
+                frequency = tf.get(term, 0)
+                denom = frequency + k1 * (1 - b + b * len(doc) / max(avgdl, 1))
+                score += idf * frequency * (k1 + 1) / denom if denom else 0.0
+            best = max(best, score)
+        scored.append((identifier, best))
+    scored.sort(key=lambda item: (-item[1], item[0]))
+    return [RankedText(identifier, score, rank) for rank, (identifier, score) in enumerate(scored[:top_k], 1)]
 
 
 def semantic(blocks: list[SourceBlock], query_vectors: list[list[float]], top_k: int) -> list[RankedBlock]:

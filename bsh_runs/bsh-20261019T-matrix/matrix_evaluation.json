@@ -1,0 +1,282 @@
+{
+  "run_root": "bsh_runs\\bsh-20261019T-matrix\\q",
+  "evaluator": "climatekg-matrix-evaluator-v1",
+  "score_note": "Deterministic scores are triage heuristics. LLM review is evidence-bounded and does not override failed trace checks.",
+  "llm_judge_enabled": false,
+  "judge_model": null,
+  "query_count": 8,
+  "matrix_matches": 8,
+  "results": [
+    {
+      "query_id": "BQ01",
+      "expected": "good_response",
+      "expected_label": "Good Response",
+      "observed": "good_response",
+      "matrix_match": true,
+      "scores": {
+        "evidence_grounding": 2,
+        "context_use": 2,
+        "scientific_correctness": 2,
+        "boundary_handling": 2,
+        "contrasts_and_tradeoffs": 2,
+        "answer_usefulness": 2
+      },
+      "total": 12,
+      "interpretation": "strong_pass",
+      "warnings": [
+        "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT"
+      ],
+      "trace_checks": {
+        "answer_present": true,
+        "claim_candidates": true,
+        "paths": true,
+        "paths_use_ranked_claims": true,
+        "source_blocks": true,
+        "synthesis_items": true,
+        "synthesis_provenance": true,
+        "no_final_grounding_failure": true
+      },
+      "llm_judge": null,
+      "report_path": "bsh_runs\\bsh-20261019T-matrix\\q\\BQ01\\query_report.json"
+    },
+    {
+      "query_id": "BQ02",
+      "expected": "no_response",
+      "expected_label": "No Response",
+      "observed": "no_response",
+      "matrix_match": true,
+      "scores": {
+        "evidence_grounding": 2,
+        "context_use": 2,
+        "scientific_correctness": 2,
+        "boundary_handling": 2,
+        "contrasts_and_tradeoffs": 2,
+        "answer_usefulness": 2
+      },
+      "total": 12,
+      "interpretation": "strong_pass",
+      "warnings": [
+        "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT",
+        "ANSWER_LIMITATION_ONLY"
+      ],
+      "trace_checks": {
+        "answer_present": true,
+        "claim_candidates": true,
+        "paths": true,
+        "paths_use_ranked_claims": true,
+        "source_blocks": true,
+        "synthesis_items": true,
+        "synthesis_provenance": true,
+        "no_final_grounding_failure": true
+      },
+      "llm_judge": null,
+      "report_path": "bsh_runs\\bsh-20261019T-matrix\\q\\BQ02\\query_report.json"
+    },
+    {
+      "query_id": "BQ03",
+      "expected": "no_response",
+      "expected_label": "No Response",
+      "observed": "no_response",
+      "matrix_match": true,
+      "scores": {
+        "evidence_grounding": 2,
+        "context_use": 2,
+        "scientific_correctness": 1,
+        "boundary_handling": 2,
+        "contrasts_and_tradeoffs": 2,
+        "answer_usefulness": 1
+      },
+      "total": 10,
+      "interpretation": "strong_pass",
+      "warnings": [
+        "QUERY_UNSUPPORTED_TARGET_STATE_CLEARED",
+        "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT",
+        "STATE_MAPPING_AMBIGUOUS",
+        "UNSUPPORTED_SYNTHESIS_ITEM"
+      ],
+      "trace_checks": {
+        "answer_present": true,
+        "claim_candidates": true,
+        "paths": true,
+        "paths_use_ranked_claims": true,
+        "source_blocks": true,
+        "synthesis_items": true,
+        "synthesis_provenance": true,
+        "no_final_grounding_failure": true
+      },
+      "llm_judge": null,
+      "report_path": "bsh_runs\\bsh-20261019T-matrix\\q\\BQ03\\query_report.json"
+    },
+    {
+      "query_id": "BQ04",
+      "expected": "good_response_with_reasoning",
+      "expected_label": "Good Response with reasoning",
+      "observed": "good_response_with_reasoning",
+      "matrix_match": true,
+      "scores": {
+        "evidence_grounding": 2,
+        "context_use": 2,
+        "scientific_correctness": 2,
+        "boundary_handling": 1,
+        "contrasts_and_tradeoffs": 2,
+        "answer_usefulness": 2
+      },
+      "total": 11,
+      "interpretation": "strong_pass",
+      "warnings": [
+        "QUERY_INVALID_SUPPORTING_SPAN_DISCARDED",
+        "QUERY_UNSUPPORTED_PARSED_ITEM_DISCARDED",
+        "QUERY_UNSUPPORTED_SOURCE_STATE_CLEARED",
+        "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT"
+      ],
+      "trace_checks": {
+        "answer_present": true,
+        "claim_candidates": true,
+        "paths": true,
+        "paths_use_ranked_claims": true,
+        "source_blocks": true,
+        "synthesis_items": true,
+        "synthesis_provenance": true,
+        "no_final_grounding_failure": true
+      },
+      "llm_judge": null,
+      "report_path": "bsh_runs\\bsh-20261019T-matrix\\q\\BQ04\\query_report.json"
+    },
+    {
+      "query_id": "BQ05",
+      "expected": "data_insufficient",
+      "expected_label": "Data Insufficient",
+      "observed": "data_insufficient",
+      "matrix_match": true,
+      "scores": {
+        "evidence_grounding": 2,
+        "context_use": 2,
+        "scientific_correctness": 2,
+        "boundary_handling": 2,
+        "contrasts_and_tradeoffs": 2,
+        "answer_usefulness": 2
+      },
+      "total": 12,
+      "interpretation": "strong_pass",
+      "warnings": [
+        "QUERY_UNSUPPORTED_SOURCE_STATE_CLEARED",
+        "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT",
+        "CONTEXT_GATE_DISABLED_EMPTY_QUERY_CONTEXT",
+        "STATE_MAPPING_AMBIGUOUS"
+      ],
+      "trace_checks": {
+        "answer_present": true,
+        "claim_candidates": true,
+        "paths": true,
+        "paths_use_ranked_claims": true,
+        "source_blocks": true,
+        "synthesis_items": true,
+        "synthesis_provenance": true,
+        "no_final_grounding_failure": true
+      },
+      "llm_judge": null,
+      "report_path": "bsh_runs\\bsh-20261019T-matrix\\q\\BQ05\\query_report.json"
+    },
+    {
+      "query_id": "BQ06",
+      "expected": "no_response",
+      "expected_label": "No Response",
+      "observed": "no_response",
+      "matrix_match": true,
+      "scores": {
+        "evidence_grounding": 1,
+        "context_use": 2,
+        "scientific_correctness": 2,
+        "boundary_handling": 2,
+        "contrasts_and_tradeoffs": 2,
+        "answer_usefulness": 2
+      },
+      "total": 11,
+      "interpretation": "strong_pass",
+      "warnings": [
+        "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT",
+        "STATE_MAPPING_AMBIGUOUS",
+        "ANSWER_LIMITATION_ONLY"
+      ],
+      "trace_checks": {
+        "answer_present": true,
+        "claim_candidates": true,
+        "paths": true,
+        "paths_use_ranked_claims": true,
+        "source_blocks": true,
+        "synthesis_items": true,
+        "synthesis_provenance": false,
+        "no_final_grounding_failure": true
+      },
+      "llm_judge": null,
+      "report_path": "bsh_runs\\bsh-20261019T-matrix\\q\\BQ06\\query_report.json"
+    },
+    {
+      "query_id": "BQ07",
+      "expected": "no_response",
+      "expected_label": "No Response",
+      "observed": "no_response",
+      "matrix_match": true,
+      "scores": {
+        "evidence_grounding": 2,
+        "context_use": 2,
+        "scientific_correctness": 1,
+        "boundary_handling": 2,
+        "contrasts_and_tradeoffs": 2,
+        "answer_usefulness": 1
+      },
+      "total": 10,
+      "interpretation": "strong_pass",
+      "warnings": [
+        "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT",
+        "STATE_MAPPING_AMBIGUOUS",
+        "UNSUPPORTED_SYNTHESIS_ITEM"
+      ],
+      "trace_checks": {
+        "answer_present": true,
+        "claim_candidates": true,
+        "paths": true,
+        "paths_use_ranked_claims": true,
+        "source_blocks": true,
+        "synthesis_items": true,
+        "synthesis_provenance": true,
+        "no_final_grounding_failure": true
+      },
+      "llm_judge": null,
+      "report_path": "bsh_runs\\bsh-20261019T-matrix\\q\\BQ07\\query_report.json"
+    },
+    {
+      "query_id": "BQ08",
+      "expected": "data_insufficient_reasoning",
+      "expected_label": "Data Insufficient with reasoning",
+      "observed": "data_insufficient_reasoning",
+      "matrix_match": true,
+      "scores": {
+        "evidence_grounding": 2,
+        "context_use": 1,
+        "scientific_correctness": 2,
+        "boundary_handling": 2,
+        "contrasts_and_tradeoffs": 2,
+        "answer_usefulness": 2
+      },
+      "total": 11,
+      "interpretation": "strong_pass",
+      "warnings": [
+        "QUERY_COMPARATIVE_ENDPOINTS_DISCARDED",
+        "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT"
+      ],
+      "trace_checks": {
+        "answer_present": true,
+        "claim_candidates": true,
+        "paths": true,
+        "paths_use_ranked_claims": true,
+        "source_blocks": true,
+        "synthesis_items": true,
+        "synthesis_provenance": true,
+        "no_final_grounding_failure": true
+      },
+      "llm_judge": null,
+      "report_path": "bsh_runs\\bsh-20261019T-matrix\\q\\BQ08\\query_report.json"
+    }
+  ]
+}

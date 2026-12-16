@@ -1,0 +1,1 @@
+The supplied evidence package contains no scientific claims, relationship paths, or source passages linking irrigated land surfaces to local air temperature changes. Without these relationships, it is not possible to characterize how irrigation affects pre-monsoon heat or winter cooling in the Krishna Basin. [User-stated conditions: BQ01_F001]

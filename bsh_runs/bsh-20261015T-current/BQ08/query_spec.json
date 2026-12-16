@@ -1,0 +1,33 @@
+{
+  "query_id": "BQ08",
+  "mode": "global",
+  "context": {
+    "spatial_support": {
+      "kind": "unresolved",
+      "name": "India",
+      "geometry": null,
+      "resolution": "unresolved"
+    },
+    "facets": [
+      {
+        "id": "BQ08_F001",
+        "domain": "climate",
+        "notion": "semi-arid climate",
+        "description": "The site is semi-arid.",
+        "origin": "user",
+        "source": null,
+        "supporting_text_span": "semi-arid",
+        "notion_embedding": null,
+        "content_embedding": null
+      }
+    ]
+  },
+  "source": null,
+  "target": null,
+  "intervention_description": "proposed land-cover change",
+  "user_question": "I am assessing a proposed land-cover change somewhere in semi-arid India. Can you reason whether the change will increase or decrease albedo-related heating?\n\nProvided land characteristics:\n- The site is semi-arid, but the starting land cover is unknown.\n- Possible starting surfaces include barren land, desert or scrubland, shrubland, grassland, rainfed cropland, irrigated cropland, forest, built-up surface, or snow.\n- The replacement land cover is unknown.\n- Material brightness, vegetation density, soil color, and season are not supplied.",
+  "ambiguities": [
+    "The user states the starting and replacement land covers are unknown and lists multiple possibilities, making it impossible to define a specific source or target land cover state.",
+    "The user explicitly notes that material brightness, vegetation density, soil color, and season are not supplied, limiting the ability to constrain the physical mechanisms."
+  ]
+}

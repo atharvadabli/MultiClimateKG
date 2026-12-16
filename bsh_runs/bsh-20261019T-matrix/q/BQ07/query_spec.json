@@ -1,0 +1,39 @@
+{
+  "query_id": "BQ07",
+  "mode": "a_to_b",
+  "context": {
+    "spatial_support": {
+      "kind": "region",
+      "name": "northwest India",
+      "geometry": null,
+      "resolution": "unresolved"
+    },
+    "facets": [
+      {
+        "id": "BQ07_F001",
+        "domain": "atmosphere",
+        "notion": "severe wind event",
+        "description": "The occurrence of a severe wind event.",
+        "origin": "user",
+        "source": null,
+        "supporting_text_span": "next severe wind event",
+        "notion_embedding": null,
+        "content_embedding": null
+      }
+    ]
+  },
+  "source": {
+    "concept": "irrigation",
+    "state": "expansion"
+  },
+  "target": {
+    "concept": "wind gusts",
+    "state": "damaging"
+  },
+  "intervention_description": "Irrigation expansion in northwest India leading to damaging wind gusts during the next severe wind event, affecting specific villages.",
+  "user_question": "I am reviewing possible irrigation expansion somewhere in northwest India. Which villages will experience damaging wind gusts in the next severe wind event?\n\nProvided land characteristics:\n- The broad setting is northwest India.\n- Irrigation may expand, but the exact land surface is unknown.\n- The land could be paddy, groundwater-irrigated cropland, canal-irrigated cropland, rainfed cropland, scrubland, or barren land.\n- Local wind observations, weather forecasts, trajectories, season, and wind-atlas data are not supplied.",
+  "ambiguities": [
+    "The question asks for specific villages, which implies a need for high-resolution spatial prediction or data not typically available in general land-atmosphere literature reviews.",
+    "The exact land surface type is unknown and listed as multiple possibilities (paddy, groundwater-irrigated cropland, etc.), making the source state ambiguous."
+  ]
+}

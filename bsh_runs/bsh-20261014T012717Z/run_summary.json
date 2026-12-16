@@ -1,0 +1,93 @@
+{
+  "run_id": "bsh-20261014T012717Z",
+  "generated_at": "2026-10-14T01:46:48.154333+00:00",
+  "region": "IN_BSH_SEMI_ARID",
+  "suite": "climatekg\\runtime\\india_koppen\\graphs\\IN_BSH_SEMI_ARID\\evaluation\\evaluation_queries.json",
+  "graph_root": "climatekg\\runtime\\india_koppen\\graphs\\IN_BSH_SEMI_ARID\\parquet_graph",
+  "output_root": "bsh_runs\\bsh-20261014T012717Z",
+  "query_count": 8,
+  "completed": 8,
+  "errors": 0,
+  "results": [
+    {
+      "matrix_query_id": "BSH_MATRIX_001_COMPLETE_L_TEMPERATURE_RETRIEVAL",
+      "run_query_id": "BQ01",
+      "status": "complete",
+      "target_climate_variable": "temperature",
+      "matrix_row": "Ask about watershed L that can be answered",
+      "answer_chars": 345,
+      "artifact_dir": "bsh_runs\\bsh-20261014T012717Z\\q\\BQ01",
+      "answer_preview": "The supplied evidence package contains no scientific claims, relationship paths, or source passages linking irrigated land surfaces to local air temperature changes. Without these relationships, it is not possible to characterize how irrigation affects pre-monsoon heat or winter cooling in the Krishna Basin. [User-stated conditions: BQ01_F001]"
+    },
+    {
+      "matrix_query_id": "BSH_MATRIX_002_COMPLETE_L_WIND_OUT_OF_SCOPE",
+      "run_query_id": "BQ02",
+      "status": "complete",
+      "target_climate_variable": "wind",
+      "matrix_row": "Ask about watershed L that cannot be answered",
+      "answer_chars": 495,
+      "artifact_dir": "bsh_runs\\bsh-20261014T012717Z\\q\\BQ02",
+      "answer_preview": "The supplied evidence package does not contain any data, models, or findings regarding 10 m wind speed, hourly forecasts, or atmospheric conditions over reservoir gates. The available scientific claims are strictly limited to seasonal maximum air temperature trends at irrigated versus unirrigated stations, basin-scale changes in annual evaporation and runoff associated with irrigation development, reductions in sensible heat flux, and seasonal leaf area index trends across Indian croplands."
+    },
+    {
+      "matrix_query_id": "BSH_MATRIX_003_COMPLETE_L_PRIME_PRECIP_OUT_OF_SCOPE",
+      "run_query_id": "BQ03",
+      "status": "complete",
+      "target_climate_variable": "precipitation",
+      "matrix_row": "Ask about watershed L' that cannot be answered",
+      "answer_chars": 3029,
+      "artifact_dir": "bsh_runs\\bsh-20261014T012717Z\\q\\BQ03",
+      "answer_preview": "The supplied evidence does not support estimating exact monthly precipitation for individual blocks in a future July following canal expansion. The available findings describe domain-average changes in accumulated precipitation or seasonal monsoon rainfall trends at regional scales, rather than high-resolution monthly forecasts for specific administrative subdivisions. [# Global and Planetary Change (2008), pp. 9, Claim P000005_CL015; # Global and Planetary Change (2008), pp. 8,9, Claim P000005_"
+    },
+    {
+      "matrix_query_id": "BSH_MATRIX_004_COMPLETE_L_PRIME_PRECIP_REASONING",
+      "run_query_id": "BQ04",
+      "status": "complete",
+      "target_climate_variable": "precipitation",
+      "matrix_row": "Ask about watershed L' which if given data can be answered via reasoning",
+      "answer_chars": 72,
+      "artifact_dir": "bsh_runs\\bsh-20261014T012717Z\\q\\BQ04",
+      "answer_preview": "Retrieved evidence could not support a grounded answer to this question."
+    },
+    {
+      "matrix_query_id": "BSH_MATRIX_005_INCOMPLETE_L_HUMIDITY_DATA_INSUFFICIENT",
+      "run_query_id": "BQ05",
+      "status": "complete",
+      "target_climate_variable": "humidity",
+      "matrix_row": "Ask about watershed L that needs missing data",
+      "answer_chars": 72,
+      "artifact_dir": "bsh_runs\\bsh-20261014T012717Z\\q\\BQ05",
+      "answer_preview": "Retrieved evidence could not support a grounded answer to this question."
+    },
+    {
+      "matrix_query_id": "BSH_MATRIX_006_INCOMPLETE_L_ALBEDO_OUT_OF_SCOPE",
+      "run_query_id": "BQ06",
+      "status": "complete",
+      "target_climate_variable": "albedo",
+      "matrix_row": "Ask about watershed L that cannot be answered",
+      "answer_chars": 849,
+      "artifact_dir": "bsh_runs\\bsh-20261014T012717Z\\q\\BQ06",
+      "answer_preview": "The exact surface albedo cannot be determined because the supplied evidence does not contain albedo measurements or estimates. The available claims exclusively document land surface temperature responses to irrigation expansion and aridity in western India, without providing corresponding albedo values. Additionally, determining site-specific albedo requires baseline land cover type, soil color, vegetation density, and seasonal conditions, which are not supplied. [# JGR Atmospheres (2019), pp. 6"
+    },
+    {
+      "matrix_query_id": "BSH_MATRIX_007_INCOMPLETE_L_PRIME_WIND_OUT_OF_SCOPE",
+      "run_query_id": "BQ07",
+      "status": "complete",
+      "target_climate_variable": "wind",
+      "matrix_row": "Ask about watershed L' that cannot be answered",
+      "answer_chars": 72,
+      "artifact_dir": "bsh_runs\\bsh-20261014T012717Z\\q\\BQ07",
+      "answer_preview": "Retrieved evidence could not support a grounded answer to this question."
+    },
+    {
+      "matrix_query_id": "BSH_MATRIX_008_INCOMPLETE_L_PRIME_ALBEDO_DATA_INSUFFICIENT_REASONING",
+      "run_query_id": "BQ08",
+      "status": "complete",
+      "target_climate_variable": "albedo",
+      "matrix_row": "Ask about watershed L' which would require reasoning from missing data",
+      "answer_chars": 5097,
+      "artifact_dir": "bsh_runs\\bsh-20261014T012717Z\\q\\BQ08",
+      "answer_preview": "Simulations indicate that replacing barren land with shrubland or grassland contributes to a decrease in temperature by altering surface energy flows and modifying albedo trapping characteristics. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 9, Claim P000004_CL006]\n\nThe transformation of savannas to forest cover tends to produce a warming effect on temperature, as observed in northeastern India during the s"
+    }
+  ]
+}

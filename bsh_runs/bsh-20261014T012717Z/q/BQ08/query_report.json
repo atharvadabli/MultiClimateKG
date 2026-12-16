@@ -1,0 +1,5788 @@
+{
+  "query_id": "BQ08",
+  "query_pipeline_version": "0.1",
+  "query_spec": {
+    "query_id": "BQ08",
+    "mode": "global",
+    "context": {
+      "spatial_support": {
+        "kind": "unresolved",
+        "name": "India",
+        "geometry": null,
+        "resolution": "unresolved"
+      },
+      "facets": [
+        {
+          "id": "BQ08_F001",
+          "domain": "climate",
+          "notion": "semi-arid climate",
+          "description": "The site is semi-arid.",
+          "origin": "user",
+          "source": null,
+          "supporting_text_span": "semi-arid"
+        }
+      ]
+    },
+    "source": null,
+    "target": null,
+    "intervention_description": "proposed land-cover change",
+    "user_question": "I am assessing a proposed land-cover change somewhere in semi-arid India. Can you reason whether the change will increase or decrease albedo-related heating?\n\nProvided land characteristics:\n- The site is semi-arid, but the starting land cover is unknown.\n- Possible starting surfaces include barren land, desert or scrubland, shrubland, grassland, rainfed cropland, irrigated cropland, forest, built-up surface, or snow.\n- The replacement land cover is unknown.\n- Material brightness, vegetation density, soil color, and season are not supplied.",
+    "ambiguities": [
+      "The user states the starting and replacement land covers are unknown and lists multiple possibilities, making it impossible to define a specific source or target land cover state.",
+      "The user explicitly notes that material brightness, vegetation density, soil color, and season are not supplied, limiting the ability to constrain the physical mechanisms."
+    ]
+  },
+  "context_gate_disabled_reason": null,
+  "context_candidates": [
+    {
+      "context_id": "P000011_C010",
+      "paper_id": "P000011",
+      "coarse_ann_score": 0.5675922956618246,
+      "context_similarity": {
+        "semantic_similarity": 0.600613890860777,
+        "coverage": 1.0,
+        "overall_score": 0.600613890860777,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.600613890860777,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000011_F032",
+            "domain": "climate",
+            "notion_similarity": 0.5161080708161832,
+            "content_similarity": 0.6461170247309428,
+            "pair_score": 0.600613890860777
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000011_C011",
+      "paper_id": "P000011",
+      "coarse_ann_score": 0.5280527298041819,
+      "context_similarity": {
+        "semantic_similarity": 0.5605945275104242,
+        "coverage": 1.0,
+        "overall_score": 0.5605945275104242,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.5605945275104242,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000011_F034",
+            "domain": "climate",
+            "notion_similarity": 0.5199697665969477,
+            "content_similarity": 0.5824693987715268,
+            "pair_score": 0.5605945275104242
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000011_C009",
+      "paper_id": "P000011",
+      "coarse_ann_score": 0.51888454397596,
+      "context_similarity": {
+        "semantic_similarity": 0.5373418359146158,
+        "coverage": 1.0,
+        "overall_score": 0.5373418359146158,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.5373418359146158,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000011_F030",
+            "domain": "climate",
+            "notion_similarity": 0.5279583362667865,
+            "content_similarity": 0.5423944895711393,
+            "pair_score": 0.5373418359146158
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000001_C001",
+      "paper_id": "P000001",
+      "coarse_ann_score": 0.6238988606297485,
+      "context_similarity": {
+        "semantic_similarity": 0.5179256839686649,
+        "coverage": 1.0,
+        "overall_score": 0.5179256839686649,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.5179256839686649,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000001_F002",
+            "domain": "climate",
+            "notion_similarity": 0.4934086408635102,
+            "content_similarity": 0.5311271687175942,
+            "pair_score": 0.5179256839686649
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000001_C006",
+      "paper_id": "P000001",
+      "coarse_ann_score": 0.616553114872455,
+      "context_similarity": {
+        "semantic_similarity": 0.5179256839686649,
+        "coverage": 1.0,
+        "overall_score": 0.5179256839686649,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.5179256839686649,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000001_F002",
+            "domain": "climate",
+            "notion_similarity": 0.4934086408635102,
+            "content_similarity": 0.5311271687175942,
+            "pair_score": 0.5179256839686649
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000001_C004",
+      "paper_id": "P000001",
+      "coarse_ann_score": 0.6132341776894574,
+      "context_similarity": {
+        "semantic_similarity": 0.5179256839686649,
+        "coverage": 1.0,
+        "overall_score": 0.5179256839686649,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.5179256839686649,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000001_F002",
+            "domain": "climate",
+            "notion_similarity": 0.4934086408635102,
+            "content_similarity": 0.5311271687175942,
+            "pair_score": 0.5179256839686649
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000001_C005",
+      "paper_id": "P000001",
+      "coarse_ann_score": 0.6001040330764332,
+      "context_similarity": {
+        "semantic_similarity": 0.5179256839686649,
+        "coverage": 1.0,
+        "overall_score": 0.5179256839686649,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.5179256839686649,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000001_F002",
+            "domain": "climate",
+            "notion_similarity": 0.4934086408635102,
+            "content_similarity": 0.5311271687175942,
+            "pair_score": 0.5179256839686649
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000001_C007",
+      "paper_id": "P000001",
+      "coarse_ann_score": 0.5771312595242567,
+      "context_similarity": {
+        "semantic_similarity": 0.5179256839686649,
+        "coverage": 1.0,
+        "overall_score": 0.5179256839686649,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.5179256839686649,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000001_F002",
+            "domain": "climate",
+            "notion_similarity": 0.4934086408635102,
+            "content_similarity": 0.5311271687175942,
+            "pair_score": 0.5179256839686649
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000001_C002",
+      "paper_id": "P000001",
+      "coarse_ann_score": 0.5748643951712497,
+      "context_similarity": {
+        "semantic_similarity": 0.5179256839686649,
+        "coverage": 1.0,
+        "overall_score": 0.5179256839686649,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.5179256839686649,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000001_F002",
+            "domain": "climate",
+            "notion_similarity": 0.4934086408635102,
+            "content_similarity": 0.5311271687175942,
+            "pair_score": 0.5179256839686649
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000001_C011",
+      "paper_id": "P000001",
+      "coarse_ann_score": 0.5683994611829886,
+      "context_similarity": {
+        "semantic_similarity": 0.5179256839686649,
+        "coverage": 1.0,
+        "overall_score": 0.5179256839686649,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.5179256839686649,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000001_F002",
+            "domain": "climate",
+            "notion_similarity": 0.4934086408635102,
+            "content_similarity": 0.5311271687175942,
+            "pair_score": 0.5179256839686649
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000001_C003",
+      "paper_id": "P000001",
+      "coarse_ann_score": 0.5657999384345153,
+      "context_similarity": {
+        "semantic_similarity": 0.5179256839686649,
+        "coverage": 1.0,
+        "overall_score": 0.5179256839686649,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.5179256839686649,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000001_F002",
+            "domain": "climate",
+            "notion_similarity": 0.4934086408635102,
+            "content_similarity": 0.5311271687175942,
+            "pair_score": 0.5179256839686649
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000001_C010",
+      "paper_id": "P000001",
+      "coarse_ann_score": 0.559156477407962,
+      "context_similarity": {
+        "semantic_similarity": 0.5179256839686649,
+        "coverage": 1.0,
+        "overall_score": 0.5179256839686649,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.5179256839686649,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000001_F002",
+            "domain": "climate",
+            "notion_similarity": 0.4934086408635102,
+            "content_similarity": 0.5311271687175942,
+            "pair_score": 0.5179256839686649
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000001_C009",
+      "paper_id": "P000001",
+      "coarse_ann_score": 0.5476672982524167,
+      "context_similarity": {
+        "semantic_similarity": 0.5179256839686649,
+        "coverage": 1.0,
+        "overall_score": 0.5179256839686649,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.5179256839686649,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000001_F002",
+            "domain": "climate",
+            "notion_similarity": 0.4934086408635102,
+            "content_similarity": 0.5311271687175942,
+            "pair_score": 0.5179256839686649
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000001_C008",
+      "paper_id": "P000001",
+      "coarse_ann_score": 0.5475371586933798,
+      "context_similarity": {
+        "semantic_similarity": 0.5179256839686649,
+        "coverage": 1.0,
+        "overall_score": 0.5179256839686649,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.5179256839686649,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000001_F002",
+            "domain": "climate",
+            "notion_similarity": 0.4934086408635102,
+            "content_similarity": 0.5311271687175942,
+            "pair_score": 0.5179256839686649
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000011_C006",
+      "paper_id": "P000011",
+      "coarse_ann_score": 0.5072452540707303,
+      "context_similarity": {
+        "semantic_similarity": 0.5065379022315487,
+        "coverage": 1.0,
+        "overall_score": 0.5065379022315487,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.5065379022315487,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000011_F019",
+            "domain": "climate",
+            "notion_similarity": 0.5472539337716773,
+            "content_similarity": 0.4846138852484026,
+            "pair_score": 0.5065379022315487
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000011_C012",
+      "paper_id": "P000011",
+      "coarse_ann_score": 0.4982662951593806,
+      "context_similarity": {
+        "semantic_similarity": 0.5065379022315487,
+        "coverage": 1.0,
+        "overall_score": 0.5065379022315487,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.5065379022315487,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000011_F019",
+            "domain": "climate",
+            "notion_similarity": 0.5472539337716773,
+            "content_similarity": 0.4846138852484026,
+            "pair_score": 0.5065379022315487
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000012_C006",
+      "paper_id": "P000012",
+      "coarse_ann_score": 0.5560249574553648,
+      "context_similarity": {
+        "semantic_similarity": 0.5023080370313834,
+        "coverage": 1.0,
+        "overall_score": 0.5023080370313834,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.5023080370313834,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000012_F003",
+            "domain": "climate",
+            "notion_similarity": 0.4652053982097408,
+            "content_similarity": 0.5222863810122678,
+            "pair_score": 0.5023080370313834
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000012_C004",
+      "paper_id": "P000012",
+      "coarse_ann_score": 0.5540451867532935,
+      "context_similarity": {
+        "semantic_similarity": 0.5023080370313834,
+        "coverage": 1.0,
+        "overall_score": 0.5023080370313834,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.5023080370313834,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000012_F003",
+            "domain": "climate",
+            "notion_similarity": 0.4652053982097408,
+            "content_similarity": 0.5222863810122678,
+            "pair_score": 0.5023080370313834
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000012_C005",
+      "paper_id": "P000012",
+      "coarse_ann_score": 0.5438783361592209,
+      "context_similarity": {
+        "semantic_similarity": 0.5023080370313834,
+        "coverage": 1.0,
+        "overall_score": 0.5023080370313834,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.5023080370313834,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000012_F003",
+            "domain": "climate",
+            "notion_similarity": 0.4652053982097408,
+            "content_similarity": 0.5222863810122678,
+            "pair_score": 0.5023080370313834
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000012_C003",
+      "paper_id": "P000012",
+      "coarse_ann_score": 0.540131558565159,
+      "context_similarity": {
+        "semantic_similarity": 0.5023080370313834,
+        "coverage": 1.0,
+        "overall_score": 0.5023080370313834,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.5023080370313834,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000012_F003",
+            "domain": "climate",
+            "notion_similarity": 0.4652053982097408,
+            "content_similarity": 0.5222863810122678,
+            "pair_score": 0.5023080370313834
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000012_C002",
+      "paper_id": "P000012",
+      "coarse_ann_score": 0.525149770336293,
+      "context_similarity": {
+        "semantic_similarity": 0.5023080370313834,
+        "coverage": 1.0,
+        "overall_score": 0.5023080370313834,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.5023080370313834,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000012_F003",
+            "domain": "climate",
+            "notion_similarity": 0.4652053982097408,
+            "content_similarity": 0.5222863810122678,
+            "pair_score": 0.5023080370313834
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000012_C001",
+      "paper_id": "P000012",
+      "coarse_ann_score": 0.5250885482251524,
+      "context_similarity": {
+        "semantic_similarity": 0.5023080370313834,
+        "coverage": 1.0,
+        "overall_score": 0.5023080370313834,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.5023080370313834,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000012_F003",
+            "domain": "climate",
+            "notion_similarity": 0.4652053982097408,
+            "content_similarity": 0.5222863810122678,
+            "pair_score": 0.5023080370313834
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000009_C005",
+      "paper_id": "P000009",
+      "coarse_ann_score": 0.4949077461127971,
+      "context_similarity": {
+        "semantic_similarity": 0.46013414219827836,
+        "coverage": 1.0,
+        "overall_score": 0.46013414219827836,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.46013414219827836,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000009_F021",
+            "domain": "climate",
+            "notion_similarity": 0.43090888202695327,
+            "content_similarity": 0.47587082075206877,
+            "pair_score": 0.46013414219827836
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000006_C005",
+      "paper_id": "P000006",
+      "coarse_ann_score": 0.525339209273952,
+      "context_similarity": {
+        "semantic_similarity": 0.4350906462307975,
+        "coverage": 1.0,
+        "overall_score": 0.4350906462307975,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.4350906462307975,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000006_F025",
+            "domain": "climate",
+            "notion_similarity": 0.4369396690792077,
+            "content_similarity": 0.434095018543192,
+            "pair_score": 0.4350906462307975
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000006_C004",
+      "paper_id": "P000006",
+      "coarse_ann_score": 0.5338660880776767,
+      "context_similarity": {
+        "semantic_similarity": 0.4137718239873341,
+        "coverage": 1.0,
+        "overall_score": 0.4137718239873341,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.4137718239873341,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000006_F021",
+            "domain": "climate",
+            "notion_similarity": 0.4639823883237929,
+            "content_similarity": 0.38673536626770244,
+            "pair_score": 0.4137718239873341
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000011_C005",
+      "paper_id": "P000011",
+      "coarse_ann_score": 0.4854811205840307,
+      "context_similarity": {
+        "semantic_similarity": 0.40160409533092023,
+        "coverage": 1.0,
+        "overall_score": 0.40160409533092023,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.40160409533092023,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000011_F002",
+            "domain": "climate",
+            "notion_similarity": 0.4182090111614011,
+            "content_similarity": 0.39266298680681516,
+            "pair_score": 0.40160409533092023
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000011_C002",
+      "paper_id": "P000011",
+      "coarse_ann_score": 0.4828679149225781,
+      "context_similarity": {
+        "semantic_similarity": 0.40160409533092023,
+        "coverage": 1.0,
+        "overall_score": 0.40160409533092023,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.40160409533092023,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000011_F002",
+            "domain": "climate",
+            "notion_similarity": 0.4182090111614011,
+            "content_similarity": 0.39266298680681516,
+            "pair_score": 0.40160409533092023
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000011_C014",
+      "paper_id": "P000011",
+      "coarse_ann_score": 0.47671960191303003,
+      "context_similarity": {
+        "semantic_similarity": 0.40160409533092023,
+        "coverage": 1.0,
+        "overall_score": 0.40160409533092023,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.40160409533092023,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000011_F002",
+            "domain": "climate",
+            "notion_similarity": 0.4182090111614011,
+            "content_similarity": 0.39266298680681516,
+            "pair_score": 0.40160409533092023
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000011_C015",
+      "paper_id": "P000011",
+      "coarse_ann_score": 0.47403838087886624,
+      "context_similarity": {
+        "semantic_similarity": 0.40160409533092023,
+        "coverage": 1.0,
+        "overall_score": 0.40160409533092023,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.40160409533092023,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000011_F002",
+            "domain": "climate",
+            "notion_similarity": 0.4182090111614011,
+            "content_similarity": 0.39266298680681516,
+            "pair_score": 0.40160409533092023
+          }
+        ],
+        "missing_query_facets": []
+      }
+    },
+    {
+      "context_id": "P000011_C013",
+      "paper_id": "P000011",
+      "coarse_ann_score": 0.4686423336804052,
+      "context_similarity": {
+        "semantic_similarity": 0.40160409533092023,
+        "coverage": 1.0,
+        "overall_score": 0.40160409533092023,
+        "alpha": 0.35,
+        "missing_coverage_penalty_lambda": 0.25,
+        "domain_scores": {
+          "climate": {
+            "score": 0.40160409533092023,
+            "status": "matched"
+          }
+        },
+        "facet_matches": [
+          {
+            "query_facet_id": "BQ08_F001",
+            "candidate_facet_id": "P000011_F002",
+            "domain": "climate",
+            "notion_similarity": 0.4182090111614011,
+            "content_similarity": 0.39266298680681516,
+            "pair_score": 0.40160409533092023
+          }
+        ],
+        "missing_query_facets": []
+      }
+    }
+  ],
+  "state_mapping": {
+    "source_seeds": [],
+    "target_seeds": []
+  },
+  "claim_candidates": [
+    {
+      "claim_id": "P000004_CL006",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.5788506206576141,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.5734886159040228,
+      "S_transition": 0.5859999603290688,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000004_C002"
+    },
+    {
+      "claim_id": "P000004_CL008",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.5625722335782842,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.5450014385151958,
+      "S_transition": 0.5859999603290688,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000004_C002"
+    },
+    {
+      "claim_id": "P000004_CL005",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.5561699176894502,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.5337973857097362,
+      "S_transition": 0.5859999603290688,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000004_C002"
+    },
+    {
+      "claim_id": "P000005_CL001",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.5508560970427703,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.5972514382313177,
+      "S_transition": 0.48899564212470686,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C002"
+    },
+    {
+      "claim_id": "P000004_CL004",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.5490991970576949,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.5214236246041645,
+      "S_transition": 0.5859999603290688,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000004_C002"
+    },
+    {
+      "claim_id": "P000004_CL003",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.5411889152907146,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.5075806315119489,
+      "S_transition": 0.5859999603290688,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000004_C002"
+    },
+    {
+      "claim_id": "P000004_CL007",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.5398883460232184,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.5053046352938305,
+      "S_transition": 0.5859999603290688,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000004_C002"
+    },
+    {
+      "claim_id": "P000004_CL002",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.5291681747504454,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.48654433556647775,
+      "S_transition": 0.5859999603290688,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000004_C002"
+    },
+    {
+      "claim_id": "P000005_CL004",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.5273664435031905,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.556144544537053,
+      "S_transition": 0.48899564212470686,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C002"
+    },
+    {
+      "claim_id": "P000006_CL002",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.5187708896286031,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.5127012642010694,
+      "S_transition": 0.526863723531981,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C002"
+    },
+    {
+      "claim_id": "P000008_CL005",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.5166343015697819,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.5094302004422183,
+      "S_transition": 0.5262397697398665,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000008_C003"
+    },
+    {
+      "claim_id": "P000006_CL006",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.5112843121881636,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4995997536803006,
+      "S_transition": 0.526863723531981,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C002"
+    },
+    {
+      "claim_id": "P000005_CL008",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.5103536273095625,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.5139512564732678,
+      "S_transition": 0.5055567884246219,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C002"
+    },
+    {
+      "claim_id": "P000004_CL012",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.508140945071011,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4497466836274676,
+      "S_transition": 0.5859999603290688,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000004_C002"
+    },
+    {
+      "claim_id": "P000001_CL002",
+      "channels": [
+        "claim_ann",
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.5063543725776809,
+      "A_claim": 0.5179256839686649,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.446569216283307,
+      "S_transition": 0.5513539801305611,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000001_C006"
+    },
+    {
+      "claim_id": "P000004_CL001",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.504049922169835,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4425873935504096,
+      "S_transition": 0.5859999603290688,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000004_C002"
+    },
+    {
+      "claim_id": "P000004_CL011",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.49853460319849624,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.43293558535056675,
+      "S_transition": 0.5859999603290688,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000004_C002"
+    },
+    {
+      "claim_id": "P000001_CL001",
+      "channels": [
+        "claim_ann",
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.49810813023930706,
+      "A_claim": 0.5179256839686649,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.4135842469298114,
+      "S_transition": 0.5513539801305611,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000001_C006"
+    },
+    {
+      "claim_id": "P000006_CL007",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4932391563627534,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4680207309858327,
+      "S_transition": 0.526863723531981,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C002"
+    },
+    {
+      "claim_id": "P000005_CL009",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4931715963846753,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4838827023547152,
+      "S_transition": 0.5055567884246219,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C002"
+    },
+    {
+      "claim_id": "P000006_CL001",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.49208501984466724,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4660009920791819,
+      "S_transition": 0.526863723531981,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C002"
+    },
+    {
+      "claim_id": "P000005_CL012",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4905539819670982,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.47930187712395544,
+      "S_transition": 0.5055567884246219,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C002"
+    },
+    {
+      "claim_id": "P000005_CL003",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4889796941166193,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4889677331105536,
+      "S_transition": 0.48899564212470686,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C002"
+    },
+    {
+      "claim_id": "P000008_CL006",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.48663779681245106,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4569363171168893,
+      "S_transition": 0.5262397697398665,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000008_C003"
+    },
+    {
+      "claim_id": "P000001_CL004",
+      "channels": [
+        "claim_ann",
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.48633597647677507,
+      "A_claim": 0.5179256839686649,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.3974288886234599,
+      "S_transition": 0.5101096378055258,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000001_C004"
+    },
+    {
+      "claim_id": "P000012_CL005",
+      "channels": [
+        "claim_ann",
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.48613130276894995,
+      "A_claim": 0.5023080370313834,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.5010905869614444,
+      "S_transition": 0.41765538772499056,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C004"
+    },
+    {
+      "claim_id": "P000005_CL007",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.48558801489167314,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.47061143474196143,
+      "S_transition": 0.5055567884246219,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C002"
+    },
+    {
+      "claim_id": "P000008_CL007",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.48412004095337624,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.45253024436350836,
+      "S_transition": 0.5262397697398665,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000008_C003"
+    },
+    {
+      "claim_id": "P000005_CL006",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.48384085314591296,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.47997476141181755,
+      "S_transition": 0.48899564212470686,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C002"
+    },
+    {
+      "claim_id": "P000008_CL001",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4837035459433026,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4646067010891086,
+      "S_transition": 0.5091660057488946,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000008_C002"
+    },
+    {
+      "claim_id": "P000005_CL017",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4828827004895521,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.48846490729438125,
+      "S_transition": 0.47543975808311334,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C003"
+    },
+    {
+      "claim_id": "P000008_CL004",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4824080794801518,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4623396347785947,
+      "S_transition": 0.5091660057488946,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000008_C002"
+    },
+    {
+      "claim_id": "P000004_CL010",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.48127577107648006,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4027326291370385,
+      "S_transition": 0.5859999603290688,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000004_C002"
+    },
+    {
+      "claim_id": "P000001_CL003",
+      "channels": [
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.47946224520145503,
+      "A_claim": 0.5179256839686649,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.3390007067784034,
+      "S_transition": 0.5513539801305611,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000001_C006"
+    },
+    {
+      "claim_id": "P000001_CL005",
+      "channels": [
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.47854609805011983,
+      "A_claim": 0.5179256839686649,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.3662693749168391,
+      "S_transition": 0.5101096378055258,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000001_C004"
+    },
+    {
+      "claim_id": "P000012_CL016",
+      "channels": [
+        "claim_ann",
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.4725295555481875,
+      "A_claim": 0.5023080370313834,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.4797440339204178,
+      "S_transition": 0.3735748066022928,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C001"
+    },
+    {
+      "claim_id": "P000012_CL011",
+      "channels": [
+        "claim_ann",
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.47241359952096634,
+      "A_claim": 0.5023080370313834,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.39815473734601714,
+      "S_transition": 0.4817421032229807,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C001"
+    },
+    {
+      "claim_id": "P000012_CL012",
+      "channels": [
+        "claim_ann",
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.47212543199135093,
+      "A_claim": 0.5023080370313834,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.39700206722755554,
+      "S_transition": 0.4817421032229807,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C001"
+    },
+    {
+      "claim_id": "P000005_CL014",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4721232448287704,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4696358598880131,
+      "S_transition": 0.47543975808311334,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C003"
+    },
+    {
+      "claim_id": "P000012_CL004",
+      "channels": [
+        "claim_ann",
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.4713114207871206,
+      "A_claim": 0.5023080370313834,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.44181105903412715,
+      "S_transition": 0.41765538772499056,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C004"
+    },
+    {
+      "claim_id": "P000012_CL009",
+      "channels": [
+        "claim_ann",
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.4711705867860473,
+      "A_claim": 0.5023080370313834,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.4058474120998076,
+      "S_transition": 0.46485580229835854,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": 0.0,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C001"
+    },
+    {
+      "claim_id": "P000006_CL004",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4689801629034206,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4255674924320002,
+      "S_transition": 0.526863723531981,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C002"
+    },
+    {
+      "claim_id": "P000005_CL002",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4668584899919047,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.450255625892303,
+      "S_transition": 0.48899564212470686,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C002"
+    },
+    {
+      "claim_id": "P000007_CL003",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.46395122678863393,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4321699782027587,
+      "S_transition": 0.5063262249031341,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000007_C002"
+    },
+    {
+      "claim_id": "P000005_CL011",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.46363546315869175,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.432194469209244,
+      "S_transition": 0.5055567884246219,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C002"
+    },
+    {
+      "claim_id": "P000007_CL010",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.46255877955019986,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4758424470485039,
+      "S_transition": 0.4448472228857943,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": 0.0,
+        "matches": []
+      },
+      "scope_context_id": "P000007_C002"
+    },
+    {
+      "claim_id": "P000009_CL015",
+      "channels": [
+        "claim_ann",
+        "context_scope"
+      ],
+      "R_claim": 0.46219818972462556,
+      "A_claim": 0.46013414219827836,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.466842296658907,
+      "S_transition": null,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C005"
+    },
+    {
+      "claim_id": "P000003_CL006",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.45993030207283836,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.42879693481699965,
+      "S_transition": 0.5014414584139566,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C008"
+    },
+    {
+      "claim_id": "P000004_CL009",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.45972323021785605,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3650156826344464,
+      "S_transition": 0.5859999603290688,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000004_C002"
+    },
+    {
+      "claim_id": "P000005_CL010",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.45951173002647605,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.42497793622786656,
+      "S_transition": 0.5055567884246219,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C002"
+    },
+    {
+      "claim_id": "P000008_CL009",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.45861731360629404,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4079004715061146,
+      "S_transition": 0.5262397697398665,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000008_C003"
+    },
+    {
+      "claim_id": "P000006_CL003",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.45763210802785975,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.40570839639976886,
+      "S_transition": 0.526863723531981,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C002"
+    },
+    {
+      "claim_id": "P000011_CL015",
+      "channels": [
+        "claim_ann",
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.4576282364367857,
+      "A_claim": 0.40160409533092023,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.4968763735929647,
+      "S_transition": 0.5733698102128102,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": 0.0,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C013"
+    },
+    {
+      "claim_id": "P000003_CL008",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.45693867825580686,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.42356159313719455,
+      "S_transition": 0.5014414584139566,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C008"
+    },
+    {
+      "claim_id": "P000012_CL002",
+      "channels": [
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.45597159325957554,
+      "A_claim": 0.5023080370313834,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.3804517489239467,
+      "S_transition": 0.41765538772499056,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C004"
+    },
+    {
+      "claim_id": "P000012_CL007",
+      "channels": [
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.45569855679696136,
+      "A_claim": 0.5023080370313834,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.34395929214346393,
+      "S_transition": 0.46485580229835854,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": 0.0,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C001"
+    },
+    {
+      "claim_id": "P000005_CL013",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4555283422225121,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.44059478032706106,
+      "S_transition": 0.47543975808311334,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C003"
+    },
+    {
+      "claim_id": "P000003_CL009",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4540828842709989,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.41786280031924766,
+      "S_transition": 0.5023763295400006,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C006"
+    },
+    {
+      "claim_id": "P000003_CL012",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.45386920880343357,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4174888682510082,
+      "S_transition": 0.5023763295400006,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C006"
+    },
+    {
+      "claim_id": "P000003_CL011",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4530305410163963,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4160211996236931,
+      "S_transition": 0.5023763295400006,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C006"
+    },
+    {
+      "claim_id": "P000003_CL007",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4528359273040723,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.41638177897165907,
+      "S_transition": 0.5014414584139566,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C008"
+    },
+    {
+      "claim_id": "P000012_CL010",
+      "channels": [
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.4528072985465538,
+      "A_claim": 0.5023080370313834,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.33239425914183385,
+      "S_transition": 0.46485580229835854,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": 0.0,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C001"
+    },
+    {
+      "claim_id": "P000009_CL017",
+      "channels": [
+        "claim_ann",
+        "context_scope"
+      ],
+      "R_claim": 0.45221321949422155,
+      "A_claim": 0.46013414219827836,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.4343911434100939,
+      "S_transition": null,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C005"
+    },
+    {
+      "claim_id": "P000001_CL008",
+      "channels": [
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.45051303598014547,
+      "A_claim": 0.5179256839686649,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.3615738921836086,
+      "S_transition": 0.36686061707663625,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000001_C002"
+    },
+    {
+      "claim_id": "P000009_CL016",
+      "channels": [
+        "claim_ann",
+        "context_scope"
+      ],
+      "R_claim": 0.4500919388528375,
+      "A_claim": 0.46013414219827836,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.42749698132559544,
+      "S_transition": null,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C005"
+    },
+    {
+      "claim_id": "P000001_CL006",
+      "channels": [
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.45005029448571354,
+      "A_claim": 0.5179256839686649,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.2522861606592138,
+      "S_transition": 0.5101096378055258,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000001_C004"
+    },
+    {
+      "claim_id": "P000012_CL008",
+      "channels": [
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.4496272887969202,
+      "A_claim": 0.5023080370313834,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.31967422014329916,
+      "S_transition": 0.46485580229835854,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": 0.0,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C001"
+    },
+    {
+      "claim_id": "P000005_CL005",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.44801891671295274,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4172863726541371,
+      "S_transition": 0.48899564212470686,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C002"
+    },
+    {
+      "claim_id": "P000009_CL018",
+      "channels": [
+        "claim_ann",
+        "context_scope"
+      ],
+      "R_claim": 0.4479478447524636,
+      "A_claim": 0.46013414219827836,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.4205286754993805,
+      "S_transition": null,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C005"
+    },
+    {
+      "claim_id": "P000010_CL005",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4477622248196705,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.40990975655234324,
+      "S_transition": 0.49823218250944024,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000012_CL001",
+      "channels": [
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.44766765779740453,
+      "A_claim": 0.5023080370313834,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.34723600707526264,
+      "S_transition": 0.41765538772499056,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C004"
+    },
+    {
+      "claim_id": "P000009_CL014",
+      "channels": [
+        "claim_ann",
+        "context_scope"
+      ],
+      "R_claim": 0.44745108527719135,
+      "A_claim": 0.46013414219827836,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.4189142072047458,
+      "S_transition": null,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C005"
+    },
+    {
+      "claim_id": "P000012_CL003",
+      "channels": [
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.44737651179120413,
+      "A_claim": 0.5023080370313834,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.3460714230504611,
+      "S_transition": 0.41765538772499056,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C004"
+    },
+    {
+      "claim_id": "P000001_CL007",
+      "channels": [
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.446974983831695,
+      "A_claim": 0.5179256839686649,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.3474216835898065,
+      "S_transition": 0.36686061707663625,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000001_C002"
+    },
+    {
+      "claim_id": "P000010_CL001",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4457746964973824,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.40643158198833895,
+      "S_transition": 0.49823218250944024,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000008_CL008",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.44540620588005464,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.38478103298519567,
+      "S_transition": 0.5262397697398665,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000008_C003"
+    },
+    {
+      "claim_id": "P000006_CL012",
+      "channels": [
+        "claim_ann",
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.44512754750573685,
+      "A_claim": 0.4137718239873341,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.5170850240322796,
+      "S_transition": 0.44325141602555485,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C004"
+    },
+    {
+      "claim_id": "P000011_CL002",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4447081490531399,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.47075194548190397,
+      "S_transition": 0.4099830871481211,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C003"
+    },
+    {
+      "claim_id": "P000007_CL006",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.44421177846702126,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3976259436399365,
+      "S_transition": 0.5063262249031341,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000007_C002"
+    },
+    {
+      "claim_id": "P000006_CL011",
+      "channels": [
+        "claim_ann",
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.4423903281968289,
+      "A_claim": 0.4137718239873341,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.5061361467966475,
+      "S_transition": 0.44325141602555485,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C004"
+    },
+    {
+      "claim_id": "P000009_CL003",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.44228098931270826,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4270495354525587,
+      "S_transition": 0.4625895944595743,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C002"
+    },
+    {
+      "claim_id": "P000008_CL011",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.441930302273923,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.37869820167446516,
+      "S_transition": 0.5262397697398665,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000008_C003"
+    },
+    {
+      "claim_id": "P000006_CL005",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.4410952631776927,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3767689179119764,
+      "S_transition": 0.526863723531981,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C002"
+    },
+    {
+      "claim_id": "P000012_CL006",
+      "channels": [
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.4410659093555565,
+      "A_claim": 0.5023080370313834,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.28542870237784473,
+      "S_transition": 0.46485580229835854,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": 0.0,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C001"
+    },
+    {
+      "claim_id": "P000009_CL010",
+      "channels": [
+        "claim_ann"
+      ],
+      "R_claim": 0.4405142447548966,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4405142447548966,
+      "S_transition": null,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C004"
+    },
+    {
+      "claim_id": "P000009_CL008",
+      "channels": [
+        "claim_ann"
+      ],
+      "R_claim": 0.43911627647109963,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.43911627647109963,
+      "S_transition": null,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C004"
+    },
+    {
+      "claim_id": "P000008_CL010",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.4387605430999409,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3731511231199965,
+      "S_transition": 0.5262397697398665,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000008_C003"
+    },
+    {
+      "claim_id": "P000003_CL015",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.43843617739957885,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4327548369766992,
+      "S_transition": 0.4460112979634182,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C002"
+    },
+    {
+      "claim_id": "P000010_CL014",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4373216213954837,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.42493039707030067,
+      "S_transition": 0.4538432538290609,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000005_CL016",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.43720117196203057,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.40852223237121854,
+      "S_transition": 0.47543975808311334,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C003"
+    },
+    {
+      "claim_id": "P000007_CL004",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.43711189541943657,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.38520114830666347,
+      "S_transition": 0.5063262249031341,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000007_C002"
+    },
+    {
+      "claim_id": "P000011_CL014",
+      "channels": [
+        "claim_ann",
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.4370733790244431,
+      "A_claim": 0.40160409533092023,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.4146569439435942,
+      "S_transition": 0.5733698102128102,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": 0.0,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C013"
+    },
+    {
+      "claim_id": "P000001_CL009",
+      "channels": [
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.4368533797305578,
+      "A_claim": 0.5179256839686649,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.3069352671852581,
+      "S_transition": 0.36686061707663625,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000001_C002"
+    },
+    {
+      "claim_id": "P000010_CL008",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4353049359418981,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3881095010162416,
+      "S_transition": 0.49823218250944024,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000006_CL008",
+      "channels": [
+        "claim_ann",
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.4352953727869699,
+      "A_claim": 0.4137718239873341,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.47775632515721184,
+      "S_transition": 0.44325141602555485,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C004"
+    },
+    {
+      "claim_id": "P000011_CL003",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.43477028502631604,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.45336068343496216,
+      "S_transition": 0.4099830871481211,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C003"
+    },
+    {
+      "claim_id": "P000003_CL010",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.4347099938551853,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.38396024209157376,
+      "S_transition": 0.5023763295400006,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C006"
+    },
+    {
+      "claim_id": "P000008_CL012",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.4342835649992717,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3653164114438255,
+      "S_transition": 0.5262397697398665,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000008_C003"
+    },
+    {
+      "claim_id": "P000007_CL005",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.4342006968969189,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3801065508922575,
+      "S_transition": 0.5063262249031341,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000007_C002"
+    },
+    {
+      "claim_id": "P000005_CL015",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.43311912782838524,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.40137865513733906,
+      "S_transition": 0.47543975808311334,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000005_C003"
+    },
+    {
+      "claim_id": "P000012_CL015",
+      "channels": [
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.43251374792990055,
+      "A_claim": 0.5023080370313834,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.31968080344727007,
+      "S_transition": 0.3735748066022928,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C001"
+    },
+    {
+      "claim_id": "P000010_CL013",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4314704677967951,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.41469087827259565,
+      "S_transition": 0.4538432538290609,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000010_CL002",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.42983926404749534,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3785445752010367,
+      "S_transition": 0.49823218250944024,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000008_CL002",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.429116749756535,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3690798077622653,
+      "S_transition": 0.5091660057488946,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000008_C002"
+    },
+    {
+      "claim_id": "P000009_CL006",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.42868809231420407,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.40326196570517636,
+      "S_transition": 0.4625895944595743,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C002"
+    },
+    {
+      "claim_id": "P000008_CL003",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.42781496870669433,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3668016909250441,
+      "S_transition": 0.5091660057488946,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000008_C002"
+    },
+    {
+      "claim_id": "P000010_CL011",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.42716792818237925,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4071614339473681,
+      "S_transition": 0.4538432538290609,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000007_CL001",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.42568689434080004,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3652073964190495,
+      "S_transition": 0.5063262249031341,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000007_C002"
+    },
+    {
+      "claim_id": "P000011_CL009",
+      "channels": [
+        "claim_ann",
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.4250747500179895,
+      "A_claim": 0.40160409533092023,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.42600274883327943,
+      "S_transition": 0.49424938232547766,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C005"
+    },
+    {
+      "claim_id": "P000010_CL006",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.42459575932476706,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3693684419362622,
+      "S_transition": 0.49823218250944024,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000011_CL001",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.42344352455830236,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4335388526159383,
+      "S_transition": 0.4099830871481211,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C003"
+    },
+    {
+      "claim_id": "P000011_CL011",
+      "channels": [
+        "claim_ann",
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.42337978284167854,
+      "A_claim": 0.40160409533092023,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.41465478316313686,
+      "S_transition": 0.5003401782786757,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C015"
+    },
+    {
+      "claim_id": "P000011_CL010",
+      "channels": [
+        "claim_ann",
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.42285274842339854,
+      "A_claim": 0.40160409533092023,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.4171147424549154,
+      "S_transition": 0.49424938232547766,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C005"
+    },
+    {
+      "claim_id": "P000010_CL007",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.4215427064956989,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3640255994853929,
+      "S_transition": 0.49823218250944024,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000011_CL004",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4210849439416667,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4294113365368258,
+      "S_transition": 0.4099830871481211,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C003"
+    },
+    {
+      "claim_id": "P000010_CL003",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.4183180593263182,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.35838246693897663,
+      "S_transition": 0.49823218250944024,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000011_CL013",
+      "channels": [
+        "claim_ann",
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.4182087958776279,
+      "A_claim": 0.40160409533092023,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.3939708353069343,
+      "S_transition": 0.5003401782786757,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C015"
+    },
+    {
+      "claim_id": "P000006_CL013",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4175165853401139,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.386025015730059,
+      "S_transition": 0.45950534482018685,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C007"
+    },
+    {
+      "claim_id": "P000010_CL012",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.41742033005584117,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3901031372259264,
+      "S_transition": 0.4538432538290609,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000011_CL006",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.417078899901477,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.4224007594664939,
+      "S_transition": 0.4099830871481211,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C003"
+    },
+    {
+      "claim_id": "P000012_CL014",
+      "channels": [
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.41600294781124153,
+      "A_claim": 0.5023080370313834,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.2536376029726339,
+      "S_transition": 0.3735748066022928,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C001"
+    },
+    {
+      "claim_id": "P000007_CL007",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4156112259602469,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.39368422826608623,
+      "S_transition": 0.4448472228857943,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": 0.0,
+        "matches": []
+      },
+      "scope_context_id": "P000007_C002"
+    },
+    {
+      "claim_id": "P000006_CL014",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.41550149545805637,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.38249860843645844,
+      "S_transition": 0.45950534482018685,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C007"
+    },
+    {
+      "claim_id": "P000007_CL009",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.41510489169049747,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.39279814329402474,
+      "S_transition": 0.4448472228857943,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": 0.0,
+        "matches": []
+      },
+      "scope_context_id": "P000007_C002"
+    },
+    {
+      "claim_id": "P000009_CL007",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.4150569702632513,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.379407502116009,
+      "S_transition": 0.4625895944595743,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C002"
+    },
+    {
+      "claim_id": "P000010_CL004",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.4147255096941124,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.35209550508261656,
+      "S_transition": 0.49823218250944024,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000011_CL008",
+      "channels": [
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.41339577666746213,
+      "A_claim": 0.40160409533092023,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.37928685543116986,
+      "S_transition": 0.49424938232547766,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C005"
+    },
+    {
+      "claim_id": "P000012_CL013",
+      "channels": [
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.4133698003690729,
+      "A_claim": 0.5023080370313834,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.2431050132039595,
+      "S_transition": 0.3735748066022928,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000012_C001"
+    },
+    {
+      "claim_id": "P000003_CL014",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4130166800283272,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3882707165770089,
+      "S_transition": 0.4460112979634182,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C002"
+    },
+    {
+      "claim_id": "P000007_CL002",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.4127473942923072,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.342563271334187,
+      "S_transition": 0.5063262249031341,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000007_C002"
+    },
+    {
+      "claim_id": "P000003_CL013",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4126216159586641,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3875793544550985,
+      "S_transition": 0.4460112979634182,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C002"
+    },
+    {
+      "claim_id": "P000009_CL001",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.41227424919967687,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3745377402547537,
+      "S_transition": 0.4625895944595743,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C002"
+    },
+    {
+      "claim_id": "P000006_CL016",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.4116601559549428,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.37577626430600986,
+      "S_transition": 0.45950534482018685,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C007"
+    },
+    {
+      "claim_id": "P000006_CL009",
+      "channels": [
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.41038756971704876,
+      "A_claim": 0.4137718239873341,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.37812511287752715,
+      "S_transition": 0.44325141602555485,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C004"
+    },
+    {
+      "claim_id": "P000009_CL005",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.41019263110989296,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.37089490859763197,
+      "S_transition": 0.4625895944595743,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C002"
+    },
+    {
+      "claim_id": "P000010_CL009",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.4087238108651282,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.34159253213189417,
+      "S_transition": 0.49823218250944024,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000011_CL007",
+      "channels": [
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.4086826240487143,
+      "A_claim": 0.40160409533092023,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.36043424495617854,
+      "S_transition": 0.49424938232547766,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C005"
+    },
+    {
+      "claim_id": "P000006_CL017",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.40741096135031346,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3683401737479084,
+      "S_transition": 0.45950534482018685,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C007"
+    },
+    {
+      "claim_id": "P000003_CL004",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4059829194317312,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3873095324560553,
+      "S_transition": 0.43088076873263237,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C002"
+    },
+    {
+      "claim_id": "P000007_CL008",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.40526483741644426,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.37557804831443165,
+      "S_transition": 0.4448472228857943,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": 0.0,
+        "matches": []
+      },
+      "scope_context_id": "P000007_C002"
+    },
+    {
+      "claim_id": "P000009_CL009",
+      "channels": [
+        "claim_ann"
+      ],
+      "R_claim": 0.404595660206129,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.40459566020612897,
+      "S_transition": null,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C004"
+    },
+    {
+      "claim_id": "P000011_CL005",
+      "channels": [
+        "claim_ann",
+        "transition_ann"
+      ],
+      "R_claim": 0.4040040719905274,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.399519810622332,
+      "S_transition": 0.4099830871481211,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C003"
+    },
+    {
+      "claim_id": "P000006_CL010",
+      "channels": [
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.40274439511272325,
+      "A_claim": 0.4137718239873341,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.34755241446022506,
+      "S_transition": 0.44325141602555485,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C004"
+    },
+    {
+      "claim_id": "P000011_CL012",
+      "channels": [
+        "context_scope",
+        "transition_ann"
+      ],
+      "R_claim": 0.40260670444690755,
+      "A_claim": 0.40160409533092023,
+      "applicability_known": true,
+      "context_coverage": 1.0,
+      "S_claim_semantic": 0.33156246958405305,
+      "S_transition": 0.5003401782786757,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000011_C015"
+    },
+    {
+      "claim_id": "P000009_CL002",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.4009675228451607,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.35475096913435056,
+      "S_transition": 0.4625895944595743,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C002"
+    },
+    {
+      "claim_id": "P000003_CL002",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.39436338119121,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.36697534053514314,
+      "S_transition": 0.43088076873263237,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C002"
+    },
+    {
+      "claim_id": "P000009_CL011",
+      "channels": [
+        "claim_ann"
+      ],
+      "R_claim": 0.3943606315428881,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3943606315428881,
+      "S_transition": null,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C004"
+    },
+    {
+      "claim_id": "P000009_CL004",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.39157941519064665,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.3383217807389509,
+      "S_transition": 0.4625895944595743,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000009_C002"
+    },
+    {
+      "claim_id": "P000006_CL015",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.39086661764164676,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.33938757225774174,
+      "S_transition": 0.45950534482018685,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000006_C007"
+    },
+    {
+      "claim_id": "P000003_CL003",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.39071224673612365,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.36058585523874204,
+      "S_transition": 0.43088076873263237,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C002"
+    },
+    {
+      "claim_id": "P000010_CL010",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.37192639178462844,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.31048874525130404,
+      "S_transition": 0.4538432538290609,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000010_C002"
+    },
+    {
+      "claim_id": "P000002_CL002",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.3631082183193933,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.33859335294877774,
+      "S_transition": 0.395794705480214,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000002_C002"
+    },
+    {
+      "claim_id": "P000003_CL001",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.35186160103725395,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.29259722526572013,
+      "S_transition": 0.43088076873263237,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C002"
+    },
+    {
+      "claim_id": "P000003_CL005",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.33495621675696063,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.2630128027752068,
+      "S_transition": 0.43088076873263237,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000003_C002"
+    },
+    {
+      "claim_id": "P000002_CL001",
+      "channels": [
+        "transition_ann"
+      ],
+      "R_claim": 0.3072794425642153,
+      "A_claim": null,
+      "applicability_known": false,
+      "context_coverage": 0.0,
+      "S_claim_semantic": 0.24089299537721626,
+      "S_transition": 0.395794705480214,
+      "S_endpoint": null,
+      "conditioning_match": {
+        "score": null,
+        "known_coverage": null,
+        "matches": []
+      },
+      "scope_context_id": "P000002_C002"
+    }
+  ],
+  "paths": [
+    {
+      "claim_ids": [
+        "P000004_CL006"
+      ],
+      "state_ids": [
+        "state::land_cover_transition::barren_land_to_shrubland_or_grassland_conversion",
+        "state::temperature::decrease_cooling"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.5788506206576141,
+      "length_factor": 1.0,
+      "R_path": 0.5788506206576141,
+      "context_unknown": true,
+      "coherence_unknown": false
+    },
+    {
+      "claim_ids": [
+        "P000004_CL008"
+      ],
+      "state_ids": [
+        "state::land_cover_transition::shrubland_or_barren_land_converted_to_cropland",
+        "state::precipitation::increase_100_150_mm"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.5625722335782842,
+      "length_factor": 1.0,
+      "R_path": 0.5625722335782842,
+      "context_unknown": true,
+      "coherence_unknown": false
+    },
+    {
+      "claim_ids": [
+        "P000004_CL005"
+      ],
+      "state_ids": [
+        "state::land_cover_transition::savanna_to_forest_conversion",
+        "state::temperature::increase_warming"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.5561699176894502,
+      "length_factor": 1.0,
+      "R_path": 0.5561699176894502,
+      "context_unknown": true,
+      "coherence_unknown": false
+    },
+    {
+      "claim_ids": [
+        "P000005_CL001"
+      ],
+      "state_ids": [
+        "state::land_cover_change::potential_vegetation_to_rainfed_cropland",
+        "state::surface_energy_budget_partitioning::minimal_change_over_most_of_india"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.5508560970427703,
+      "length_factor": 1.0,
+      "R_path": 0.5508560970427703,
+      "context_unknown": true,
+      "coherence_unknown": false
+    },
+    {
+      "claim_ids": [
+        "P000004_CL004"
+      ],
+      "state_ids": [
+        "state::land_cover_transition::grassland_to_cropland_conversion",
+        "state::temperature::decrease_cooling"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.5490991970576949,
+      "length_factor": 1.0,
+      "R_path": 0.5490991970576949,
+      "context_unknown": true,
+      "coherence_unknown": false
+    },
+    {
+      "claim_ids": [
+        "P000004_CL003"
+      ],
+      "state_ids": [
+        "state::land_use_land_cover_change::2002_to_2015_transition",
+        "state::temperature::increase_warming"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.5411889152907146,
+      "length_factor": 1.0,
+      "R_path": 0.5411889152907146,
+      "context_unknown": true,
+      "coherence_unknown": false
+    },
+    {
+      "claim_ids": [
+        "P000004_CL007"
+      ],
+      "state_ids": [
+        "state::land_cover_transition::barren_land_replaced_by_snow_cover",
+        "state::temperature::decrease_0_5_c"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.5398883460232184,
+      "length_factor": 1.0,
+      "R_path": 0.5398883460232184,
+      "context_unknown": true,
+      "coherence_unknown": false
+    },
+    {
+      "claim_ids": [
+        "P000004_CL002"
+      ],
+      "state_ids": [
+        "state::land_use_land_cover_change::2002_to_2015_transition",
+        "state::temperature::decrease_cooling"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.5291681747504454,
+      "length_factor": 1.0,
+      "R_path": 0.5291681747504454,
+      "context_unknown": true,
+      "coherence_unknown": false
+    },
+    {
+      "claim_ids": [
+        "P000005_CL004"
+      ],
+      "state_ids": [
+        "state::land_cover_change::potential_vegetation_to_rainfed_cropland",
+        "state::precipitation::minimal_change_over_most_of_india"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.5273664435031905,
+      "length_factor": 1.0,
+      "R_path": 0.5273664435031905,
+      "context_unknown": true,
+      "coherence_unknown": false
+    },
+    {
+      "claim_ids": [
+        "P000006_CL002"
+      ],
+      "state_ids": [
+        "state::land_cover_conversion::pre_agricultural_to_contemporary",
+        "state::area_averaged_latent_heat_flux::increased_by_9_w_m_2"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.5187708896286031,
+      "length_factor": 1.0,
+      "R_path": 0.5187708896286031,
+      "context_unknown": true,
+      "coherence_unknown": false
+    },
+    {
+      "claim_ids": [
+        "P000008_CL005"
+      ],
+      "state_ids": [
+        "state::land_use_land_cover_change::crop_diversification_and_fallow_reduction",
+        "state::surface_air_temperature::increase_of_approximately_0_54_c"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.5166343015697819,
+      "length_factor": 1.0,
+      "R_path": 0.5166343015697819,
+      "context_unknown": true,
+      "coherence_unknown": false
+    },
+    {
+      "claim_ids": [
+        "P000006_CL006"
+      ],
+      "state_ids": [
+        "state::conversion_to_irrigated_agriculture::in_drier_northern_india",
+        "state::vapor_and_latent_heat_fluxes::significantly_increased"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.5112843121881636,
+      "length_factor": 1.0,
+      "R_path": 0.5112843121881636,
+      "context_unknown": true,
+      "coherence_unknown": false
+    },
+    {
+      "claim_ids": [
+        "P000005_CL008"
+      ],
+      "state_ids": [
+        "state::land_cover_conversion::potential_vegetation_to_irrigated_cropland",
+        "state::daytime_bowen_ratio::decrease"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.5103536273095625,
+      "length_factor": 1.0,
+      "R_path": 0.5103536273095625,
+      "context_unknown": true,
+      "coherence_unknown": false
+    },
+    {
+      "claim_ids": [
+        "P000004_CL012"
+      ],
+      "state_ids": [
+        "state::evapotranspiration::decrease",
+        "state::precipitation::decrease"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.508140945071011,
+      "length_factor": 1.0,
+      "R_path": 0.508140945071011,
+      "context_unknown": true,
+      "coherence_unknown": false
+    },
+    {
+      "claim_ids": [
+        "P000001_CL002"
+      ],
+      "state_ids": [
+        "state::desert_and_scrubland_area::decrease",
+        "state::crop_land_area::increase"
+      ],
+      "A_path": 0.5179256839686649,
+      "C_path": 1.0,
+      "M_path": 0.5063543725776809,
+      "length_factor": 1.0,
+      "R_path": 0.26225393474781955,
+      "context_unknown": false,
+      "coherence_unknown": false
+    },
+    {
+      "claim_ids": [
+        "P000004_CL001"
+      ],
+      "state_ids": [
+        "state::land_use_land_cover_change::2002_to_2015_transition",
+        "state::precipitation::increase_300_mm"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.504049922169835,
+      "length_factor": 1.0,
+      "R_path": 0.504049922169835,
+      "context_unknown": true,
+      "coherence_unknown": false
+    },
+    {
+      "claim_ids": [
+        "P000004_CL011"
+      ],
+      "state_ids": [
+        "state::land_cover_transition::shifting_cultivation_and_decreased_vegetation_greenness",
+        "state::precipitation::decrease"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.49853460319849624,
+      "length_factor": 1.0,
+      "R_path": 0.49853460319849624,
+      "context_unknown": true,
+      "coherence_unknown": false
+    },
+    {
+      "claim_ids": [
+        "P000001_CL001"
+      ],
+      "state_ids": [
+        "state::indira_gandhi_canal_irrigation::implementation",
+        "state::crop_and_vegetated_land_area::increase"
+      ],
+      "A_path": 0.5179256839686649,
+      "C_path": 1.0,
+      "M_path": 0.49810813023930706,
+      "length_factor": 1.0,
+      "R_path": 0.25798299404454594,
+      "context_unknown": false,
+      "coherence_unknown": false
+    },
+    {
+      "claim_ids": [
+        "P000006_CL007"
+      ],
+      "state_ids": [
+        "state::conversion_from_tropical_forest_to_agriculture::in_humid_southern_india",
+        "state::latent_heat_flux::decreased_overall"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.4932391563627534,
+      "length_factor": 1.0,
+      "R_path": 0.4932391563627534,
+      "context_unknown": true,
+      "coherence_unknown": false
+    },
+    {
+      "claim_ids": [
+        "P000005_CL009"
+      ],
+      "state_ids": [
+        "state::land_cover_conversion::potential_vegetation_to_irrigated_cropland",
+        "state::surface_air_temperature::decrease"
+      ],
+      "A_path": null,
+      "C_path": 1.0,
+      "M_path": 0.4931715963846753,
+      "length_factor": 1.0,
+      "R_path": 0.4931715963846753,
+      "context_unknown": true,
+      "coherence_unknown": false
+    }
+  ],
+  "contradictions_and_alternatives": [
+    {
+      "claim_id": "P000004_CL004",
+      "focal_claim_id": "P000004_CL006",
+      "classification": "supporting_alternative",
+      "claim": {
+        "id": "P000004_CL004",
+        "paper_id": "P000004",
+        "scope_type": "transition",
+        "scope_id": "P000004_T001",
+        "from": {
+          "concept": "land cover transition",
+          "state": "grassland to cropland conversion"
+        },
+        "to": {
+          "concept": "temperature",
+          "state": "decrease cooling"
+        },
+        "relation": "causal",
+        "description": "Converting grassland to cropland leads to surface cooling due to higher leaf water content and lower surface roughness in croplands compared to grasslands.",
+        "evidence_role": "OWN_RESULT",
+        "conditioning_facet_ids": [],
+        "evidence_block_ids": [
+          "P000004:S08:P0063"
+        ]
+      },
+      "scores": {
+        "claim_id": "P000004_CL004",
+        "channels": [
+          "claim_ann",
+          "transition_ann"
+        ],
+        "R_claim": 0.5490991970576949,
+        "A_claim": null,
+        "applicability_known": false,
+        "context_coverage": 0.0,
+        "S_claim_semantic": 0.5214236246041645,
+        "S_transition": 0.5859999603290688,
+        "S_endpoint": null,
+        "conditioning_match": {
+          "score": null,
+          "known_coverage": null,
+          "matches": []
+        },
+        "scope_context_id": "P000004_C002"
+      }
+    },
+    {
+      "claim_id": "P000004_CL005",
+      "focal_claim_id": "P000004_CL006",
+      "classification": "alternative",
+      "claim": {
+        "id": "P000004_CL005",
+        "paper_id": "P000004",
+        "scope_type": "transition",
+        "scope_id": "P000004_T001",
+        "from": {
+          "concept": "land cover transition",
+          "state": "savanna to forest conversion"
+        },
+        "to": {
+          "concept": "temperature",
+          "state": "increase warming"
+        },
+        "relation": "causal",
+        "description": "The transformation of savannas to forest cover tends to produce a warming effect on temperature, as observed in northeastern India during the simulation period.",
+        "evidence_role": "OWN_RESULT",
+        "conditioning_facet_ids": [],
+        "evidence_block_ids": [
+          "P000004:S08:P0060"
+        ]
+      },
+      "scores": {
+        "claim_id": "P000004_CL005",
+        "channels": [
+          "claim_ann",
+          "transition_ann"
+        ],
+        "R_claim": 0.5561699176894502,
+        "A_claim": null,
+        "applicability_known": false,
+        "context_coverage": 0.0,
+        "S_claim_semantic": 0.5337973857097362,
+        "S_transition": 0.5859999603290688,
+        "S_endpoint": null,
+        "conditioning_match": {
+          "score": null,
+          "known_coverage": null,
+          "matches": []
+        },
+        "scope_context_id": "P000004_C002"
+      }
+    },
+    {
+      "claim_id": "P000004_CL007",
+      "focal_claim_id": "P000004_CL006",
+      "classification": "alternative",
+      "claim": {
+        "id": "P000004_CL007",
+        "paper_id": "P000004",
+        "scope_type": "transition",
+        "scope_id": "P000004_T001",
+        "from": {
+          "concept": "land cover transition",
+          "state": "barren land replaced by snow cover"
+        },
+        "to": {
+          "concept": "temperature",
+          "state": "decrease 0.5 c"
+        },
+        "relation": "causal",
+        "description": "An increase in snow cover at the expense of barren land in the northeastern Himalayas caused a temperature decrease of approximately 0.5°C according to the model results.",
+        "evidence_role": "OWN_RESULT",
+        "conditioning_facet_ids": [],
+        "evidence_block_ids": [
+          "P000004:S08:P0060",
+          "P000004:S10:P0075"
+        ]
+      },
+      "scores": {
+        "claim_id": "P000004_CL007",
+        "channels": [
+          "claim_ann",
+          "transition_ann"
+        ],
+        "R_claim": 0.5398883460232184,
+        "A_claim": null,
+        "applicability_known": false,
+        "context_coverage": 0.0,
+        "S_claim_semantic": 0.5053046352938305,
+        "S_transition": 0.5859999603290688,
+        "S_endpoint": null,
+        "conditioning_match": {
+          "score": null,
+          "known_coverage": null,
+          "matches": []
+        },
+        "scope_context_id": "P000004_C002"
+      }
+    },
+    {
+      "claim_id": "P000004_CL010",
+      "focal_claim_id": "P000004_CL008",
+      "classification": "supporting_alternative",
+      "claim": {
+        "id": "P000004_CL010",
+        "paper_id": "P000004",
+        "scope_type": "transition",
+        "scope_id": "P000004_T001",
+        "from": {
+          "concept": "land cover transition",
+          "state": "conversion to evergreen needleleaf forest"
+        },
+        "to": {
+          "concept": "precipitation",
+          "state": "increase 100-150 mm"
+        },
+        "relation": "causal",
+        "description": "Transforming snow cover and barren land into evergreen needleleaf forest in the easternmost northeastern Himalayas caused an exceptional precipitation increase of 100–150 mm, consistent with rising leaf area index.",
+        "evidence_role": "OWN_RESULT",
+        "conditioning_facet_ids": [],
+        "evidence_block_ids": [
+          "P000004:S09:P0068"
+        ]
+      },
+      "scores": {
+        "claim_id": "P000004_CL010",
+        "channels": [
+          "claim_ann",
+          "transition_ann"
+        ],
+        "R_claim": 0.48127577107648006,
+        "A_claim": null,
+        "applicability_known": false,
+        "context_coverage": 0.0,
+        "S_claim_semantic": 0.4027326291370385,
+        "S_transition": 0.5859999603290688,
+        "S_endpoint": null,
+        "conditioning_match": {
+          "score": null,
+          "known_coverage": null,
+          "matches": []
+        },
+        "scope_context_id": "P000004_C002"
+      }
+    },
+    {
+      "claim_id": "P000004_CL011",
+      "focal_claim_id": "P000004_CL008",
+      "classification": "alternative",
+      "claim": {
+        "id": "P000004_CL011",
+        "paper_id": "P000004",
+        "scope_type": "transition",
+        "scope_id": "P000004_T001",
+        "from": {
+          "concept": "land cover transition",
+          "state": "shifting cultivation and decreased vegetation greenness"
+        },
+        "to": {
+          "concept": "precipitation",
+          "state": "decrease"
+        },
+        "relation": "causal",
+        "description": "Major parts of northeastern India experienced decreased precipitation primarily due to shifting cultivation and reduced vegetation greenness, which lower latent heat flux and evaporation rates.",
+        "evidence_role": "OWN_RESULT",
+        "conditioning_facet_ids": [],
+        "evidence_block_ids": [
+          "P000004:S09:P0068"
+        ]
+      },
+      "scores": {
+        "claim_id": "P000004_CL011",
+        "channels": [
+          "claim_ann",
+          "transition_ann"
+        ],
+        "R_claim": 0.49853460319849624,
+        "A_claim": null,
+        "applicability_known": false,
+        "context_coverage": 0.0,
+        "S_claim_semantic": 0.43293558535056675,
+        "S_transition": 0.5859999603290688,
+        "S_endpoint": null,
+        "conditioning_match": {
+          "score": null,
+          "known_coverage": null,
+          "matches": []
+        },
+        "scope_context_id": "P000004_C002"
+      }
+    },
+    {
+      "claim_id": "P000004_CL009",
+      "focal_claim_id": "P000004_CL008",
+      "classification": "alternative",
+      "claim": {
+        "id": "P000004_CL009",
+        "paper_id": "P000004",
+        "scope_type": "transition",
+        "scope_id": "P000004_T001",
+        "from": {
+          "concept": "land cover transition",
+          "state": "increasing urbanization and decreasing surface porosity"
+        },
+        "to": {
+          "concept": "precipitation",
+          "state": "decrease"
+        },
+        "relation": "causal",
+        "description": "Increased urbanization and reduced surface porosity decrease low-level air circulation and cause boundary layer instability, leading to a reduction in regional precipitation amounts.",
+        "evidence_role": "OWN_RESULT",
+        "conditioning_facet_ids": [],
+        "evidence_block_ids": [
+          "P000004:S09:P0067"
+        ]
+      },
+      "scores": {
+        "claim_id": "P000004_CL009",
+        "channels": [
+          "transition_ann"
+        ],
+        "R_claim": 0.45972323021785605,
+        "A_claim": null,
+        "applicability_known": false,
+        "context_coverage": 0.0,
+        "S_claim_semantic": 0.3650156826344464,
+        "S_transition": 0.5859999603290688,
+        "S_endpoint": null,
+        "conditioning_match": {
+          "score": null,
+          "known_coverage": null,
+          "matches": []
+        },
+        "scope_context_id": "P000004_C002"
+      }
+    },
+    {
+      "claim_id": "P000004_CL006",
+      "focal_claim_id": "P000004_CL005",
+      "classification": "alternative",
+      "claim": {
+        "id": "P000004_CL006",
+        "paper_id": "P000004",
+        "scope_type": "transition",
+        "scope_id": "P000004_T001",
+        "from": {
+          "concept": "land cover transition",
+          "state": "barren land to shrubland or grassland conversion"
+        },
+        "to": {
+          "concept": "temperature",
+          "state": "decrease cooling"
+        },
+        "relation": "causal",
+        "description": "Replacing barren land with shrubland or grassland contributes to a decrease in temperature by altering surface energy flows and modifying albedo trapping characteristics.",
+        "evidence_role": "OWN_RESULT",
+        "conditioning_facet_ids": [],
+        "evidence_block_ids": [
+          "P000004:S08:P0061"
+        ]
+      },
+      "scores": {
+        "claim_id": "P000004_CL006",
+        "channels": [
+          "claim_ann",
+          "transition_ann"
+        ],
+        "R_claim": 0.5788506206576141,
+        "A_claim": null,
+        "applicability_known": false,
+        "context_coverage": 0.0,
+        "S_claim_semantic": 0.5734886159040228,
+        "S_transition": 0.5859999603290688,
+        "S_endpoint": null,
+        "conditioning_match": {
+          "score": null,
+          "known_coverage": null,
+          "matches": []
+        },
+        "scope_context_id": "P000004_C002"
+      }
+    },
+    {
+      "claim_id": "P000004_CL002",
+      "focal_claim_id": "P000004_CL003",
+      "classification": "alternative",
+      "claim": {
+        "id": "P000004_CL002",
+        "paper_id": "P000004",
+        "scope_type": "transition",
+        "scope_id": "P000004_T001",
+        "from": {
+          "concept": "land use/land cover change",
+          "state": "2002 to 2015 transition"
+        },
+        "to": {
+          "concept": "temperature",
+          "state": "decrease cooling"
+        },
+        "relation": "causal",
+        "description": "The comparison of simulations reveals that land use/land cover changes between 2002 and 2015 resulted in cooling trends across western, northern, southern India, and lower central India.",
+        "evidence_role": "OWN_RESULT",
+        "conditioning_facet_ids": [],
+        "evidence_block_ids": [
+          "P000004:S08:P0055",
+          "P000004:S08:P0060"
+        ]
+      },
+      "scores": {
+        "claim_id": "P000004_CL002",
+        "channels": [
+          "claim_ann",
+          "transition_ann"
+        ],
+        "R_claim": 0.5291681747504454,
+        "A_claim": null,
+        "applicability_known": false,
+        "context_coverage": 0.0,
+        "S_claim_semantic": 0.48654433556647775,
+        "S_transition": 0.5859999603290688,
+        "S_endpoint": null,
+        "conditioning_match": {
+          "score": null,
+          "known_coverage": null,
+          "matches": []
+        },
+        "scope_context_id": "P000004_C002"
+      }
+    },
+    {
+      "claim_id": "P000004_CL003",
+      "focal_claim_id": "P000004_CL002",
+      "classification": "alternative",
+      "claim": {
+        "id": "P000004_CL003",
+        "paper_id": "P000004",
+        "scope_type": "transition",
+        "scope_id": "P000004_T001",
+        "from": {
+          "concept": "land use/land cover change",
+          "state": "2002 to 2015 transition"
+        },
+        "to": {
+          "concept": "temperature",
+          "state": "increase warming"
+        },
+        "relation": "causal",
+        "description": "Simulated temperature differences show that land use/land cover changes caused warming in the central and eastern parts of India between 2002 and 2015.",
+        "evidence_role": "OWN_RESULT",
+        "conditioning_facet_ids": [],
+        "evidence_block_ids": [
+          "P000004:S08:P0055",
+          "P000004:S08:P0060"
+        ]
+      },
+      "scores": {
+        "claim_id": "P000004_CL003",
+        "channels": [
+          "claim_ann",
+          "transition_ann"
+        ],
+        "R_claim": 0.5411889152907146,
+        "A_claim": null,
+        "applicability_known": false,
+        "context_coverage": 0.0,
+        "S_claim_semantic": 0.5075806315119489,
+        "S_transition": 0.5859999603290688,
+        "S_endpoint": null,
+        "conditioning_match": {
+          "score": null,
+          "known_coverage": null,
+          "matches": []
+        },
+        "scope_context_id": "P000004_C002"
+      }
+    }
+  ],
+  "synthesis_package": {
+    "paths": [
+      {
+        "claim_ids": [
+          "P000004_CL006"
+        ],
+        "state_ids": [
+          "state::land_cover_transition::barren_land_to_shrubland_or_grassland_conversion",
+          "state::temperature::decrease_cooling"
+        ],
+        "A_path": null,
+        "C_path": 1.0,
+        "M_path": 0.5788506206576141,
+        "length_factor": 1.0,
+        "R_path": 0.5788506206576141,
+        "context_unknown": true,
+        "coherence_unknown": false
+      },
+      {
+        "claim_ids": [
+          "P000004_CL008"
+        ],
+        "state_ids": [
+          "state::land_cover_transition::shrubland_or_barren_land_converted_to_cropland",
+          "state::precipitation::increase_100_150_mm"
+        ],
+        "A_path": null,
+        "C_path": 1.0,
+        "M_path": 0.5625722335782842,
+        "length_factor": 1.0,
+        "R_path": 0.5625722335782842,
+        "context_unknown": true,
+        "coherence_unknown": false
+      },
+      {
+        "claim_ids": [
+          "P000004_CL005"
+        ],
+        "state_ids": [
+          "state::land_cover_transition::savanna_to_forest_conversion",
+          "state::temperature::increase_warming"
+        ],
+        "A_path": null,
+        "C_path": 1.0,
+        "M_path": 0.5561699176894502,
+        "length_factor": 1.0,
+        "R_path": 0.5561699176894502,
+        "context_unknown": true,
+        "coherence_unknown": false
+      },
+      {
+        "claim_ids": [
+          "P000005_CL001"
+        ],
+        "state_ids": [
+          "state::land_cover_change::potential_vegetation_to_rainfed_cropland",
+          "state::surface_energy_budget_partitioning::minimal_change_over_most_of_india"
+        ],
+        "A_path": null,
+        "C_path": 1.0,
+        "M_path": 0.5508560970427703,
+        "length_factor": 1.0,
+        "R_path": 0.5508560970427703,
+        "context_unknown": true,
+        "coherence_unknown": false
+      },
+      {
+        "claim_ids": [
+          "P000004_CL004"
+        ],
+        "state_ids": [
+          "state::land_cover_transition::grassland_to_cropland_conversion",
+          "state::temperature::decrease_cooling"
+        ],
+        "A_path": null,
+        "C_path": 1.0,
+        "M_path": 0.5490991970576949,
+        "length_factor": 1.0,
+        "R_path": 0.5490991970576949,
+        "context_unknown": true,
+        "coherence_unknown": false
+      },
+      {
+        "claim_ids": [
+          "P000004_CL003"
+        ],
+        "state_ids": [
+          "state::land_use_land_cover_change::2002_to_2015_transition",
+          "state::temperature::increase_warming"
+        ],
+        "A_path": null,
+        "C_path": 1.0,
+        "M_path": 0.5411889152907146,
+        "length_factor": 1.0,
+        "R_path": 0.5411889152907146,
+        "context_unknown": true,
+        "coherence_unknown": false
+      },
+      {
+        "claim_ids": [
+          "P000004_CL007"
+        ],
+        "state_ids": [
+          "state::land_cover_transition::barren_land_replaced_by_snow_cover",
+          "state::temperature::decrease_0_5_c"
+        ],
+        "A_path": null,
+        "C_path": 1.0,
+        "M_path": 0.5398883460232184,
+        "length_factor": 1.0,
+        "R_path": 0.5398883460232184,
+        "context_unknown": true,
+        "coherence_unknown": false
+      },
+      {
+        "claim_ids": [
+          "P000004_CL002"
+        ],
+        "state_ids": [
+          "state::land_use_land_cover_change::2002_to_2015_transition",
+          "state::temperature::decrease_cooling"
+        ],
+        "A_path": null,
+        "C_path": 1.0,
+        "M_path": 0.5291681747504454,
+        "length_factor": 1.0,
+        "R_path": 0.5291681747504454,
+        "context_unknown": true,
+        "coherence_unknown": false
+      }
+    ],
+    "contradictions_and_alternatives": [
+      {
+        "claim_id": "P000004_CL004",
+        "focal_claim_id": "P000004_CL006",
+        "classification": "supporting_alternative",
+        "claim": {
+          "id": "P000004_CL004",
+          "paper_id": "P000004",
+          "scope_type": "transition",
+          "scope_id": "P000004_T001",
+          "from": {
+            "concept": "land cover transition",
+            "state": "grassland to cropland conversion"
+          },
+          "to": {
+            "concept": "temperature",
+            "state": "decrease cooling"
+          },
+          "relation": "causal",
+          "description": "Converting grassland to cropland leads to surface cooling due to higher leaf water content and lower surface roughness in croplands compared to grasslands.",
+          "evidence_role": "OWN_RESULT",
+          "conditioning_facet_ids": [],
+          "evidence_block_ids": [
+            "P000004:S08:P0063"
+          ]
+        },
+        "scores": {
+          "claim_id": "P000004_CL004",
+          "channels": [
+            "claim_ann",
+            "transition_ann"
+          ],
+          "R_claim": 0.5490991970576949,
+          "A_claim": null,
+          "applicability_known": false,
+          "context_coverage": 0.0,
+          "S_claim_semantic": 0.5214236246041645,
+          "S_transition": 0.5859999603290688,
+          "S_endpoint": null,
+          "conditioning_match": {
+            "score": null,
+            "known_coverage": null,
+            "matches": []
+          },
+          "scope_context_id": "P000004_C002"
+        }
+      },
+      {
+        "claim_id": "P000004_CL005",
+        "focal_claim_id": "P000004_CL006",
+        "classification": "alternative",
+        "claim": {
+          "id": "P000004_CL005",
+          "paper_id": "P000004",
+          "scope_type": "transition",
+          "scope_id": "P000004_T001",
+          "from": {
+            "concept": "land cover transition",
+            "state": "savanna to forest conversion"
+          },
+          "to": {
+            "concept": "temperature",
+            "state": "increase warming"
+          },
+          "relation": "causal",
+          "description": "The transformation of savannas to forest cover tends to produce a warming effect on temperature, as observed in northeastern India during the simulation period.",
+          "evidence_role": "OWN_RESULT",
+          "conditioning_facet_ids": [],
+          "evidence_block_ids": [
+            "P000004:S08:P0060"
+          ]
+        },
+        "scores": {
+          "claim_id": "P000004_CL005",
+          "channels": [
+            "claim_ann",
+            "transition_ann"
+          ],
+          "R_claim": 0.5561699176894502,
+          "A_claim": null,
+          "applicability_known": false,
+          "context_coverage": 0.0,
+          "S_claim_semantic": 0.5337973857097362,
+          "S_transition": 0.5859999603290688,
+          "S_endpoint": null,
+          "conditioning_match": {
+            "score": null,
+            "known_coverage": null,
+            "matches": []
+          },
+          "scope_context_id": "P000004_C002"
+        }
+      },
+      {
+        "claim_id": "P000004_CL007",
+        "focal_claim_id": "P000004_CL006",
+        "classification": "alternative",
+        "claim": {
+          "id": "P000004_CL007",
+          "paper_id": "P000004",
+          "scope_type": "transition",
+          "scope_id": "P000004_T001",
+          "from": {
+            "concept": "land cover transition",
+            "state": "barren land replaced by snow cover"
+          },
+          "to": {
+            "concept": "temperature",
+            "state": "decrease 0.5 c"
+          },
+          "relation": "causal",
+          "description": "An increase in snow cover at the expense of barren land in the northeastern Himalayas caused a temperature decrease of approximately 0.5°C according to the model results.",
+          "evidence_role": "OWN_RESULT",
+          "conditioning_facet_ids": [],
+          "evidence_block_ids": [
+            "P000004:S08:P0060",
+            "P000004:S10:P0075"
+          ]
+        },
+        "scores": {
+          "claim_id": "P000004_CL007",
+          "channels": [
+            "claim_ann",
+            "transition_ann"
+          ],
+          "R_claim": 0.5398883460232184,
+          "A_claim": null,
+          "applicability_known": false,
+          "context_coverage": 0.0,
+          "S_claim_semantic": 0.5053046352938305,
+          "S_transition": 0.5859999603290688,
+          "S_endpoint": null,
+          "conditioning_match": {
+            "score": null,
+            "known_coverage": null,
+            "matches": []
+          },
+          "scope_context_id": "P000004_C002"
+        }
+      },
+      {
+        "claim_id": "P000004_CL010",
+        "focal_claim_id": "P000004_CL008",
+        "classification": "supporting_alternative",
+        "claim": {
+          "id": "P000004_CL010",
+          "paper_id": "P000004",
+          "scope_type": "transition",
+          "scope_id": "P000004_T001",
+          "from": {
+            "concept": "land cover transition",
+            "state": "conversion to evergreen needleleaf forest"
+          },
+          "to": {
+            "concept": "precipitation",
+            "state": "increase 100-150 mm"
+          },
+          "relation": "causal",
+          "description": "Transforming snow cover and barren land into evergreen needleleaf forest in the easternmost northeastern Himalayas caused an exceptional precipitation increase of 100–150 mm, consistent with rising leaf area index.",
+          "evidence_role": "OWN_RESULT",
+          "conditioning_facet_ids": [],
+          "evidence_block_ids": [
+            "P000004:S09:P0068"
+          ]
+        },
+        "scores": {
+          "claim_id": "P000004_CL010",
+          "channels": [
+            "claim_ann",
+            "transition_ann"
+          ],
+          "R_claim": 0.48127577107648006,
+          "A_claim": null,
+          "applicability_known": false,
+          "context_coverage": 0.0,
+          "S_claim_semantic": 0.4027326291370385,
+          "S_transition": 0.5859999603290688,
+          "S_endpoint": null,
+          "conditioning_match": {
+            "score": null,
+            "known_coverage": null,
+            "matches": []
+          },
+          "scope_context_id": "P000004_C002"
+        }
+      },
+      {
+        "claim_id": "P000004_CL011",
+        "focal_claim_id": "P000004_CL008",
+        "classification": "alternative",
+        "claim": {
+          "id": "P000004_CL011",
+          "paper_id": "P000004",
+          "scope_type": "transition",
+          "scope_id": "P000004_T001",
+          "from": {
+            "concept": "land cover transition",
+            "state": "shifting cultivation and decreased vegetation greenness"
+          },
+          "to": {
+            "concept": "precipitation",
+            "state": "decrease"
+          },
+          "relation": "causal",
+          "description": "Major parts of northeastern India experienced decreased precipitation primarily due to shifting cultivation and reduced vegetation greenness, which lower latent heat flux and evaporation rates.",
+          "evidence_role": "OWN_RESULT",
+          "conditioning_facet_ids": [],
+          "evidence_block_ids": [
+            "P000004:S09:P0068"
+          ]
+        },
+        "scores": {
+          "claim_id": "P000004_CL011",
+          "channels": [
+            "claim_ann",
+            "transition_ann"
+          ],
+          "R_claim": 0.49853460319849624,
+          "A_claim": null,
+          "applicability_known": false,
+          "context_coverage": 0.0,
+          "S_claim_semantic": 0.43293558535056675,
+          "S_transition": 0.5859999603290688,
+          "S_endpoint": null,
+          "conditioning_match": {
+            "score": null,
+            "known_coverage": null,
+            "matches": []
+          },
+          "scope_context_id": "P000004_C002"
+        }
+      },
+      {
+        "claim_id": "P000004_CL009",
+        "focal_claim_id": "P000004_CL008",
+        "classification": "alternative",
+        "claim": {
+          "id": "P000004_CL009",
+          "paper_id": "P000004",
+          "scope_type": "transition",
+          "scope_id": "P000004_T001",
+          "from": {
+            "concept": "land cover transition",
+            "state": "increasing urbanization and decreasing surface porosity"
+          },
+          "to": {
+            "concept": "precipitation",
+            "state": "decrease"
+          },
+          "relation": "causal",
+          "description": "Increased urbanization and reduced surface porosity decrease low-level air circulation and cause boundary layer instability, leading to a reduction in regional precipitation amounts.",
+          "evidence_role": "OWN_RESULT",
+          "conditioning_facet_ids": [],
+          "evidence_block_ids": [
+            "P000004:S09:P0067"
+          ]
+        },
+        "scores": {
+          "claim_id": "P000004_CL009",
+          "channels": [
+            "transition_ann"
+          ],
+          "R_claim": 0.45972323021785605,
+          "A_claim": null,
+          "applicability_known": false,
+          "context_coverage": 0.0,
+          "S_claim_semantic": 0.3650156826344464,
+          "S_transition": 0.5859999603290688,
+          "S_endpoint": null,
+          "conditioning_match": {
+            "score": null,
+            "known_coverage": null,
+            "matches": []
+          },
+          "scope_context_id": "P000004_C002"
+        }
+      },
+      {
+        "claim_id": "P000004_CL006",
+        "focal_claim_id": "P000004_CL005",
+        "classification": "alternative",
+        "claim": {
+          "id": "P000004_CL006",
+          "paper_id": "P000004",
+          "scope_type": "transition",
+          "scope_id": "P000004_T001",
+          "from": {
+            "concept": "land cover transition",
+            "state": "barren land to shrubland or grassland conversion"
+          },
+          "to": {
+            "concept": "temperature",
+            "state": "decrease cooling"
+          },
+          "relation": "causal",
+          "description": "Replacing barren land with shrubland or grassland contributes to a decrease in temperature by altering surface energy flows and modifying albedo trapping characteristics.",
+          "evidence_role": "OWN_RESULT",
+          "conditioning_facet_ids": [],
+          "evidence_block_ids": [
+            "P000004:S08:P0061"
+          ]
+        },
+        "scores": {
+          "claim_id": "P000004_CL006",
+          "channels": [
+            "claim_ann",
+            "transition_ann"
+          ],
+          "R_claim": 0.5788506206576141,
+          "A_claim": null,
+          "applicability_known": false,
+          "context_coverage": 0.0,
+          "S_claim_semantic": 0.5734886159040228,
+          "S_transition": 0.5859999603290688,
+          "S_endpoint": null,
+          "conditioning_match": {
+            "score": null,
+            "known_coverage": null,
+            "matches": []
+          },
+          "scope_context_id": "P000004_C002"
+        }
+      },
+      {
+        "claim_id": "P000004_CL002",
+        "focal_claim_id": "P000004_CL003",
+        "classification": "alternative",
+        "claim": {
+          "id": "P000004_CL002",
+          "paper_id": "P000004",
+          "scope_type": "transition",
+          "scope_id": "P000004_T001",
+          "from": {
+            "concept": "land use/land cover change",
+            "state": "2002 to 2015 transition"
+          },
+          "to": {
+            "concept": "temperature",
+            "state": "decrease cooling"
+          },
+          "relation": "causal",
+          "description": "The comparison of simulations reveals that land use/land cover changes between 2002 and 2015 resulted in cooling trends across western, northern, southern India, and lower central India.",
+          "evidence_role": "OWN_RESULT",
+          "conditioning_facet_ids": [],
+          "evidence_block_ids": [
+            "P000004:S08:P0055",
+            "P000004:S08:P0060"
+          ]
+        },
+        "scores": {
+          "claim_id": "P000004_CL002",
+          "channels": [
+            "claim_ann",
+            "transition_ann"
+          ],
+          "R_claim": 0.5291681747504454,
+          "A_claim": null,
+          "applicability_known": false,
+          "context_coverage": 0.0,
+          "S_claim_semantic": 0.48654433556647775,
+          "S_transition": 0.5859999603290688,
+          "S_endpoint": null,
+          "conditioning_match": {
+            "score": null,
+            "known_coverage": null,
+            "matches": []
+          },
+          "scope_context_id": "P000004_C002"
+        }
+      },
+      {
+        "claim_id": "P000004_CL003",
+        "focal_claim_id": "P000004_CL002",
+        "classification": "alternative",
+        "claim": {
+          "id": "P000004_CL003",
+          "paper_id": "P000004",
+          "scope_type": "transition",
+          "scope_id": "P000004_T001",
+          "from": {
+            "concept": "land use/land cover change",
+            "state": "2002 to 2015 transition"
+          },
+          "to": {
+            "concept": "temperature",
+            "state": "increase warming"
+          },
+          "relation": "causal",
+          "description": "Simulated temperature differences show that land use/land cover changes caused warming in the central and eastern parts of India between 2002 and 2015.",
+          "evidence_role": "OWN_RESULT",
+          "conditioning_facet_ids": [],
+          "evidence_block_ids": [
+            "P000004:S08:P0055",
+            "P000004:S08:P0060"
+          ]
+        },
+        "scores": {
+          "claim_id": "P000004_CL003",
+          "channels": [
+            "claim_ann",
+            "transition_ann"
+          ],
+          "R_claim": 0.5411889152907146,
+          "A_claim": null,
+          "applicability_known": false,
+          "context_coverage": 0.0,
+          "S_claim_semantic": 0.5075806315119489,
+          "S_transition": 0.5859999603290688,
+          "S_endpoint": null,
+          "conditioning_match": {
+            "score": null,
+            "known_coverage": null,
+            "matches": []
+          },
+          "scope_context_id": "P000004_C002"
+        }
+      }
+    ]
+  },
+  "source_blocks": {
+    "P000004_CL006": [
+      {
+        "id": "P000004:S08:P0061",
+        "paper_id": "P000004",
+        "order": 60,
+        "page": 9,
+        "section_path": [
+          "## 3.3 LULCC Impact on Temperature"
+        ],
+        "block_type": "paragraph",
+        "text": "converted into shrubland/grassland, which affects the climatic parameters. A significant decrease in temperature (∼0.8°C) was observed in the eastern Jammu and Kashmir (J&K) bordering Tibet, whereas an increase in temperature (∼0.2°C) was noted in the northern parts of J&K. Eastern parts of J&K have had large- scale change in LULC due to anthropogenic activities and natural disasters. In general, there was an increase in savannas and forest by replacing barren land and grassland, while new grasslands were transformed from barren land. A small portion of snow cover in the northern parts of J&K was transformed to barren land, enabling higher surface roughness to trap more heat compared to the snow cover.",
+        "source_locator": {
+          "page": 9
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000004_CL008": [
+      {
+        "id": "P000004:S10:P0075",
+        "paper_id": "P000004",
+        "order": 74,
+        "page": 11,
+        "section_path": [
+          "## 4 CONCLUSION"
+        ],
+        "block_type": "paragraph",
+        "text": "forest cover. The study exhibited an increase in precipitation patterns (_\\>_300mm) in the parts of eastern and western Himalayas, western ghats, and northwestern parts of central India. The rise in the simulation precipitation (by 100-150mm) during 2015 is related to large-scale transformation of shrubland to cropland, and barren land to shrubland/cropland in western arid regions of India. These arid regions also observed the highest increase in LAI (_\\>_25%) and attributed to an intensified irrigation induced high leaf water content. In north India, the decrease in precipitation could be attributed to intensive farming, and where minimum LULC change is coupled with minor reduction in LAI (∼8%). The study concluded a major decrease in grassland, and savanna, while an increase in deciduous broadleaf forest and cropland during 2002-2015. The decrease in precipitation was mainly evident in the regions that experienced transformation of savannas by agricultural or needle leaf forest. Major parts of India experienced cooling of temperature (western arid regions, central to western parts) while the central to eastern parts of India were getting warmer. The major country-wide transformation occurred as grassland to cropland followed by savannas to forest cover. In the eastern northeastern Himalayas, a decrease in temperature (∼0.5\\(^\\circ\\mathrm{C}\\)) was observed in the region primarily due to the extent of snow cover land increased on the cost of barren land and lower part barren land converted into shrubland/ grassland that affects the climatic parameters. This study highlights the changes in temperature and precipitation in recent decades because of large LULC change and necessitates formulation of sustainable land use-based strategies to control meteorological variability and augment ecological sustainability.",
+        "source_locator": {
+          "page": 11
+        },
+        "oversize_hard_split": false
+      },
+      {
+        "id": "P000004:S09:P0065",
+        "paper_id": "P000004",
+        "order": 64,
+        "page": 9,
+        "section_path": [
+          "## 3.4 Impact of LULCC on Precipitation"
+        ],
+        "block_type": "paragraph",
+        "text": "The simulated precipitation (based on the mean of 2010-2015) with reference to the LULC 2002 and LULC 2015 was used to understand the influence of LULC change on precipitation patterns by differencing the two simulated precipitation datasets (**Figures 4D–G**). The study exhibited an increase in precipitation amount (_\\>_300mm) in the parts of eastern (easternmost region of northeastern Himalayas) and western Himalayas (lower part of J&K), western Ghats (coastal region of central India and south India), and northwestern parts of central India. The precipitation difference between 2002 and 2015 due to LULCC was significantly higher in 2015 (difference _\\>_0) across all LULC types, except wetlands and water bodies (**Figure 9**). In arid regions of western India, the shrubland to cropland, and barren land to shrubland/cropland, were the dominant land transformation with increased simulation precipitation (by 100-150mm) during 2015. This region also observed the highest increase (_\\>_25%) in LAI and attributed to an increase in the cropland area due to intensified irrigation. It",
+        "source_locator": {
+          "page": 9
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000004_CL005": [
+      {
+        "id": "P000004:S08:P0060",
+        "paper_id": "P000004",
+        "order": 59,
+        "page": 8,
+        "section_path": [
+          "## 3.3 LULCC Impact on Temperature"
+        ],
+        "block_type": "paragraph",
+        "text": "The LULCC influences temperatures through changes in albedo that can act toward warming when it decreases, but toward cooling when it increases. The differences between the simulated datasets provide the potential impact of different LULCC on temperature (**Figures 4A–C**). It is observed that the central to eastern parts of India were getting warmer, while the central to western parts were getting cooler. The major country-wide transformation occurred as grassland to cropland, followed by savannas to forest cover during 2002-2015. Overall, the trend of grassland to cropland transformation affects the seasonal phenomenon, while savannas-to-forest transformation tends to have a warming effect (as observed in northeast India). The study showed cooling effects, which were dominant in the western, northern, and south India and lower parts of central India as well. A decrease in temperature (∼0.5°C) is observed in the northeastern Himalayas region primarily due to the increase in snow cover replacing barren land, and parts of barren land",
+        "source_locator": {
+          "page": 8
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000005_CL001": [
+      {
+        "id": "P000005:S11:P0058",
+        "paper_id": "P000005",
+        "order": 57,
+        "page": 6,
+        "section_path": [
+          "### 3.1. Effects of landcover change on energy fluxes"
+        ],
+        "block_type": "paragraph",
+        "text": "Fig. 3 compares the differences in simulated surface energy budgets for the three land-cover scenarios and illustrates the impact of land-cover change on the partitioning of this energy between latent heat and sensible heat. The conversion of natural land cover (POT) to rainfed cropland (CRP) (CRP-POT, Fig. 3c) appears to have little effect on the surface energy budget for this monsoon rainfall case, except near the mouth of the Ganges River, where latent heat decreased 100- 150 Wm<sup>-2</sup> and sensible heat increased on the order of 100 Wm<sup>-2</sup>. In this area, moist tropical forests were almost completely converted to agricultural land use. This decrease is likely due to the two orders of magnitude reduction in roughness height (z<sub>0</sub> in Table 1) between forest and agricultural land cover. The higher z<sub>0</sub> permits a greater exchange of latent heat flux for a given set of meteorological conditions. If the nature of the surface changes, the change in surface roughness will directly affect the exchange of latent and sensible heat fluxes (Pitman, 2003). For most of the rest of India, changes in latent and sensible heat fluxes were between ±25 Wm<sup>-2</sup>. However, major differences can be seen when irrigation is added to the landscape.",
+        "source_locator": {
+          "page": 6
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000004_CL004": [
+      {
+        "id": "P000004:S08:P0063",
+        "paper_id": "P000004",
+        "order": 62,
+        "page": 9,
+        "section_path": [
+          "## 3.3 LULCC Impact on Temperature"
+        ],
+        "block_type": "paragraph",
+        "text": "content in the crop field and high leaf water content in contrast to the leaves of grassland and shrubland. The surface roughness in a grassland leads to higher trapped albedo, making the surface warmer. In contrast, the higher leaf water content and less surface roughness in cropland make the surface comparatively cooler during pre-harvesting period. In India, demand and supply for irrigation have tremendously increased (Rodell et al., 2004; Roy et al., 2007) due to the advancement of machinery and tools in recent decades, and with the increased support of local governments to farmers. The remaining parts of India observed anthropogenic induced LULC change with very minimum influence on temperature. The use of simulated precipitation and temperature-based land use/land cover change can be integrated with other factors including change in emission factor, micro-climate change assessment, and pollution using WRF for improved results.",
+        "source_locator": {
+          "page": 9
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000004_CL003": [
+      {
+        "id": "P000004:S08:P0060",
+        "paper_id": "P000004",
+        "order": 59,
+        "page": 8,
+        "section_path": [
+          "## 3.3 LULCC Impact on Temperature"
+        ],
+        "block_type": "paragraph",
+        "text": "The LULCC influences temperatures through changes in albedo that can act toward warming when it decreases, but toward cooling when it increases. The differences between the simulated datasets provide the potential impact of different LULCC on temperature (**Figures 4A–C**). It is observed that the central to eastern parts of India were getting warmer, while the central to western parts were getting cooler. The major country-wide transformation occurred as grassland to cropland, followed by savannas to forest cover during 2002-2015. Overall, the trend of grassland to cropland transformation affects the seasonal phenomenon, while savannas-to-forest transformation tends to have a warming effect (as observed in northeast India). The study showed cooling effects, which were dominant in the western, northern, and south India and lower parts of central India as well. A decrease in temperature (∼0.5°C) is observed in the northeastern Himalayas region primarily due to the increase in snow cover replacing barren land, and parts of barren land",
+        "source_locator": {
+          "page": 8
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000004_CL007": [
+      {
+        "id": "P000004:S08:P0060",
+        "paper_id": "P000004",
+        "order": 59,
+        "page": 8,
+        "section_path": [
+          "## 3.3 LULCC Impact on Temperature"
+        ],
+        "block_type": "paragraph",
+        "text": "The LULCC influences temperatures through changes in albedo that can act toward warming when it decreases, but toward cooling when it increases. The differences between the simulated datasets provide the potential impact of different LULCC on temperature (**Figures 4A–C**). It is observed that the central to eastern parts of India were getting warmer, while the central to western parts were getting cooler. The major country-wide transformation occurred as grassland to cropland, followed by savannas to forest cover during 2002-2015. Overall, the trend of grassland to cropland transformation affects the seasonal phenomenon, while savannas-to-forest transformation tends to have a warming effect (as observed in northeast India). The study showed cooling effects, which were dominant in the western, northern, and south India and lower parts of central India as well. A decrease in temperature (∼0.5°C) is observed in the northeastern Himalayas region primarily due to the increase in snow cover replacing barren land, and parts of barren land",
+        "source_locator": {
+          "page": 8
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000004_CL002": [
+      {
+        "id": "P000004:S08:P0060",
+        "paper_id": "P000004",
+        "order": 59,
+        "page": 8,
+        "section_path": [
+          "## 3.3 LULCC Impact on Temperature"
+        ],
+        "block_type": "paragraph",
+        "text": "The LULCC influences temperatures through changes in albedo that can act toward warming when it decreases, but toward cooling when it increases. The differences between the simulated datasets provide the potential impact of different LULCC on temperature (**Figures 4A–C**). It is observed that the central to eastern parts of India were getting warmer, while the central to western parts were getting cooler. The major country-wide transformation occurred as grassland to cropland, followed by savannas to forest cover during 2002-2015. Overall, the trend of grassland to cropland transformation affects the seasonal phenomenon, while savannas-to-forest transformation tends to have a warming effect (as observed in northeast India). The study showed cooling effects, which were dominant in the western, northern, and south India and lower parts of central India as well. A decrease in temperature (∼0.5°C) is observed in the northeastern Himalayas region primarily due to the increase in snow cover replacing barren land, and parts of barren land",
+        "source_locator": {
+          "page": 8
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000004_CL010": [
+      {
+        "id": "P000004:S09:P0068",
+        "paper_id": "P000004",
+        "order": 67,
+        "page": 10,
+        "section_path": [
+          "## 3.4 Impact of LULCC on Precipitation"
+        ],
+        "block_type": "paragraph",
+        "text": "The easternmost parts of northeast Himalayas have an exceptional increase in precipitation (∼100-150 mm), which shows similar agreement with the increase of LAI (by ∼15%), due to the transformation of snow cover and barren land to ENF cover, while the remaining parts of northeast Himalayas have no significant changes in precipitation influenced by LULC change. The major parts of northeast India observed a decrease in precipitation primarily attributed to shifting cultivation and decrease in greenness (decreased by ∼10%-15%). The reduced vegetation cover tends to reduce the latent heat flux and",
+        "source_locator": {
+          "page": 10
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000004_CL011": [
+      {
+        "id": "P000004:S09:P0068",
+        "paper_id": "P000004",
+        "order": 67,
+        "page": 10,
+        "section_path": [
+          "## 3.4 Impact of LULCC on Precipitation"
+        ],
+        "block_type": "paragraph",
+        "text": "The easternmost parts of northeast Himalayas have an exceptional increase in precipitation (∼100-150 mm), which shows similar agreement with the increase of LAI (by ∼15%), due to the transformation of snow cover and barren land to ENF cover, while the remaining parts of northeast Himalayas have no significant changes in precipitation influenced by LULC change. The major parts of northeast India observed a decrease in precipitation primarily attributed to shifting cultivation and decrease in greenness (decreased by ∼10%-15%). The reduced vegetation cover tends to reduce the latent heat flux and",
+        "source_locator": {
+          "page": 10
+        },
+        "oversize_hard_split": false
+      }
+    ],
+    "P000004_CL009": [
+      {
+        "id": "P000004:S09:P0067",
+        "paper_id": "P000004",
+        "order": 66,
+        "page": 10,
+        "section_path": [
+          "## 3.4 Impact of LULCC on Precipitation"
+        ],
+        "block_type": "paragraph",
+        "text": "influences high leaf water content compared to barren land and shrubland, leading to high ET and more regional precipitation. The decrease in precipitation in northern India could be attributed to intensive farming, and minimum LULCC coupled with minor reduction in LAI (∼8%). Due to increasing urbanization and decreasing surface porosity, the low-level air circulations get reduced, causing instability in the boundary layer, and reduction in precipitation. The negligible changes in the precipitation (\\<50 mm) were observed in southern and northeastern parts of India, while very high precipitation (\\>300 mm) was noted in western ghats, attributed to increasing forest cover, despite decrease in the LAI. These regions have primarily been modified from dense forest cover to commercial plantation leading to less greening. Previously, major parts of western ghats were primarily covered with the evergreen needleleaf forest (ENF), which was converted into evergreen broadleaf forest (EBF) having more leaf water causing an increase in the precipitation despite a decrease in the greenness. Negligible changes in the precipitation patterns (\\>50 mm) were observed in the lower part of central India. This region observed a transition from grassland to cropland that does not much affect the hydrological cycle, while an increase in precipitation (∼300 mm) is evident in the western parts of central India due to the increase of forest cover coupled with increased LAI (by 20%). This may be attributed to the government forest conservation policies and its effective implementation that led to high ET.",
+        "source_locator": {
+          "page": 10
+        },
+        "oversize_hard_split": false
+      }
+    ]
+  },
+  "synthesis": {
+    "items": [
+      {
+        "text": "Simulations indicate that replacing barren land with shrubland or grassland contributes to a decrease in temperature by altering surface energy flows and modifying albedo trapping characteristics.",
+        "support_claim_ids": [
+          "P000004_CL006"
+        ],
+        "support_query_facet_ids": [],
+        "kind": "direct_finding"
+      },
+      {
+        "text": "The transformation of savannas to forest cover tends to produce a warming effect on temperature, as observed in northeastern India during the simulation period.",
+        "support_claim_ids": [
+          "P000004_CL005"
+        ],
+        "support_query_facet_ids": [],
+        "kind": "direct_finding"
+      },
+      {
+        "text": "Converting grassland to cropland leads to surface cooling due to higher leaf water content and lower surface roughness in croplands compared to grasslands.",
+        "support_claim_ids": [
+          "P000004_CL004"
+        ],
+        "support_query_facet_ids": [],
+        "kind": "direct_finding"
+      },
+      {
+        "text": "Converting potential vegetation to rainfed cropland has little effect on the surface energy budget over most of India during the monsoon, with latent and sensible heat flux changes generally within ±25 Wm⁻².",
+        "support_claim_ids": [
+          "P000005_CL001"
+        ],
+        "support_query_facet_ids": [],
+        "kind": "direct_finding"
+      },
+      {
+        "text": "The cooling effect from barren land to shrubland or grassland conversion operates through altered surface energy flows and modified albedo trapping characteristics.",
+        "support_claim_ids": [
+          "P000004_CL006"
+        ],
+        "support_query_facet_ids": [],
+        "kind": "mechanism"
+      },
+      {
+        "text": "The cooling effect from grassland to cropland conversion is driven by higher leaf water content and lower surface roughness in croplands relative to grasslands.",
+        "support_claim_ids": [
+          "P000004_CL004"
+        ],
+        "support_query_facet_ids": [],
+        "kind": "mechanism"
+      },
+      {
+        "text": "Historical land use/land cover changes between 2002 and 2015 caused warming in the central and eastern parts of India.",
+        "support_claim_ids": [
+          "P000004_CL003"
+        ],
+        "support_query_facet_ids": [],
+        "kind": "spatial_guidance"
+      },
+      {
+        "text": "The same historical transitions resulted in cooling trends across western, northern, southern India, and lower central India.",
+        "support_claim_ids": [
+          "P000004_CL002"
+        ],
+        "support_query_facet_ids": [],
+        "kind": "spatial_guidance"
+      },
+      {
+        "text": "The starting and replacement land covers are unknown, making it impossible to define a specific source or target state for the proposed change. Consequently, the direction of albedo-related heating cannot be determined without specifying the exact transition.",
+        "support_claim_ids": [],
+        "support_query_facet_ids": [
+          "BQ08_F001"
+        ],
+        "kind": "limitation"
+      },
+      {
+        "text": "Material brightness, vegetation density, soil color, and season are not supplied, limiting the ability to constrain the physical mechanisms governing albedo-related heating at the site.",
+        "support_claim_ids": [],
+        "support_query_facet_ids": [
+          "BQ08_F001"
+        ],
+        "kind": "limitation"
+      },
+      {
+        "text": "The provided evidence derives from model simulations and aggregated historical transitions across broad regions of India, rather than site-specific measurements in a semi-arid climate. Spatial transfer is blocked due to insufficient query spatial data for relation-family translation.",
+        "support_claim_ids": [
+          "P000004_CL002",
+          "P000004_CL003",
+          "P000005_CL001"
+        ],
+        "support_query_facet_ids": [
+          "BQ08_F001"
+        ],
+        "kind": "limitation"
+      },
+      {
+        "text": "While barren land to shrubland/grassland conversion and grassland to cropland conversion both lead to cooling, savanna to forest conversion produces warming, demonstrating that increased vegetation cover or structural changes can yield opposite thermal outcomes depending on the baseline surface properties.",
+        "support_claim_ids": [
+          "P000004_CL006",
+          "P000004_CL004",
+          "P000004_CL005"
+        ],
+        "support_query_facet_ids": [],
+        "kind": "direct_finding"
+      },
+      {
+        "text": "Historical land cover changes between 2002 and 2015 show spatially divergent temperature responses, with warming in central/eastern India contrasting with cooling in western/northern/southern/lower central India, indicating that regional energy balance responses to similar broad-scale transitions are not uniform.",
+        "support_claim_ids": [
+          "P000004_CL003",
+          "P000004_CL002"
+        ],
+        "support_query_facet_ids": [],
+        "kind": "direct_finding"
+      }
+    ],
+    "provenance": {
+      "P000004_CL006": {
+        "paper_id": "P000004",
+        "title": "# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model",
+        "doi": "10.3389/fenvs.2021.766328",
+        "source_block_ids": [
+          "P000004:S08:P0061"
+        ],
+        "pages": [
+          9
+        ]
+      },
+      "P000004_CL005": {
+        "paper_id": "P000004",
+        "title": "# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model",
+        "doi": "10.3389/fenvs.2021.766328",
+        "source_block_ids": [
+          "P000004:S08:P0060"
+        ],
+        "pages": [
+          8
+        ]
+      },
+      "P000004_CL004": {
+        "paper_id": "P000004",
+        "title": "# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model",
+        "doi": "10.3389/fenvs.2021.766328",
+        "source_block_ids": [
+          "P000004:S08:P0063"
+        ],
+        "pages": [
+          9
+        ]
+      },
+      "P000005_CL001": {
+        "paper_id": "P000005",
+        "title": "# Global and Planetary Change",
+        "doi": null,
+        "source_block_ids": [
+          "P000005:S11:P0058"
+        ],
+        "pages": [
+          6
+        ]
+      },
+      "P000004_CL003": {
+        "paper_id": "P000004",
+        "title": "# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model",
+        "doi": "10.3389/fenvs.2021.766328",
+        "source_block_ids": [
+          "P000004:S08:P0055",
+          "P000004:S08:P0060"
+        ],
+        "pages": [
+          7,
+          8
+        ]
+      },
+      "P000004_CL002": {
+        "paper_id": "P000004",
+        "title": "# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model",
+        "doi": "10.3389/fenvs.2021.766328",
+        "source_block_ids": [
+          "P000004:S08:P0055",
+          "P000004:S08:P0060"
+        ],
+        "pages": [
+          7,
+          8
+        ]
+      }
+    }
+  },
+  "answer": "Simulations indicate that replacing barren land with shrubland or grassland contributes to a decrease in temperature by altering surface energy flows and modifying albedo trapping characteristics. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 9, Claim P000004_CL006]\n\nThe transformation of savannas to forest cover tends to produce a warming effect on temperature, as observed in northeastern India during the simulation period. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 8, Claim P000004_CL005]\n\nConverting grassland to cropland leads to surface cooling due to higher leaf water content and lower surface roughness in croplands compared to grasslands. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 9, Claim P000004_CL004]\n\nConverting potential vegetation to rainfed cropland has little effect on the surface energy budget over most of India during the monsoon, with latent and sensible heat flux changes generally within ±25 Wm⁻². [# Global and Planetary Change (2008), pp. 6, Claim P000005_CL001]\n\nThe cooling effect from barren land to shrubland or grassland conversion operates through altered surface energy flows and modified albedo trapping characteristics. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 9, Claim P000004_CL006]\n\nThe cooling effect from grassland to cropland conversion is driven by higher leaf water content and lower surface roughness in croplands relative to grasslands. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 9, Claim P000004_CL004]\n\nHistorical land use/land cover changes between 2002 and 2015 caused warming in the central and eastern parts of India. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 7,8, Claim P000004_CL003]\n\nThe same historical transitions resulted in cooling trends across western, northern, southern India, and lower central India. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 7,8, Claim P000004_CL002]\n\nThe starting and replacement land covers are unknown, making it impossible to define a specific source or target state for the proposed change. Consequently, the direction of albedo-related heating cannot be determined without specifying the exact transition. [User-stated conditions: BQ08_F001]\n\nMaterial brightness, vegetation density, soil color, and season are not supplied, limiting the ability to constrain the physical mechanisms governing albedo-related heating at the site. [User-stated conditions: BQ08_F001]\n\nThe provided evidence derives from model simulations and aggregated historical transitions across broad regions of India, rather than site-specific measurements in a semi-arid climate. Spatial transfer is blocked due to insufficient query spatial data for relation-family translation. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 7,8, Claim P000004_CL002; # Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 7,8, Claim P000004_CL003; # Global and Planetary Change (2008), pp. 6, Claim P000005_CL001]\n\nWhile barren land to shrubland/grassland conversion and grassland to cropland conversion both lead to cooling, savanna to forest conversion produces warming, demonstrating that increased vegetation cover or structural changes can yield opposite thermal outcomes depending on the baseline surface properties. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 9, Claim P000004_CL006; # Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 9, Claim P000004_CL004; # Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 8, Claim P000004_CL005]\n\nHistorical land cover changes between 2002 and 2015 show spatially divergent temperature responses, with warming in central/eastern India contrasting with cooling in western/northern/southern/lower central India, indicating that regional energy balance responses to similar broad-scale transitions are not uniform. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 7,8, Claim P000004_CL003; # Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 7,8, Claim P000004_CL002]",
+  "prompt_versions": {
+    "query_parse": "v3",
+    "final_synthesis": "v4"
+  },
+  "models": {
+    "generation": "qwen3.6:27b",
+    "embedding": {
+      "model": "qwen3-embedding:4b",
+      "dimension": 2048,
+      "normalize": true
+    }
+  },
+  "state_alias_registry_version": "0.3",
+  "effective_parameters": {
+    "ollama": {
+      "model": "qwen3.6:27b",
+      "structured_output": true,
+      "stages": {
+        "query_parse": {
+          "temperature": 0.0,
+          "thinking": "no"
+        },
+        "final_synthesis": {
+          "temperature": 0.0,
+          "thinking": "low"
+        },
+        "final_synthesis_complex": {
+          "temperature": 0.0,
+          "thinking": "medium"
+        }
+      }
+    },
+    "embeddings": {
+      "model": "qwen3-embedding:4b",
+      "dimension": 2048,
+      "normalize": true
+    },
+    "state_mapping": {
+      "top_k": 5,
+      "seed_top_k": 5,
+      "candidate_margin": 0.05
+    },
+    "context_retrieval": {
+      "ann_top_k": 100,
+      "rerank_top_k": 30,
+      "notion_weight_alpha": 0.35,
+      "missing_coverage_penalty_lambda": 0.25,
+      "domain_weights": {
+        "spatial_configuration": 1.0,
+        "land_surface": 1.0,
+        "hydrology": 1.0,
+        "atmosphere": 1.0,
+        "climate": 1.0,
+        "substrate_terrain": 1.0,
+        "other": 0.5
+      },
+      "min_context_score": null
+    },
+    "conditioning": {
+      "weight_beta": 0.25,
+      "min_known_conditioning_score": null
+    },
+    "mechanism_retrieval": {
+      "claim_semantic_top_k": 100,
+      "transition_top_k": 50,
+      "candidate_claim_top_k": 200
+    },
+    "claim_ranking": {
+      "weights": {
+        "context": 0.45,
+        "mechanism": 0.2,
+        "intervention": 0.15,
+        "endpoint": 0.2
+      }
+    },
+    "path_search": {
+      "max_path_length": 4,
+      "beam_width": 40,
+      "max_paths": 20,
+      "cross_edge_context_threshold": null,
+      "path_length_penalty": 0.08,
+      "tie_margin": 0.02
+    },
+    "synthesis": {
+      "top_paths": 8,
+      "max_claims": 24,
+      "max_source_blocks_per_claim": 2,
+      "evidence_input_budget_tokens": 16000,
+      "hard_llm_input_budget_tokens": 20000
+    },
+    "spatial": {
+      "directional_persistence_threshold": 0.55,
+      "spatial_transfer_min_score": null,
+      "sector_quantile": 0.33,
+      "terrain_barrier_relief_m": 300,
+      "terrain_barrier_search_km": 50,
+      "terrain_barrier_min_fraction": 0.5
+    },
+    "contradictions": {
+      "per_focal_claim_top_k": 3
+    },
+    "evidence_selection": {
+      "direct_weight": 0.7,
+      "query_weight": 0.3,
+      "results_section_bonus": 0.05,
+      "discussion_section_bonus": 0.02
+    }
+  },
+  "warnings": [
+    "QUERY_COMPARATIVE_ENDPOINTS_DISCARDED",
+    "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT"
+  ]
+}

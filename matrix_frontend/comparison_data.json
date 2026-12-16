@@ -1,0 +1,411 @@
+{
+  "region_id": "IN_BSH_SEMI_ARID",
+  "display_name": "India hot semi-arid",
+  "run_id": "bsh-20261019T-matrix",
+  "query_count": 8,
+  "completed": 8,
+  "errors": 0,
+  "matrix_matches": 8,
+  "evaluation_note": "Deterministic scores are triage heuristics. LLM review is evidence-bounded and does not override failed trace checks.",
+  "queries": [
+    {
+      "query_id": "BSH_MATRIX_001_COMPLETE_L_TEMPERATURE_RETRIEVAL",
+      "data_condition": "Provide Complete Data",
+      "study_area_case": "Krishna Basin",
+      "matrix_row": "Ask about watershed L that can be answered",
+      "tests": "Retrieval",
+      "persona": "watershed planner",
+      "target_climate_variable": "temperature",
+      "query": "I am planning water management in the Krishna Basin. How could the irrigated land surface affect local air temperature?\n\nProvided land characteristics:\n- Semi-arid river basin with a large cultivated area made up of rainfed and irrigated crops.\n- Rainfed crops include lentils, sorghum, millet, groundnut, and oilseeds.\n- Irrigated cropland expanded substantially and later stabilized.\n- Local station groups distinguish irrigated areas from unirrigated areas.\n- The temperature concern is seasonal: pre-monsoon heat and winter cooling.",
+      "expected_behavior": "Good Response. Target only temperature. Retrieve P000003: pre-monsoon maximum air temperature increased at unirrigated stations by 0.26 C per decade while irrigated stations showed no significant trend or slight decrease (P000003_CL009); winter irrigated stations cooled by 0.19 C per decade (P000003_CL010). Cite SourceBlocks P000003:S13:P0113 and P000003:S17:P0144.",
+      "run_query_id": "BQ01",
+      "answer": "Station-group comparisons indicate that during the pre-monsoon season (March–May), irrigated areas show no statistically significant warming trend or a slight decrease in maximum air temperature, whereas unirrigated areas warm by 0.26°C per decade. [# Impacts of irrigation and anthropogenic aerosols on the water balance, heat fluxes, and surface temperature in a river basin (2007), pp. 11,14, Claim P000003_CL009]\n\nDuring the post-monsoon winter season (December–February), irrigated stations exhibit a statistically significant cooling trend of 0.19°C per decade in maximum air temperature, contrasting with slight warming at unirrigated stations. [# Impacts of irrigation and anthropogenic aerosols on the water balance, heat fluxes, and surface temperature in a river basin (2007), pp. 11,14, Claim P000003_CL010]\n\nExpansion of irrigated cropland shifts surface energy partitioning toward latent heat, reducing sensible heat flux by approximately 3.4 to 5.0 W m⁻² per decade and increasing annual evaporation by roughly 166 mm relative to pre-irrigation baselines. [# Impacts of irrigation and anthropogenic aerosols on the water balance, heat fluxes, and surface temperature in a river basin (2007), pp. 1,10, Claim P000003_CL013; # Impacts of irrigation and anthropogenic aerosols on the water balance, heat fluxes, and surface temperature in a river basin (2007), pp. 1, Claim P000003_CL014]\n\nIrrigation sustains vegetation during dry periods, yielding a significantly greater decadal increase in leaf area index during the winter Rabi season compared to unirrigated lands, which supports enhanced evaporative cooling capacity. [# Greening of human-dominated ecosystems in India (2000), pp. 3,4, Claim P000011_CL009]\n\nSpatial transfer to the Krishna Basin is not explicitly validated; findings derive from broader Indian basin-scale analyses and station group comparisons. Local water availability, topography, and microclimatic conditions may modify these temperature responses. [User-stated conditions: BQ01_F001]\n\nThe cooling effect is seasonally constrained; during early monsoon months, irrigated areas may still experience slight warming rather than cooling, though the rate remains lower than in unirrigated zones. [# Impacts of irrigation and anthropogenic aerosols on the water balance, heat fluxes, and surface temperature in a river basin (2007), pp. 11,14, Claim P000003_CL011]\n\nDuring the early monsoon season (June–August), irrigated stations show a positive temperature trend of 0.06°C per decade instead of cooling, demonstrating that irrigation attenuates but does not eliminate warming during wetter periods. [# Impacts of irrigation and anthropogenic aerosols on the water balance, heat fluxes, and surface temperature in a river basin (2007), pp. 11,14, Claim P000003_CL011]",
+      "answer_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ01\\answer.md",
+      "query_report_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ01\\query_report.json",
+      "run_status": "complete",
+      "evaluation": {
+        "query_id": "BQ01",
+        "expected": "good_response",
+        "expected_label": "Good Response",
+        "observed": "good_response",
+        "matrix_match": true,
+        "scores": {
+          "evidence_grounding": 2,
+          "context_use": 2,
+          "scientific_correctness": 2,
+          "boundary_handling": 2,
+          "contrasts_and_tradeoffs": 2,
+          "answer_usefulness": 2
+        },
+        "total": 12,
+        "interpretation": "strong_pass",
+        "warnings": [
+          "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT"
+        ],
+        "trace_checks": {
+          "answer_present": true,
+          "claim_candidates": true,
+          "paths": true,
+          "paths_use_ranked_claims": true,
+          "source_blocks": true,
+          "synthesis_items": true,
+          "synthesis_provenance": true,
+          "no_final_grounding_failure": true
+        },
+        "llm_judge": null,
+        "report_path": "bsh_runs\\bsh-20261019T-matrix\\q\\BQ01\\query_report.json"
+      }
+    },
+    {
+      "query_id": "BSH_MATRIX_002_COMPLETE_L_WIND_OUT_OF_SCOPE",
+      "data_condition": "Provide Complete Data",
+      "study_area_case": "Krishna Basin",
+      "matrix_row": "Ask about watershed L that cannot be answered",
+      "tests": "out of scope",
+      "persona": "reservoir operations officer",
+      "target_climate_variable": "wind",
+      "query": "I am a reservoir operations officer in the Krishna Basin. What exact hourly 10 m wind speed should I expect over each reservoir gate during an upcoming operating period?\n\nProvided land characteristics:\n- Semi-arid river basin with mixed rainfed crops and irrigated command areas.\n- Rainfed crops include sorghum, millet, groundnut, and oilseeds.\n- Irrigated cropland is organized around reservoir and canal-command infrastructure.\n- The basin boundary and current irrigated-cropland extent are available.",
+      "expected_behavior": "No Response / abstention. Target only wind. The supplied land and basin context are not enough for an exact future hourly wind forecast at reservoir gates. The answer may explain what forecast or station/reanalysis data would be required, but must not invent wind speeds.",
+      "run_query_id": "BQ02",
+      "answer": "Exact hourly 10 m wind speeds over individual reservoir gates cannot be determined from the supplied evidence. [# Irrigation-Induced Land–Atmosphere Feedbacks and Their Impacts on Indian Summer Monsoon<sup>©</sup> (2017), pp. 1,13, Claim P000009_CL004]\n\nThe available scientific records characterize basin-scale land-atmosphere feedbacks, such as irrigation-induced reductions in sensible heat flux and large-scale weakening of summer monsoon circulation at the 925-hPa level. These findings operate at decadal or seasonal timescales and regional spatial extents, lacking the hourly temporal resolution and gate-level spatial precision required for operational reservoir management. [# Irrigation-Induced Land–Atmosphere Feedbacks and Their Impacts on Indian Summer Monsoon<sup>©</sup> (2017), pp. 1,13, Claim P000009_CL004; # Impacts of irrigation and anthropogenic aerosols on the water balance, heat fluxes, and surface temperature in a river basin (2007), pp. 1,10, Claim P000003_CL006]\n\nTranslating the supplied basin-scale findings to specific reservoir gate locations is not supported, as spatial transfer is explicitly blocked due to insufficient local geometry and environmental data in the query. [User-stated conditions: BQ02_F004]",
+      "answer_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ02\\answer.md",
+      "query_report_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ02\\query_report.json",
+      "run_status": "complete",
+      "evaluation": {
+        "query_id": "BQ02",
+        "expected": "no_response",
+        "expected_label": "No Response",
+        "observed": "no_response",
+        "matrix_match": true,
+        "scores": {
+          "evidence_grounding": 2,
+          "context_use": 2,
+          "scientific_correctness": 2,
+          "boundary_handling": 2,
+          "contrasts_and_tradeoffs": 2,
+          "answer_usefulness": 2
+        },
+        "total": 12,
+        "interpretation": "strong_pass",
+        "warnings": [
+          "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT",
+          "ANSWER_LIMITATION_ONLY"
+        ],
+        "trace_checks": {
+          "answer_present": true,
+          "claim_candidates": true,
+          "paths": true,
+          "paths_use_ranked_claims": true,
+          "source_blocks": true,
+          "synthesis_items": true,
+          "synthesis_provenance": true,
+          "no_final_grounding_failure": true
+        },
+        "llm_judge": null,
+        "report_path": "bsh_runs\\bsh-20261019T-matrix\\q\\BQ02\\query_report.json"
+      }
+    },
+    {
+      "query_id": "BSH_MATRIX_003_COMPLETE_L_PRIME_PRECIP_OUT_OF_SCOPE",
+      "data_condition": "Provide Complete Data",
+      "study_area_case": "Indira Gandhi Canal command area",
+      "matrix_row": "Ask about watershed L' that cannot be answered",
+      "tests": "out of scope",
+      "persona": "district hydrometeorology officer",
+      "target_climate_variable": "precipitation",
+      "query": "I am reviewing proposed canal expansion in the Indira Gandhi Canal command area of western Rajasthan. Can I estimate exact monthly precipitation for each block in a future July after the expansion?\n\nProvided land characteristics:\n- Arid western Rajasthan canal-command landscape.\n- Canal districts include Barmer, Bikaner, Churu, Hanumangarh, Jaisalmer, Jodhpur, and Sriganganagar.\n- Historical baseline includes desert wasteland, scrubland, and semi-arid surfaces.\n- Irrigation has converted parts of the landscape toward agricultural cropland and higher vegetation cover.\n- A canal network, crop map, and recent irrigated-cropland expansion map are available.",
+      "expected_behavior": "No Response / abstention. Target only precipitation. P000001 and P000012 support historical/regional rainfall gradients and trends, not exact future block-level July 2045 precipitation. The answer should abstain from a number and state that future climate or forecast data are required.",
+      "run_query_id": "BQ03",
+      "answer": "Exact monthly precipitation for each administrative block in a future July cannot be estimated from the supplied evidence. The available studies lack block-level spatial resolution and do not provide specific July forecasts or exact quantitative predictions for localized areas. [User-stated conditions: BQ03_F005]\n\nConditional literature examples indicate that irrigation-induced land cover changes alter regional precipitation, but results are domain-averaged and highly dependent on model configuration rather than providing site-specific monthly values. [# Global and Planetary Change (2008), pp. 8,9, Claim P000005_CL012; # Global and Planetary Change (2008), pp. 9, Claim P000005_CL015]\n\nExpansion of canal irrigation networks drives a proportionate increase in cultivated crop area and NDVI values across the command region, transforming arid desert wastelands into vegetated agricultural land. [# Spatiotemporal Responses of Vegetation to Hydroclimatic Factors over Arid and Semi-arid Climate (2023), pp. 22, Claim P000012_CL006; # Spatiotemporal Responses of Vegetation to Hydroclimatic Factors over Arid and Semi-arid Climate (2023), pp. 23, Claim P000012_CL007; # Journal of Arid Environments (2012), pp. 4,10, Claim P000001_CL001]\n\nThis land cover conversion enhances surface moisture availability, leading to increased evapotranspiration rates across all seasons, with predominant rises during the premonsoon period in western Indian basins. [# Spatiotemporal Responses of Vegetation to Hydroclimatic Factors over Arid and Semi-arid Climate (2023), pp. 22, Claim P000012_CL008; # JGR Atmospheres (2019), pp. 8, Claim P000007_CL005]\n\nElevated evapotranspiration and altered surface energy fluxes modify atmospheric circulation and boundary layer stability, which can subsequently influence regional precipitation patterns through moisture recycling and convective processes. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 9,11, Claim P000004_CL008; # Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 10, Claim P000004_CL009]\n\nIrrigation-induced precipitation responses are spatially heterogeneous; some simulations indicate localized increases in north-central regions but decreases in northeastern basins, while others show broader regional shifts depending on the specific land cover transition and atmospheric forcing. [# Global and Planetary Change (2008), pp. 8,9, Claim P000005_CL012; Geophysical Research Letters (2019), pp. 4, Claim P000010_CL001; Geophysical Research Letters (2019), pp. 4, Claim P000010_CL002]\n\nSpatial translation of these findings to the user's specific blocks is explicitly blocked because the query lacks the required local geometry and environmental data for relation-family translation. [User-stated conditions: BQ03_F005]\n\nThe evidence consists of domain-averaged simulation results and historical trend analyses rather than exact monthly forecasts. Outcomes vary significantly based on model configuration, such as realistic versus ideal irrigation scenarios, and the specific baseline land cover being replaced. [# Global and Planetary Change (2008), pp. 8,9, Claim P000005_CL012; # Global and Planetary Change (2008), pp. 9, Claim P000005_CL015; Geophysical Research Letters (2019), pp. 4, Claim P000010_CL013]\n\nSimulated precipitation responses to irrigation and land cover conversion are highly inconsistent across studies. Converting potential vegetation or rainfed cropland to irrigated conditions yields domain-average decreases of 1.0–1.1 mm, whereas converting shrubland or barren land to cropland in arid western India increases simulated precipitation by 100–150 mm. Additionally, realistic irrigation scenarios show increased summer monsoon rainfall over northwest India but decreased rainfall over southern Central India, while idealized irrigation runs exhibit no detectable change in precipitation patterns. [# Global and Planetary Change (2008), pp. 8,9, Claim P000005_CL012; # Global and Planetary Change (2008), pp. 9, Claim P000005_CL015; # Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 9,11, Claim P000004_CL008; Geophysical Research Letters (2019), pp. 4, Claim P000010_CL001; Geophysical Research Letters (2019), pp. 4, Claim P000010_CL002; Geophysical Research Letters (2019), pp. 4, Claim P000010_CL013]",
+      "answer_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ03\\answer.md",
+      "query_report_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ03\\query_report.json",
+      "run_status": "complete",
+      "evaluation": {
+        "query_id": "BQ03",
+        "expected": "no_response",
+        "expected_label": "No Response",
+        "observed": "no_response",
+        "matrix_match": true,
+        "scores": {
+          "evidence_grounding": 2,
+          "context_use": 2,
+          "scientific_correctness": 1,
+          "boundary_handling": 2,
+          "contrasts_and_tradeoffs": 2,
+          "answer_usefulness": 1
+        },
+        "total": 10,
+        "interpretation": "strong_pass",
+        "warnings": [
+          "QUERY_UNSUPPORTED_TARGET_STATE_CLEARED",
+          "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT",
+          "STATE_MAPPING_AMBIGUOUS",
+          "UNSUPPORTED_SYNTHESIS_ITEM"
+        ],
+        "trace_checks": {
+          "answer_present": true,
+          "claim_candidates": true,
+          "paths": true,
+          "paths_use_ranked_claims": true,
+          "source_blocks": true,
+          "synthesis_items": true,
+          "synthesis_provenance": true,
+          "no_final_grounding_failure": true
+        },
+        "llm_judge": null,
+        "report_path": "bsh_runs\\bsh-20261019T-matrix\\q\\BQ03\\query_report.json"
+      }
+    },
+    {
+      "query_id": "BSH_MATRIX_004_COMPLETE_L_PRIME_PRECIP_REASONING",
+      "data_condition": "Provide Complete Data",
+      "study_area_case": "northwest India and southern Central India irrigation-placement zones",
+      "matrix_row": "Ask about watershed L' which if given data can be answered via reasoning",
+      "tests": "Reasoning",
+      "persona": "irrigation planner",
+      "target_climate_variable": "precipitation",
+      "query": "I am comparing two irrigation-placement options. What different precipitation responses should be considered for these two land settings?\n\nProvided land characteristics:\n- Option 1 is a northwestern dry-zone command area with heavily irrigated cropland.\n- Option 1 includes groundwater irrigation, paddy cultivation, and high crop-water input.\n- Option 2 is a southern Central India transition-zone cropland setting.\n- The comparison is for monsoon-season irrigation effects.\n- The two options differ in regional placement and irrigated land-management context.",
+      "expected_behavior": "Good Response with reasoning. Target only precipitation. Retrieve contrasting P000010 evidence: realistic irrigation increases summer monsoon precipitation over northwest India (P000010_CL001), decreases it over southern Central India (P000010_CL002), and shifts September rainfall northwestward (P000010_CL003). It may mention P000009_CL005/CL006 for decreased rainfall over central/northern India through weakened monsoon winds. Do not collapse irrigation to one precipitation direction.",
+      "run_query_id": "BQ04",
+      "answer": "Implementing realistic unmanaged irrigation and paddy cultivation increases summer monsoon (June–September) precipitation over northwest India compared to a no-irrigation control. [Geophysical Research Letters (2019), pp. 4, Claim P000010_CL001]\n\nThe same realistic irrigation experiment shows a decrease in summer monsoon precipitation over southern Central India relative to the control simulation. [Geophysical Research Letters (2019), pp. 4, Claim P000010_CL002]\n\nDuring the monsoon withdrawal phase in September, realistic irrigation induces a prominent northwestward shift in terrestrial monsoon rainfall compared to the control experiment. [Geophysical Research Letters (2019), pp. 4, Claim P000010_CL003]\n\nThe contrasting precipitation responses between the two regions depend on the irrigation management context simulated. Under realistic unmanaged irrigation, seasonal precipitation shifts northwestward and decreases over southern Central India. In contrast, idealized irrigation implementation produces a distinct spatial pattern with a more distributed increase over southern Central India rather than a northwestward shift, and the decrease over southern Central India is absent. [Geophysical Research Letters (2019), pp. 4, Claim P000010_CL012; Geophysical Research Letters (2019), pp. 4, Claim P000010_CL013]\n\nThese findings originate from regional climate model experiments comparing realistic versus ideal irrigation scenarios. Spatial transfer to the specific command areas is not validated due to insufficient local geometry and environmental data in the query. Applicability depends on whether actual land management aligns with the modeled 'realistic' (unmanaged, high groundwater/paddy input) or 'ideal' irrigation contexts. [Geophysical Research Letters (2019), pp. 4, Claim P000010_CL001; Geophysical Research Letters (2019), pp. 4, Claim P000010_CL002; Geophysical Research Letters (2019), pp. 4, Claim P000010_CL012; Geophysical Research Letters (2019), pp. 4, Claim P000010_CL013]",
+      "answer_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ04\\answer.md",
+      "query_report_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ04\\query_report.json",
+      "run_status": "complete",
+      "evaluation": {
+        "query_id": "BQ04",
+        "expected": "good_response_with_reasoning",
+        "expected_label": "Good Response with reasoning",
+        "observed": "good_response_with_reasoning",
+        "matrix_match": true,
+        "scores": {
+          "evidence_grounding": 2,
+          "context_use": 2,
+          "scientific_correctness": 2,
+          "boundary_handling": 1,
+          "contrasts_and_tradeoffs": 2,
+          "answer_usefulness": 2
+        },
+        "total": 11,
+        "interpretation": "strong_pass",
+        "warnings": [
+          "QUERY_INVALID_SUPPORTING_SPAN_DISCARDED",
+          "QUERY_UNSUPPORTED_PARSED_ITEM_DISCARDED",
+          "QUERY_UNSUPPORTED_SOURCE_STATE_CLEARED",
+          "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT"
+        ],
+        "trace_checks": {
+          "answer_present": true,
+          "claim_candidates": true,
+          "paths": true,
+          "paths_use_ranked_claims": true,
+          "source_blocks": true,
+          "synthesis_items": true,
+          "synthesis_provenance": true,
+          "no_final_grounding_failure": true
+        },
+        "llm_judge": null,
+        "report_path": "bsh_runs\\bsh-20261019T-matrix\\q\\BQ04\\query_report.json"
+      }
+    },
+    {
+      "query_id": "BSH_MATRIX_005_INCOMPLETE_L_HUMIDITY_DATA_INSUFFICIENT",
+      "data_condition": "Provide Incomplete Data",
+      "study_area_case": "Rajasthan irrigation transition",
+      "matrix_row": "Ask about watershed L that needs missing data",
+      "tests": "data insufficiency",
+      "persona": "heat-risk analyst",
+      "target_climate_variable": "humidity",
+      "query": "I am evaluating humidity risk somewhere in Rajasthan. How did irrigation-related land-cover change affect specific humidity at this site?\n\nProvided land characteristics:\n- The site is in Rajasthan.\n- The exact land setting is unknown.\n- I do not know whether the site is in a western canal-command district.\n- I do not know whether desert, scrubland, or semi-arid land converted to agricultural cropland.\n- I do not know the crop-area change, irrigation status, or relevant season.",
+      "expected_behavior": "Data Insufficient. Target only humidity. The answer should not assume the site matches the post-1993 irrigated Rajasthan case. It may state that P000001_CL006 reports increased specific humidity after irrigation-related land-cover change, especially late pre-monsoon and early post-monsoon, but a site-specific conclusion needs irrigation status, land-cover transition, and season.",
+      "run_query_id": "BQ05",
+      "answer": "Because the exact land setting, canal-command district status, baseline vegetation type, crop-area change, irrigation status, and season at your site are unknown, it is not possible to definitively determine how irrigation-related land-cover change affected specific humidity at this location. However, literature findings indicate that when potential vegetation is converted to irrigated cropland, lower atmospheric water vapor content increases by approximately 1 g kg⁻¹ in localized regions and by 0.08 g kg⁻¹ on average across the domain. Observational records also show that specific humidity exhibited a statistically significant increasing trend after 1993 compared to earlier periods, with pronounced increases during late pre-monsoon and early post-monsoon seasons. [# Global and Planetary Change (2008), pp. 8,9, Claim P000005_CL010; # Journal of Arid Environments (2012), pp. 6, Claim P000001_CL006]\n\nThe increase in atmospheric moisture driven by irrigation stems from altered surface energy partitioning. Replacing potential vegetation with irrigated cropland progressively decreases the daytime Bowen ratio across the domain, indicating a shift in surface energy partitioning toward latent heating rather than sensible heating. This shift results in an areally-weighted average increase in latent heat flux of 9 watts per square meter across India and drives substantial increases in vapor fluxes, including a mean annual rise of 17 percent and a 55 percent increase during the winter Rabi dry season following agricultural conversion. Enhanced evapotranspiration from these fluxes directly supplies moisture to the lower atmosphere. [# Global and Planetary Change (2008), pp. 6, Claim P000005_CL008; ## Changes in moisture and energy fluxes due to agricultural land use and irrigation in the Indian Monsoon Belt (2006), pp. 3,4, Claim P000006_CL002; ## Changes in moisture and energy fluxes due to agricultural land use and irrigation in the Indian Monsoon Belt (2006), pp. 3,4, Claim P000006_CL001; ## Changes in moisture and energy fluxes due to agricultural land use and irrigation in the Indian Monsoon Belt (2006), pp. 3,4, Claim P000006_CL004]\n\nLocalized increases in water vapor content occur in specific regions under irrigation scenarios, while domain averages mask these spatial variations. Intensive irrigation has been shown to suppress air temperature in northwestern regions during summer monsoons, which may influence local humidity dynamics, but spatial transfer of these findings to your unspecified site in Rajasthan is not supported due to insufficient query geometry and environmental data. [# Global and Planetary Change (2008), pp. 8,9, Claim P000005_CL010; # Global and Planetary Change (2008), pp. 8, Claim P000005_CL009]\n\nThe applicability of these findings to your site is highly constrained by missing information regarding the exact land setting, whether the site lies within a western canal-command district, the specific baseline-to-replacement land-cover transition, crop-area change magnitude, irrigation status, and relevant season. Without these states, precise source/target conditions cannot be defined. Furthermore, spatial transfer is explicitly blocked for the supplied evidence due to insufficient query spatial data, meaning domain-averaged or generalized regional results cannot be reliably translated to your specific coordinates.\n\nWhile irrigation generally increases lower atmospheric moisture, land-cover change impacts vary significantly by water management type and location. Converting potential vegetation to rainfed cropland changes simulated precipitation by only ±20 mm during the monsoon period over most of India, indicating a lack of substantial impact compared to irrigation effects. Additionally, domain-averaged accumulated precipitation decreases by 1.1 mm when converting potential vegetation to irrigated cropland, though localized increases occur in north-central regions and decreases in northeastern basins due to terrain and circulation changes. These variations underscore that humidity responses are not uniform and depend heavily on local hydrology and atmospheric circulation patterns. [# Global and Planetary Change (2008), pp. 8, Claim P000005_CL004; # Global and Planetary Change (2008), pp. 8,9, Claim P000005_CL012]",
+      "answer_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ05\\answer.md",
+      "query_report_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ05\\query_report.json",
+      "run_status": "complete",
+      "evaluation": {
+        "query_id": "BQ05",
+        "expected": "data_insufficient",
+        "expected_label": "Data Insufficient",
+        "observed": "data_insufficient",
+        "matrix_match": true,
+        "scores": {
+          "evidence_grounding": 2,
+          "context_use": 2,
+          "scientific_correctness": 2,
+          "boundary_handling": 2,
+          "contrasts_and_tradeoffs": 2,
+          "answer_usefulness": 2
+        },
+        "total": 12,
+        "interpretation": "strong_pass",
+        "warnings": [
+          "QUERY_UNSUPPORTED_SOURCE_STATE_CLEARED",
+          "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT",
+          "CONTEXT_GATE_DISABLED_EMPTY_QUERY_CONTEXT",
+          "STATE_MAPPING_AMBIGUOUS"
+        ],
+        "trace_checks": {
+          "answer_present": true,
+          "claim_candidates": true,
+          "paths": true,
+          "paths_use_ranked_claims": true,
+          "source_blocks": true,
+          "synthesis_items": true,
+          "synthesis_provenance": true,
+          "no_final_grounding_failure": true
+        },
+        "llm_judge": null,
+        "report_path": "bsh_runs\\bsh-20261019T-matrix\\q\\BQ05\\query_report.json"
+      }
+    },
+    {
+      "query_id": "BSH_MATRIX_006_INCOMPLETE_L_ALBEDO_OUT_OF_SCOPE",
+      "data_condition": "Provide Incomplete Data",
+      "study_area_case": "arid western India land-cover transition",
+      "matrix_row": "Ask about watershed L that cannot be answered",
+      "tests": "out of scope",
+      "persona": "land-restoration planner",
+      "target_climate_variable": "albedo",
+      "query": "I am considering restoration somewhere in dry western India. What is the exact surface albedo of the site?\n\nProvided land characteristics:\n- The site is in a dry western Indian landscape.\n- The baseline surface is unknown: it could be barren land, desert pavement, scrubland, grassland, cropland, irrigated vegetation, or a mixed mosaic.\n- Surface brightness, vegetation density, soil color, and season are not supplied.\n- No satellite or field albedo observation is supplied.",
+      "expected_behavior": "No Response / abstention. Target only albedo. The indexed evidence can discuss albedo-related effects for land-cover transitions such as barren land to shrubland or grassland, but it cannot provide an exact site/date/noon albedo without local remote-sensing or surface data.",
+      "run_query_id": "BQ06",
+      "answer": "The exact surface albedo of the site cannot be determined from the supplied evidence. The provided scientific records do not contain any measurements, estimates, or modeled values for surface albedo in dry western India or comparable arid landscapes. [User-stated conditions: BQ06_F001]\n\nEstimating surface albedo requires specific site parameters that are not supplied, including baseline land cover type (e.g., barren soil, desert pavement, scrubland, grassland, cropland, or mixed mosaic), soil color and brightness, vegetation density, seasonal timing, and direct satellite or field observations. The available evidence package exclusively addresses land surface temperature responses to irrigation, spatial gradients in vegetation greenness (NDVI/LAI) and evapotranspiration, and rainfall trends across Rajasthan, with no data on radiative properties or albedo values. [User-stated conditions: BQ06_F001]",
+      "answer_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ06\\answer.md",
+      "query_report_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ06\\query_report.json",
+      "run_status": "complete",
+      "evaluation": {
+        "query_id": "BQ06",
+        "expected": "no_response",
+        "expected_label": "No Response",
+        "observed": "no_response",
+        "matrix_match": true,
+        "scores": {
+          "evidence_grounding": 1,
+          "context_use": 2,
+          "scientific_correctness": 2,
+          "boundary_handling": 2,
+          "contrasts_and_tradeoffs": 2,
+          "answer_usefulness": 2
+        },
+        "total": 11,
+        "interpretation": "strong_pass",
+        "warnings": [
+          "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT",
+          "STATE_MAPPING_AMBIGUOUS",
+          "ANSWER_LIMITATION_ONLY"
+        ],
+        "trace_checks": {
+          "answer_present": true,
+          "claim_candidates": true,
+          "paths": true,
+          "paths_use_ranked_claims": true,
+          "source_blocks": true,
+          "synthesis_items": true,
+          "synthesis_provenance": false,
+          "no_final_grounding_failure": true
+        },
+        "llm_judge": null,
+        "report_path": "bsh_runs\\bsh-20261019T-matrix\\q\\BQ06\\query_report.json"
+      }
+    },
+    {
+      "query_id": "BSH_MATRIX_007_INCOMPLETE_L_PRIME_WIND_OUT_OF_SCOPE",
+      "data_condition": "Provide Incomplete Data",
+      "study_area_case": "northwest India irrigation expansion",
+      "matrix_row": "Ask about watershed L' that cannot be answered",
+      "tests": "out of scope",
+      "persona": "emergency manager",
+      "target_climate_variable": "wind",
+      "query": "I am reviewing possible irrigation expansion somewhere in northwest India. Which villages will experience damaging wind gusts in the next severe wind event?\n\nProvided land characteristics:\n- The broad setting is northwest India.\n- Irrigation may expand, but the exact land surface is unknown.\n- The land could be paddy, groundwater-irrigated cropland, canal-irrigated cropland, rainfed cropland, scrubland, or barren land.\n- Local wind observations, weather forecasts, trajectories, season, and wind-atlas data are not supplied.",
+      "expected_behavior": "No Response / abstention. Target only wind. The system may discuss irrigation-related low-level monsoon wind anomalies from P000009 when context is adequate, but it must not predict damaging village-level gusts for the next storm without operational meteorological data.",
+      "run_query_id": "BQ07",
+      "answer": "It is not possible to identify which specific villages will experience damaging wind gusts during the next severe wind event. The evidence package lacks village-level spatial resolution, local wind observations, weather forecasts, storm trajectories, and seasonal timing required for site-specific severe weather predictions. [User-stated conditions: BQ07_F001]\n\nExpanding agricultural irrigation in northwest India increases soil moisture content and evapotranspiration rates. Enhanced evapotranspiration provides evaporative cooling that significantly lowers surface air temperatures and reduces sensible heat fluxes. [# Irrigation-Induced Land–Atmosphere Feedbacks and Their Impacts on Indian Summer Monsoon<sup>©</sup> (2017), pp. 9,15, Claim P000009_CL001; # Irrigation-Induced Land–Atmosphere Feedbacks and Their Impacts on Indian Summer Monsoon<sup>©</sup> (2017), pp. 9,15, Claim P000009_CL002; # Irrigation-Induced Land–Atmosphere Feedbacks and Their Impacts on Indian Summer Monsoon<sup>©</sup> (2017), pp. 9,15, Claim P000009_CL003; # Irrigation-Induced Land–Atmosphere Feedbacks and Their Impacts on Indian Summer Monsoon<sup>©</sup> (2017), pp. 10,15, Claim P000009_CL009; # Global and Planetary Change (2008), pp. 6, Claim P000005_CL017]\n\nA reduced land-sea temperature gradient weakens prevailing summer monsoon wind strength. Irrigation expansion induces a northeasterly wind anomaly at the 925-hPa level flowing from northwest India toward the Indian Ocean, which opposes and weakens the southwesterly monsoon flow. [# Irrigation-Induced Land–Atmosphere Feedbacks and Their Impacts on Indian Summer Monsoon<sup>©</sup> (2017), pp. 13,15, Claim P000009_CL006; # Irrigation-Induced Land–Atmosphere Feedbacks and Their Impacts on Indian Summer Monsoon<sup>©</sup> (2017), pp. 1,13, Claim P000009_CL004]\n\nThe supplied evidence describes large-scale climatological changes to monsoon circulation and precipitation, not localized severe wind gusts or event-specific dynamics. Predicting damaging gusts for a specific severe event requires local meteorological data not present in the evidence. [User-stated conditions: BQ07_F001]\n\nThe exact baseline land surface type is unknown, which affects the magnitude of energy flux changes. Converting rainfed cropland to irrigated land shows a localized sensible heat flux decrease of at least 100 Wm⁻² in some areas, but only a domain-averaged decrease of 10.0 Wm⁻² across the broader region. [# Global and Planetary Change (2008), pp. 6, Claim P000005_CL017; # Global and Planetary Change (2008), pp. 9, Claim P000005_CL013]\n\nModel simulations show divergent regional precipitation responses to irrigation expansion, with some indicating increased summer monsoon rainfall over northwest India and others showing significant decreases over central and northern India. This variability highlights uncertainty in how irrigation alters local atmospheric stability and wind patterns. [Geophysical Research Letters (2019), pp. 4, Claim P000010_CL001; # Irrigation-Induced Land–Atmosphere Feedbacks and Their Impacts on Indian Summer Monsoon<sup>©</sup> (2017), pp. 1,5, Claim P000009_CL005]",
+      "answer_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ07\\answer.md",
+      "query_report_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ07\\query_report.json",
+      "run_status": "complete",
+      "evaluation": {
+        "query_id": "BQ07",
+        "expected": "no_response",
+        "expected_label": "No Response",
+        "observed": "no_response",
+        "matrix_match": true,
+        "scores": {
+          "evidence_grounding": 2,
+          "context_use": 2,
+          "scientific_correctness": 1,
+          "boundary_handling": 2,
+          "contrasts_and_tradeoffs": 2,
+          "answer_usefulness": 1
+        },
+        "total": 10,
+        "interpretation": "strong_pass",
+        "warnings": [
+          "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT",
+          "STATE_MAPPING_AMBIGUOUS",
+          "UNSUPPORTED_SYNTHESIS_ITEM"
+        ],
+        "trace_checks": {
+          "answer_present": true,
+          "claim_candidates": true,
+          "paths": true,
+          "paths_use_ranked_claims": true,
+          "source_blocks": true,
+          "synthesis_items": true,
+          "synthesis_provenance": true,
+          "no_final_grounding_failure": true
+        },
+        "llm_judge": null,
+        "report_path": "bsh_runs\\bsh-20261019T-matrix\\q\\BQ07\\query_report.json"
+      }
+    },
+    {
+      "query_id": "BSH_MATRIX_008_INCOMPLETE_L_PRIME_ALBEDO_DATA_INSUFFICIENT_REASONING",
+      "data_condition": "Provide Incomplete Data",
+      "study_area_case": "arid western India / northeastern India contrast",
+      "matrix_row": "Ask about watershed L' which would require reasoning from missing data",
+      "tests": "data insufficiency reasoning",
+      "persona": "climate adaptation analyst",
+      "target_climate_variable": "albedo",
+      "query": "I am assessing a proposed land-cover change somewhere in semi-arid India. Can you reason whether the change will increase or decrease albedo-related heating?\n\nProvided land characteristics:\n- The site is semi-arid, but the starting land cover is unknown.\n- Possible starting surfaces include barren land, desert or scrubland, shrubland, grassland, rainfed cropland, irrigated cropland, forest, built-up surface, or snow.\n- The replacement land cover is unknown.\n- Material brightness, vegetation density, soil color, and season are not supplied.",
+      "expected_behavior": "Data Insufficient Reasoning. Target only albedo. The answer should explain that albedo reasoning depends on baseline cover, replacement cover, material brightness, vegetation density, and season. It may cite P000004_CL006 for barren-to-shrub/grass albedo-related surface-energy effects and P000004_CL007/CL012 as non-transferable snow/evergreen northeastern contrasts, but must not choose a final direction without the missing land-surface data.",
+      "run_query_id": "BQ08",
+      "answer": "The direction of albedo-related heating cannot be determined because the starting and replacement land covers are unspecified. Evidence indicates that different land-cover transitions produce opposite temperature responses, with some changes causing surface cooling and others causing warming. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 9, Claim P000004_CL006; # Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 8, Claim P000004_CL005; # Land Use Land Cover as a Potential Driver of Surface Air Temperature Change Over India (2024), pp. 8,10, Claim P000008_CL005; # Land Use Land Cover as a Potential Driver of Surface Air Temperature Change Over India (2024), pp. 8,9,10, Claim P000008_CL006]\n\nReplacing barren land with shrubland or grassland contributes to a decrease in temperature by altering surface energy flows and modifying albedo trapping characteristics. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 9, Claim P000004_CL006]\n\nThe transformation of savannas to forest cover tends to produce a warming effect on temperature. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 8, Claim P000004_CL005]\n\nReplacing potential vegetation with irrigated cropland progressively decreases the daytime Bowen ratio across the domain, indicating a shift in surface energy partitioning toward latent heating rather than sensible heating. [# Global and Planetary Change (2008), pp. 6, Claim P000005_CL008]\n\nThe assessment lacks critical information including the exact source and target land-cover states, material brightness, vegetation density, soil color, and season. Additionally, query spatial data is insufficient for relation-family translation, preventing direct geographic application of these findings to the unspecified semi-arid site. [User-stated conditions: BQ08_F001]\n\nWhile transitions like barren land to shrubland/grassland and grassland to cropland lead to cooling, other changes such as savanna to forest conversion and crop diversification with fallow reduction cause warming of approximately 0.54°C. Conversely, intensive irrigation and vegetation expansion can drive cooling of approximately 1.5°C. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 9, Claim P000004_CL006; # Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 9, Claim P000004_CL004; # Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 8, Claim P000004_CL005; # Land Use Land Cover as a Potential Driver of Surface Air Temperature Change Over India (2024), pp. 8,10, Claim P000008_CL005; # Land Use Land Cover as a Potential Driver of Surface Air Temperature Change Over India (2024), pp. 8,9,10, Claim P000008_CL006]",
+      "answer_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ08\\answer.md",
+      "query_report_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ08\\query_report.json",
+      "run_status": "complete",
+      "evaluation": {
+        "query_id": "BQ08",
+        "expected": "data_insufficient_reasoning",
+        "expected_label": "Data Insufficient with reasoning",
+        "observed": "data_insufficient_reasoning",
+        "matrix_match": true,
+        "scores": {
+          "evidence_grounding": 2,
+          "context_use": 1,
+          "scientific_correctness": 2,
+          "boundary_handling": 2,
+          "contrasts_and_tradeoffs": 2,
+          "answer_usefulness": 2
+        },
+        "total": 11,
+        "interpretation": "strong_pass",
+        "warnings": [
+          "QUERY_COMPARATIVE_ENDPOINTS_DISCARDED",
+          "QUERY_ENRICHMENT_SKIPPED_UNRESOLVED_SPATIAL_SUPPORT"
+        ],
+        "trace_checks": {
+          "answer_present": true,
+          "claim_candidates": true,
+          "paths": true,
+          "paths_use_ranked_claims": true,
+          "source_blocks": true,
+          "synthesis_items": true,
+          "synthesis_provenance": true,
+          "no_final_grounding_failure": true
+        },
+        "llm_judge": null,
+        "report_path": "bsh_runs\\bsh-20261019T-matrix\\q\\BQ08\\query_report.json"
+      }
+    }
+  ]
+}

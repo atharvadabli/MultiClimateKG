@@ -1,0 +1,26 @@
+{
+  "query_id": "BQ05",
+  "mode": "a_to_b",
+  "context": {
+    "spatial_support": {
+      "kind": "region",
+      "name": "Rajasthan",
+      "geometry": null,
+      "resolution": "unresolved"
+    },
+    "facets": []
+  },
+  "source": {
+    "concept": "land-cover",
+    "state": ""
+  },
+  "target": {
+    "concept": "specific humidity",
+    "state": ""
+  },
+  "intervention_description": "Effect of irrigation-related land-cover change on specific humidity at a site in Rajasthan.",
+  "user_question": "I am evaluating humidity risk somewhere in Rajasthan. How did irrigation-related land-cover change affect specific humidity at this site?\n\nProvided land characteristics:\n- The site is in Rajasthan.\n- The exact land setting is unknown.\n- I do not know whether the site is in a western canal-command district.\n- I do not know whether desert, scrubland, or semi-arid land converted to agricultural cropland.\n- I do not know the crop-area change, irrigation status, or relevant season.",
+  "ambiguities": [
+    "The user states the exact land setting is unknown and lists multiple unknown variables (canal-command district status, specific land conversion type, crop-area change, irrigation status, season), making it impossible to define precise source/target states or environmental conditions beyond the general location and broad intervention type."
+  ]
+}

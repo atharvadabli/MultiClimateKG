@@ -1,0 +1,25 @@
+Simulations indicate that replacing barren land with shrubland or grassland contributes to a decrease in temperature by altering surface energy flows and modifying albedo trapping characteristics. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 9, Claim P000004_CL006]
+
+The transformation of savannas to forest cover tends to produce a warming effect on temperature, as observed in northeastern India during the simulation period. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 8, Claim P000004_CL005]
+
+Converting grassland to cropland leads to surface cooling due to higher leaf water content and lower surface roughness in croplands compared to grasslands. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 9, Claim P000004_CL004]
+
+Converting potential vegetation to rainfed cropland has little effect on the surface energy budget over most of India during the monsoon, with latent and sensible heat flux changes generally within ±25 Wm⁻². [# Global and Planetary Change (2008), pp. 6, Claim P000005_CL001]
+
+The cooling effect from barren land to shrubland or grassland conversion operates through altered surface energy flows and modified albedo trapping characteristics. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 9, Claim P000004_CL006]
+
+The cooling effect from grassland to cropland conversion is driven by higher leaf water content and lower surface roughness in croplands relative to grasslands. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 9, Claim P000004_CL004]
+
+Historical land use/land cover changes between 2002 and 2015 caused warming in the central and eastern parts of India. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 7,8, Claim P000004_CL003]
+
+The same historical transitions resulted in cooling trends across western, northern, southern India, and lower central India. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 7,8, Claim P000004_CL002]
+
+The starting and replacement land covers are unknown, making it impossible to define a specific source or target state for the proposed change. Consequently, the direction of albedo-related heating cannot be determined without specifying the exact transition. [User-stated conditions: BQ08_F001]
+
+Material brightness, vegetation density, soil color, and season are not supplied, limiting the ability to constrain the physical mechanisms governing albedo-related heating at the site. [User-stated conditions: BQ08_F001]
+
+The provided evidence derives from model simulations and aggregated historical transitions across broad regions of India, rather than site-specific measurements in a semi-arid climate. Spatial transfer is blocked due to insufficient query spatial data for relation-family translation. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 7,8, Claim P000004_CL002; # Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 7,8, Claim P000004_CL003; # Global and Planetary Change (2008), pp. 6, Claim P000005_CL001]
+
+While barren land to shrubland/grassland conversion and grassland to cropland conversion both lead to cooling, savanna to forest conversion produces warming, demonstrating that increased vegetation cover or structural changes can yield opposite thermal outcomes depending on the baseline surface properties. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 9, Claim P000004_CL006; # Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 9, Claim P000004_CL004; # Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 8, Claim P000004_CL005]
+
+Historical land cover changes between 2002 and 2015 show spatially divergent temperature responses, with warming in central/eastern India contrasting with cooling in western/northern/southern/lower central India, indicating that regional energy balance responses to similar broad-scale transitions are not uniform. [# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 7,8, Claim P000004_CL003; # Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model (2002), pp. 7,8, Claim P000004_CL002]

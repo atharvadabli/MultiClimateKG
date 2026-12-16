@@ -1,0 +1,6 @@
+{
+  "matrix_query_id": "BSH_MATRIX_003_COMPLETE_L_PRIME_PRECIP_OUT_OF_SCOPE",
+  "run_query_id": "BQ03",
+  "target_climate_variable": "precipitation",
+  "matrix_row": "Ask about watershed L' that cannot be answered"
+}

@@ -1,0 +1,1271 @@
+{
+  "design": "Targeted AI review of named findings, no population estimates",
+  "regions": {
+    "IN_BSH_SEMI_ARID": [
+      {
+        "region": "IN_BSH_SEMI_ARID",
+        "paper": "P000003",
+        "test": "accuracy_selected_effect",
+        "claims": [
+          "P000003_CL009"
+        ],
+        "reference_blocks": [
+          "P000003:S13:P0113",
+          "P000003:S17:P0144"
+        ],
+        "decision": "match",
+        "expected": "March to May maximum air temperature trend in the Krishna Basin. Unirrigated +0.26 °C per decade. Irrigated trend not significant.",
+        "reason": "Associative station contrast retains significance and rate. A nonsignificant slope is not proof of zero change.",
+        "reviewer": "AI pilot, source and Claim comparison",
+        "fingerprint": "5cdbdb50160c1d0bad89661746e86564acc6803c56d04e52327bdf164a68989c",
+        "current": "match",
+        "records": [
+          {
+            "id": "P000003_CL009",
+            "source": {
+              "concept": "unirrigated station maximum air temperature trend",
+              "state": "increased by 0.26 c per decade"
+            },
+            "target": {
+              "concept": "irrigated station maximum air temperature trend",
+              "state": "remained stable or decreased slightly"
+            },
+            "description": "During the pre-monsoon season (March–April–May), the mean maximum air temperature anomaly at unirrigated stations increased significantly by 0.26°C per decade, whereas irrigated stations showed no statistically significant trend or a slight decrease.",
+            "relation": "associative",
+            "scope": {
+              "id": "P000003_T003",
+              "paper_id": "P000003",
+              "from_context_id": "P000003_C006",
+              "to_context_id": "P000003_C005",
+              "label": "Unirrigated vs irrigated station temperature trends",
+              "aliases": [],
+              "description": "Comparison of maximum air temperature anomalies and trends between meteorological stations in unirrigated and irrigated land cover areas.",
+              "evidence_block_ids": [
+                "P000003:S13:P0107",
+                "P000003:S13:P0112"
+              ],
+              "owner_paper_id": "P000003"
+            },
+            "conditioning": [],
+            "blocks": [
+              "P000003:S13:P0113",
+              "P000003:S17:P0144"
+            ]
+          }
+        ],
+        "reference_text": {
+          "P000003:S13:P0113": "[36] The mean Tmax anomaly at stations located in unirrigated areas increased by 0.26\\(^\\circ\\mathrm{C}\\) per decade in MAM (_p\\<_0.01), compared with no change in the mean anomaly at stations located in irrigated areas (Figure 12, Table 6). The trend in the mean anomaly at stations in irrigated areas (Figure 12) was not statistically significant in MAM because of the large interannual variability at one station that did not have a trend. Tmax decreased in irrigated areas in DJF by 0.19\\(^\\circ\\mathrm{C}\\mathrm{da}^{-1}\\) and increased slightly (0.07\\(^\\circ\\mathrm{C}\\mathrm{da}^{-1}\\)) in unirrigated areas. Tmax showed a large decrease at one station in an irrigated area in DJF (-1.4\\(^\\circ\\mathrm{C}\\)), which resulted in a statistically significant trend in the mean anomaly of the three stations in irrigated areas. During 1990-1997, the mean Tmax anomaly was 1.5\\(^\\circ\\mathrm{C}\\) and 1.0\\(^\\circ\\mathrm{C}\\) higher in unirrigated areas compared to irrigated areas in MAM and DJF, respectively.",
+          "P000003:S17:P0144": "| | Unirr | Irr |\n| --- | --- | --- |\n| | Post-monsoon | |\n| DJF | +0.07 | −0.19 |\n| MAM | +0.26 | −0.03 (ns) |\n| | Monsoon | |\n| JJA | +0.17 | +0.06 (ns) |\n| SON | +0.14 | +0.05 (ns) |"
+        }
+      },
+      {
+        "region": "IN_BSH_SEMI_ARID",
+        "paper": "P000003",
+        "test": "accuracy_selected_effect",
+        "claims": [
+          "P000003_CL010"
+        ],
+        "reference_blocks": [
+          "P000003:S13:P0113",
+          "P000003:S17:P0144"
+        ],
+        "decision": "match",
+        "expected": "Winter station comparison. Irrigated −0.19 and unirrigated +0.07 °C per decade.",
+        "reason": "The association and winter slopes match the text and table, including the time unit.",
+        "reviewer": "AI pilot, source and Claim comparison",
+        "fingerprint": "5cdbdb50160c1d0bad89661746e86564acc6803c56d04e52327bdf164a68989c",
+        "current": "match",
+        "records": [
+          {
+            "id": "P000003_CL010",
+            "source": {
+              "concept": "unirrigated station maximum air temperature trend",
+              "state": "increased by 0.07 c per decade"
+            },
+            "target": {
+              "concept": "irrigated station maximum air temperature trend",
+              "state": "decreased by 0.19 c per decade"
+            },
+            "description": "During the post-monsoon winter season (December–January–February), unirrigated stations exhibited a slight positive temperature trend of 0.07°C per decade, while irrigated stations showed a statistically significant cooling trend of 0.19°C per decade.",
+            "relation": "associative",
+            "scope": {
+              "id": "P000003_T003",
+              "paper_id": "P000003",
+              "from_context_id": "P000003_C006",
+              "to_context_id": "P000003_C005",
+              "label": "Unirrigated vs irrigated station temperature trends",
+              "aliases": [],
+              "description": "Comparison of maximum air temperature anomalies and trends between meteorological stations in unirrigated and irrigated land cover areas.",
+              "evidence_block_ids": [
+                "P000003:S13:P0107",
+                "P000003:S13:P0112"
+              ],
+              "owner_paper_id": "P000003"
+            },
+            "conditioning": [],
+            "blocks": [
+              "P000003:S13:P0113",
+              "P000003:S17:P0144"
+            ]
+          }
+        ],
+        "reference_text": {
+          "P000003:S13:P0113": "[36] The mean Tmax anomaly at stations located in unirrigated areas increased by 0.26\\(^\\circ\\mathrm{C}\\) per decade in MAM (_p\\<_0.01), compared with no change in the mean anomaly at stations located in irrigated areas (Figure 12, Table 6). The trend in the mean anomaly at stations in irrigated areas (Figure 12) was not statistically significant in MAM because of the large interannual variability at one station that did not have a trend. Tmax decreased in irrigated areas in DJF by 0.19\\(^\\circ\\mathrm{C}\\mathrm{da}^{-1}\\) and increased slightly (0.07\\(^\\circ\\mathrm{C}\\mathrm{da}^{-1}\\)) in unirrigated areas. Tmax showed a large decrease at one station in an irrigated area in DJF (-1.4\\(^\\circ\\mathrm{C}\\)), which resulted in a statistically significant trend in the mean anomaly of the three stations in irrigated areas. During 1990-1997, the mean Tmax anomaly was 1.5\\(^\\circ\\mathrm{C}\\) and 1.0\\(^\\circ\\mathrm{C}\\) higher in unirrigated areas compared to irrigated areas in MAM and DJF, respectively.",
+          "P000003:S17:P0144": "| | Unirr | Irr |\n| --- | --- | --- |\n| | Post-monsoon | |\n| DJF | +0.07 | −0.19 |\n| MAM | +0.26 | −0.03 (ns) |\n| | Monsoon | |\n| JJA | +0.17 | +0.06 (ns) |\n| SON | +0.14 | +0.05 (ns) |"
+        }
+      },
+      {
+        "region": "IN_BSH_SEMI_ARID",
+        "paper": "P000003",
+        "test": "consistency_paired_cases",
+        "claims": [
+          "P000003_CL009",
+          "P000003_CL010"
+        ],
+        "reference_blocks": [
+          "P000003:S13:P0113",
+          "P000003:S17:P0144"
+        ],
+        "decision": "distinguished",
+        "expected": "Station comparison in March–May versus December–February.",
+        "reason": "Both use T003. The descriptions distinguish the seasons and keep the nonsignificant spring trend separate from winter cooling. Check that retrieval retains them.",
+        "reviewer": "AI pilot, source and Claim comparison",
+        "fingerprint": "5cdbdb50160c1d0bad89661746e86564acc6803c56d04e52327bdf164a68989c",
+        "current": "distinguished",
+        "records": [
+          {
+            "id": "P000003_CL009",
+            "source": {
+              "concept": "unirrigated station maximum air temperature trend",
+              "state": "increased by 0.26 c per decade"
+            },
+            "target": {
+              "concept": "irrigated station maximum air temperature trend",
+              "state": "remained stable or decreased slightly"
+            },
+            "description": "During the pre-monsoon season (March–April–May), the mean maximum air temperature anomaly at unirrigated stations increased significantly by 0.26°C per decade, whereas irrigated stations showed no statistically significant trend or a slight decrease.",
+            "relation": "associative",
+            "scope": {
+              "id": "P000003_T003",
+              "paper_id": "P000003",
+              "from_context_id": "P000003_C006",
+              "to_context_id": "P000003_C005",
+              "label": "Unirrigated vs irrigated station temperature trends",
+              "aliases": [],
+              "description": "Comparison of maximum air temperature anomalies and trends between meteorological stations in unirrigated and irrigated land cover areas.",
+              "evidence_block_ids": [
+                "P000003:S13:P0107",
+                "P000003:S13:P0112"
+              ],
+              "owner_paper_id": "P000003"
+            },
+            "conditioning": [],
+            "blocks": [
+              "P000003:S13:P0113",
+              "P000003:S17:P0144"
+            ]
+          },
+          {
+            "id": "P000003_CL010",
+            "source": {
+              "concept": "unirrigated station maximum air temperature trend",
+              "state": "increased by 0.07 c per decade"
+            },
+            "target": {
+              "concept": "irrigated station maximum air temperature trend",
+              "state": "decreased by 0.19 c per decade"
+            },
+            "description": "During the post-monsoon winter season (December–January–February), unirrigated stations exhibited a slight positive temperature trend of 0.07°C per decade, while irrigated stations showed a statistically significant cooling trend of 0.19°C per decade.",
+            "relation": "associative",
+            "scope": {
+              "id": "P000003_T003",
+              "paper_id": "P000003",
+              "from_context_id": "P000003_C006",
+              "to_context_id": "P000003_C005",
+              "label": "Unirrigated vs irrigated station temperature trends",
+              "aliases": [],
+              "description": "Comparison of maximum air temperature anomalies and trends between meteorological stations in unirrigated and irrigated land cover areas.",
+              "evidence_block_ids": [
+                "P000003:S13:P0107",
+                "P000003:S13:P0112"
+              ],
+              "owner_paper_id": "P000003"
+            },
+            "conditioning": [],
+            "blocks": [
+              "P000003:S13:P0113",
+              "P000003:S17:P0144"
+            ]
+          }
+        ],
+        "reference_text": {
+          "P000003:S13:P0113": "[36] The mean Tmax anomaly at stations located in unirrigated areas increased by 0.26\\(^\\circ\\mathrm{C}\\) per decade in MAM (_p\\<_0.01), compared with no change in the mean anomaly at stations located in irrigated areas (Figure 12, Table 6). The trend in the mean anomaly at stations in irrigated areas (Figure 12) was not statistically significant in MAM because of the large interannual variability at one station that did not have a trend. Tmax decreased in irrigated areas in DJF by 0.19\\(^\\circ\\mathrm{C}\\mathrm{da}^{-1}\\) and increased slightly (0.07\\(^\\circ\\mathrm{C}\\mathrm{da}^{-1}\\)) in unirrigated areas. Tmax showed a large decrease at one station in an irrigated area in DJF (-1.4\\(^\\circ\\mathrm{C}\\)), which resulted in a statistically significant trend in the mean anomaly of the three stations in irrigated areas. During 1990-1997, the mean Tmax anomaly was 1.5\\(^\\circ\\mathrm{C}\\) and 1.0\\(^\\circ\\mathrm{C}\\) higher in unirrigated areas compared to irrigated areas in MAM and DJF, respectively.",
+          "P000003:S17:P0144": "| | Unirr | Irr |\n| --- | --- | --- |\n| | Post-monsoon | |\n| DJF | +0.07 | −0.19 |\n| MAM | +0.26 | −0.03 (ns) |\n| | Monsoon | |\n| JJA | +0.17 | +0.06 (ns) |\n| SON | +0.14 | +0.05 (ns) |"
+        }
+      },
+      {
+        "region": "IN_BSH_SEMI_ARID",
+        "paper": "P000003",
+        "test": "completeness_reference_findings",
+        "claims": [
+          "P000003_CL009"
+        ],
+        "reference_blocks": [
+          "P000003:S17:P0144"
+        ],
+        "decision": "represented",
+        "expected": "March–May irrigated nonsignificant maximum air temperature trend versus unirrigated stations.",
+        "reason": "The seasonal comparison and trend appear in this Claim with the cited table. This measures finding presence only.",
+        "reviewer": "AI pilot, source and Claim comparison",
+        "fingerprint": "5cdbdb50160c1d0bad89661746e86564acc6803c56d04e52327bdf164a68989c",
+        "current": "represented",
+        "records": [
+          {
+            "id": "P000003_CL009",
+            "source": {
+              "concept": "unirrigated station maximum air temperature trend",
+              "state": "increased by 0.26 c per decade"
+            },
+            "target": {
+              "concept": "irrigated station maximum air temperature trend",
+              "state": "remained stable or decreased slightly"
+            },
+            "description": "During the pre-monsoon season (March–April–May), the mean maximum air temperature anomaly at unirrigated stations increased significantly by 0.26°C per decade, whereas irrigated stations showed no statistically significant trend or a slight decrease.",
+            "relation": "associative",
+            "scope": {
+              "id": "P000003_T003",
+              "paper_id": "P000003",
+              "from_context_id": "P000003_C006",
+              "to_context_id": "P000003_C005",
+              "label": "Unirrigated vs irrigated station temperature trends",
+              "aliases": [],
+              "description": "Comparison of maximum air temperature anomalies and trends between meteorological stations in unirrigated and irrigated land cover areas.",
+              "evidence_block_ids": [
+                "P000003:S13:P0107",
+                "P000003:S13:P0112"
+              ],
+              "owner_paper_id": "P000003"
+            },
+            "conditioning": [],
+            "blocks": [
+              "P000003:S13:P0113",
+              "P000003:S17:P0144"
+            ]
+          }
+        ],
+        "reference_text": {
+          "P000003:S17:P0144": "| | Unirr | Irr |\n| --- | --- | --- |\n| | Post-monsoon | |\n| DJF | +0.07 | −0.19 |\n| MAM | +0.26 | −0.03 (ns) |\n| | Monsoon | |\n| JJA | +0.17 | +0.06 (ns) |\n| SON | +0.14 | +0.05 (ns) |"
+        }
+      },
+      {
+        "region": "IN_BSH_SEMI_ARID",
+        "paper": "P000003",
+        "test": "completeness_reference_findings",
+        "claims": [
+          "P000003_CL010"
+        ],
+        "reference_blocks": [
+          "P000003:S17:P0144"
+        ],
+        "decision": "represented",
+        "expected": "December–February irrigated cooling maximum air temperature trend versus unirrigated stations.",
+        "reason": "The seasonal comparison and trend appear in this Claim with the cited table. This measures finding presence only.",
+        "reviewer": "AI pilot, source and Claim comparison",
+        "fingerprint": "5cdbdb50160c1d0bad89661746e86564acc6803c56d04e52327bdf164a68989c",
+        "current": "represented",
+        "records": [
+          {
+            "id": "P000003_CL010",
+            "source": {
+              "concept": "unirrigated station maximum air temperature trend",
+              "state": "increased by 0.07 c per decade"
+            },
+            "target": {
+              "concept": "irrigated station maximum air temperature trend",
+              "state": "decreased by 0.19 c per decade"
+            },
+            "description": "During the post-monsoon winter season (December–January–February), unirrigated stations exhibited a slight positive temperature trend of 0.07°C per decade, while irrigated stations showed a statistically significant cooling trend of 0.19°C per decade.",
+            "relation": "associative",
+            "scope": {
+              "id": "P000003_T003",
+              "paper_id": "P000003",
+              "from_context_id": "P000003_C006",
+              "to_context_id": "P000003_C005",
+              "label": "Unirrigated vs irrigated station temperature trends",
+              "aliases": [],
+              "description": "Comparison of maximum air temperature anomalies and trends between meteorological stations in unirrigated and irrigated land cover areas.",
+              "evidence_block_ids": [
+                "P000003:S13:P0107",
+                "P000003:S13:P0112"
+              ],
+              "owner_paper_id": "P000003"
+            },
+            "conditioning": [],
+            "blocks": [
+              "P000003:S13:P0113",
+              "P000003:S17:P0144"
+            ]
+          }
+        ],
+        "reference_text": {
+          "P000003:S17:P0144": "| | Unirr | Irr |\n| --- | --- | --- |\n| | Post-monsoon | |\n| DJF | +0.07 | −0.19 |\n| MAM | +0.26 | −0.03 (ns) |\n| | Monsoon | |\n| JJA | +0.17 | +0.06 (ns) |\n| SON | +0.14 | +0.05 (ns) |"
+        }
+      },
+      {
+        "region": "IN_BSH_SEMI_ARID",
+        "paper": "P000003",
+        "test": "completeness_reference_findings",
+        "claims": [
+          "P000003_CL011"
+        ],
+        "reference_blocks": [
+          "P000003:S17:P0144"
+        ],
+        "decision": "represented",
+        "expected": "June–August irrigated nonsignificant positive maximum air temperature trend versus unirrigated stations.",
+        "reason": "The seasonal comparison and trend appear in this Claim with the cited table. This measures finding presence only.",
+        "reviewer": "AI pilot, source and Claim comparison",
+        "fingerprint": "5cdbdb50160c1d0bad89661746e86564acc6803c56d04e52327bdf164a68989c",
+        "current": "represented",
+        "records": [
+          {
+            "id": "P000003_CL011",
+            "source": {
+              "concept": "unirrigated station maximum air temperature trend",
+              "state": "increased by 0.17 c per decade"
+            },
+            "target": {
+              "concept": "irrigated station maximum air temperature trend",
+              "state": "increased by 0.06 c per decade"
+            },
+            "description": "During the early monsoon season (June–July–August), both unirrigated and irrigated stations experienced warming, but the positive trend was stronger in unirrigated areas compared to a non-significant slight increase in irrigated areas.",
+            "relation": "associative",
+            "scope": {
+              "id": "P000003_T003",
+              "paper_id": "P000003",
+              "from_context_id": "P000003_C006",
+              "to_context_id": "P000003_C005",
+              "label": "Unirrigated vs irrigated station temperature trends",
+              "aliases": [],
+              "description": "Comparison of maximum air temperature anomalies and trends between meteorological stations in unirrigated and irrigated land cover areas.",
+              "evidence_block_ids": [
+                "P000003:S13:P0107",
+                "P000003:S13:P0112"
+              ],
+              "owner_paper_id": "P000003"
+            },
+            "conditioning": [],
+            "blocks": [
+              "P000003:S13:P0112",
+              "P000003:S17:P0144"
+            ]
+          }
+        ],
+        "reference_text": {
+          "P000003:S17:P0144": "| | Unirr | Irr |\n| --- | --- | --- |\n| | Post-monsoon | |\n| DJF | +0.07 | −0.19 |\n| MAM | +0.26 | −0.03 (ns) |\n| | Monsoon | |\n| JJA | +0.17 | +0.06 (ns) |\n| SON | +0.14 | +0.05 (ns) |"
+        }
+      },
+      {
+        "region": "IN_BSH_SEMI_ARID",
+        "paper": "P000003",
+        "test": "completeness_reference_findings",
+        "claims": [
+          "P000003_CL012"
+        ],
+        "reference_blocks": [
+          "P000003:S17:P0144"
+        ],
+        "decision": "represented",
+        "expected": "September–November irrigated nonsignificant positive maximum air temperature trend versus unirrigated stations.",
+        "reason": "The seasonal comparison and trend appear in this Claim with the cited table. This measures finding presence only.",
+        "reviewer": "AI pilot, source and Claim comparison",
+        "fingerprint": "5cdbdb50160c1d0bad89661746e86564acc6803c56d04e52327bdf164a68989c",
+        "current": "represented",
+        "records": [
+          {
+            "id": "P000003_CL012",
+            "source": {
+              "concept": "unirrigated station maximum air temperature trend",
+              "state": "increased by 0.14 c per decade"
+            },
+            "target": {
+              "concept": "irrigated station maximum air temperature trend",
+              "state": "increased by 0.05 c per decade"
+            },
+            "description": "During the late monsoon season (September–October–November), unirrigated stations showed a warming trend of 0.14°C per decade, exceeding the smaller, non-significant positive trend observed at irrigated stations.",
+            "relation": "associative",
+            "scope": {
+              "id": "P000003_T003",
+              "paper_id": "P000003",
+              "from_context_id": "P000003_C006",
+              "to_context_id": "P000003_C005",
+              "label": "Unirrigated vs irrigated station temperature trends",
+              "aliases": [],
+              "description": "Comparison of maximum air temperature anomalies and trends between meteorological stations in unirrigated and irrigated land cover areas.",
+              "evidence_block_ids": [
+                "P000003:S13:P0107",
+                "P000003:S13:P0112"
+              ],
+              "owner_paper_id": "P000003"
+            },
+            "conditioning": [],
+            "blocks": [
+              "P000003:S13:P0112",
+              "P000003:S17:P0144"
+            ]
+          }
+        ],
+        "reference_text": {
+          "P000003:S17:P0144": "| | Unirr | Irr |\n| --- | --- | --- |\n| | Post-monsoon | |\n| DJF | +0.07 | −0.19 |\n| MAM | +0.26 | −0.03 (ns) |\n| | Monsoon | |\n| JJA | +0.17 | +0.06 (ns) |\n| SON | +0.14 | +0.05 (ns) |"
+        }
+      },
+      {
+        "region": "IN_BSH_SEMI_ARID",
+        "paper": "P000003",
+        "test": "timeliness_phase_retention",
+        "claims": [
+          "P000003_CL013"
+        ],
+        "reference_blocks": [
+          "P000003:S00:P0004",
+          "P000003:S12:P0105"
+        ],
+        "decision": "period_visible",
+        "expected": "1960–1990, declining heat flux during irrigation expansion.",
+        "reason": "Both the date and phase appear in the Claim description. No current basin conditions supplied. Present-day transfer remains unassessed.",
+        "reviewer": "AI pilot, source and Claim comparison",
+        "fingerprint": "5cdbdb50160c1d0bad89661746e86564acc6803c56d04e52327bdf164a68989c",
+        "current": "period_visible",
+        "records": [
+          {
+            "id": "P000003_CL013",
+            "source": {
+              "concept": "irrigated area",
+              "state": "rapid expansion"
+            },
+            "target": {
+              "concept": "sensible heat flux",
+              "state": "decreasing trend"
+            },
+            "description": "Rapid expansion of irrigated land between 1960 and 1990 caused a basin-scale downward trend in sensible heat flux of approximately –3.4 to –5.0 W m⁻² per decade, exceeding the concurrent cooling effect attributed to atmospheric aerosols.",
+            "relation": "causal",
+            "scope": {
+              "id": "P000003_T004",
+              "paper_id": "P000003",
+              "from_context_id": "P000003_C002",
+              "to_context_id": "P000003_C003",
+              "label": "Pre-irrigation vs irrigation expansion trends",
+              "aliases": [],
+              "description": "Temporal comparison of heat flux and evaporation changes during the rapid irrigation expansion phase relative to the pre-irrigation baseline.",
+              "evidence_block_ids": [
+                "P000003:S07:P0075"
+              ],
+              "owner_paper_id": "P000003"
+            },
+            "conditioning": [],
+            "blocks": [
+              "P000003:S00:P0004",
+              "P000003:S12:P0105"
+            ]
+          }
+        ],
+        "reference_text": {
+          "P000003:S00:P0004": "[1] Changes in both land cover and the atmosphere have impacted the heat fluxes of south Asia in ways that may have altered the timing and magnitude of the monsoon. Century-long budgets of water and energy in the Krishna Basin (258,948 km<sup>2</sup>) in southern India demonstrate that irrigation impacted the sensible heat flux of the land surface (_H_) as much as or more than did the atmospheric brown cloud (ABC) over 1960–2005. Annual discharge of the Krishna River fell from 226 mm during pre-irrigation land cover (1901–1960) to 64 mm by 1990–2005, when 14–20% of the basin area was irrigated. Over the same period, annual evaporation increased by \\(166\\pm 32\\) mm (+28%) causing _H_ to decrease by \\(12.7\\pm 2\\) W m<sup>-2</sup> (–18%) compared to a decrease of \\(11.2\\pm 1.8\\) W m<sup>-2</sup> caused by the atmospheric brown cloud (ABC). The rate of change in _H_ during irrigation expansion (1960–1990) was between –3.4 and –5.0 W m<sup>-2</sup> per decade (da<sup>-1</sup>) due to irrigation expansion and –1.8 to –2.3 W m<sup>-2</sup> da<sup>-1</sup> due to the ABC. The trend in _H_ caused by irrigation was negligible over 1990–2005 as irrigated area and evaporation stabilized. Previous work using the Parallel Climate Model estimated that the ABC decreased the latent heat flux by 2.4 W m<sup>-2</sup>; this decrease was more than offset by irrigation, resulting in a net increase in the latent heat flux of 12.9 W m<sup>-2</sup>. The maximum surface air temperature (Tmax) either decreased or remained the same in areas experiencing irrigation expansion but increased in a majority of unirrigated areas during the post-monsoon season. The results provide observational evidence that irrigation changed both the basin-scale sensible heat flux and surface air temperatures.",
+          "P000003:S12:P0105": "heat flux (\\(\\gamma=1,H_{ABC}=R_{nABC}\\)), the ABC reduced _H_ by \\(11.4\\pm 1.8\\mathrm{Wm}^{-2}\\) and irrigation reduced _H_ by \\(12.7\\pm 2.0\\mathrm{Wm}^{-2}\\) (Table 2, Figure 11). The PCM output suggests that a reduction in incoming solar radiation of 11.4 W m<sup>-2</sup> decreased the latent heat flux over the Krishna Basin by approximately 2.4 W m<sup>-2</sup>, giving a value of \\(\\gamma\\) of ∼0.8. Assuming \\(\\gamma\\) of 0.8, the ABC reduced _H_ by \\(9.0\\pm 1.5\\mathrm{Wm}^{-2}\\) in 1990-2005 compared to 1901-1959. The trend in _H_ due to irrigation during the period of irrigation expansion was larger than the trend in _H_ caused by the ABC (Table 4). Over the steady-state period (1990-2005), there was no statistically significant trend in _H_ due to irrigation, while the trend in _H<sub>ABC</sub>_ was between \\(-2.7\\pm 0.3\\) and \\(-5.5\\pm 0.4\\mathrm{Wm}^{-2}\\) da<sup>-1</sup>."
+        }
+      },
+      {
+        "region": "IN_BSH_SEMI_ARID",
+        "paper": "P000003",
+        "test": "timeliness_phase_retention",
+        "claims": [
+          "P000003_CL008"
+        ],
+        "reference_blocks": [
+          "P000003:S00:P0004",
+          "P000003:S12:P0105"
+        ],
+        "decision": "period_visible",
+        "expected": "1990–2005, no significant irrigation trend after stabilization.",
+        "reason": "Both the date and phase appear in the Claim description. No current basin conditions supplied. Present-day transfer remains unassessed.",
+        "reviewer": "AI pilot, source and Claim comparison",
+        "fingerprint": "5cdbdb50160c1d0bad89661746e86564acc6803c56d04e52327bdf164a68989c",
+        "current": "period_visible",
+        "records": [
+          {
+            "id": "P000003_CL008",
+            "source": {
+              "concept": "steady-state irrigation",
+              "state": "sensible heat flux trend"
+            },
+            "target": {
+              "concept": "atmospheric brown cloud forcing",
+              "state": "sensible heat flux trend"
+            },
+            "description": "During the steady-state period (1990–2005), irrigation produced no statistically significant trend in sensible heat flux, whereas atmospheric brown cloud aerosols continued to reduce it at a rate of 2.7 to 5.5 W m⁻² per decade.",
+            "relation": "associative",
+            "scope": {
+              "id": "P000003_T002",
+              "paper_id": "P000003",
+              "from_context_id": "P000003_C008",
+              "to_context_id": "P000003_C004",
+              "label": "Irrigation vs atmospheric brown cloud effect on H",
+              "aliases": [],
+              "description": "Comparison of the magnitude of sensible heat flux reduction caused by anthropogenic aerosols versus large-scale irrigation development.",
+              "evidence_block_ids": [
+                "P000003:S12:P0105",
+                "P000003:S00:P0004"
+              ],
+              "owner_paper_id": "P000003"
+            },
+            "conditioning": [],
+            "blocks": [
+              "P000003:S12:P0105"
+            ]
+          }
+        ],
+        "reference_text": {
+          "P000003:S00:P0004": "[1] Changes in both land cover and the atmosphere have impacted the heat fluxes of south Asia in ways that may have altered the timing and magnitude of the monsoon. Century-long budgets of water and energy in the Krishna Basin (258,948 km<sup>2</sup>) in southern India demonstrate that irrigation impacted the sensible heat flux of the land surface (_H_) as much as or more than did the atmospheric brown cloud (ABC) over 1960–2005. Annual discharge of the Krishna River fell from 226 mm during pre-irrigation land cover (1901–1960) to 64 mm by 1990–2005, when 14–20% of the basin area was irrigated. Over the same period, annual evaporation increased by \\(166\\pm 32\\) mm (+28%) causing _H_ to decrease by \\(12.7\\pm 2\\) W m<sup>-2</sup> (–18%) compared to a decrease of \\(11.2\\pm 1.8\\) W m<sup>-2</sup> caused by the atmospheric brown cloud (ABC). The rate of change in _H_ during irrigation expansion (1960–1990) was between –3.4 and –5.0 W m<sup>-2</sup> per decade (da<sup>-1</sup>) due to irrigation expansion and –1.8 to –2.3 W m<sup>-2</sup> da<sup>-1</sup> due to the ABC. The trend in _H_ caused by irrigation was negligible over 1990–2005 as irrigated area and evaporation stabilized. Previous work using the Parallel Climate Model estimated that the ABC decreased the latent heat flux by 2.4 W m<sup>-2</sup>; this decrease was more than offset by irrigation, resulting in a net increase in the latent heat flux of 12.9 W m<sup>-2</sup>. The maximum surface air temperature (Tmax) either decreased or remained the same in areas experiencing irrigation expansion but increased in a majority of unirrigated areas during the post-monsoon season. The results provide observational evidence that irrigation changed both the basin-scale sensible heat flux and surface air temperatures.",
+          "P000003:S12:P0105": "heat flux (\\(\\gamma=1,H_{ABC}=R_{nABC}\\)), the ABC reduced _H_ by \\(11.4\\pm 1.8\\mathrm{Wm}^{-2}\\) and irrigation reduced _H_ by \\(12.7\\pm 2.0\\mathrm{Wm}^{-2}\\) (Table 2, Figure 11). The PCM output suggests that a reduction in incoming solar radiation of 11.4 W m<sup>-2</sup> decreased the latent heat flux over the Krishna Basin by approximately 2.4 W m<sup>-2</sup>, giving a value of \\(\\gamma\\) of ∼0.8. Assuming \\(\\gamma\\) of 0.8, the ABC reduced _H_ by \\(9.0\\pm 1.5\\mathrm{Wm}^{-2}\\) in 1990-2005 compared to 1901-1959. The trend in _H_ due to irrigation during the period of irrigation expansion was larger than the trend in _H_ caused by the ABC (Table 4). Over the steady-state period (1990-2005), there was no statistically significant trend in _H_ due to irrigation, while the trend in _H<sub>ABC</sub>_ was between \\(-2.7\\pm 0.3\\) and \\(-5.5\\pm 0.4\\mathrm{Wm}^{-2}\\) da<sup>-1</sup>."
+        }
+      },
+      {
+        "region": "IN_BSH_SEMI_ARID",
+        "paper": "P000003",
+        "test": "redundancy_effect_lineage",
+        "claims": [
+          "P000003_CL007",
+          "P000003_CL013"
+        ],
+        "reference_blocks": [
+          "P000003:S00:P0004",
+          "P000003:S12:P0105"
+        ],
+        "decision": "shared_estimate",
+        "expected": "One Krishna Basin estimate of irrigation-related sensible heat flux decline in 1960–1990, 3.4 to 5.0 W per square metre per decade.",
+        "reason": "Different scope IDs and relation labels, same passages and underlying estimate. Count it once for that estimate. Check causal strength separately. Retain both source records.",
+        "reviewer": "AI pilot, source and Claim comparison",
+        "fingerprint": "5cdbdb50160c1d0bad89661746e86564acc6803c56d04e52327bdf164a68989c",
+        "current": "shared_estimate",
+        "records": [
+          {
+            "id": "P000003_CL007",
+            "source": {
+              "concept": "irrigation expansion",
+              "state": "decadal sensible heat flux decline rate"
+            },
+            "target": {
+              "concept": "atmospheric brown cloud forcing",
+              "state": "decadal sensible heat flux decline rate"
+            },
+            "description": "During the rapid irrigation expansion phase (1960–1990), the decadal rate of sensible heat flux decrease driven by irrigation (3.4 to 5.0 W m⁻²) was larger than the concurrent rate attributed to atmospheric brown cloud aerosols (1.8 to 2.3 W m⁻²).",
+            "relation": "associative",
+            "scope": {
+              "id": "P000003_T002",
+              "paper_id": "P000003",
+              "from_context_id": "P000003_C008",
+              "to_context_id": "P000003_C004",
+              "label": "Irrigation vs atmospheric brown cloud effect on H",
+              "aliases": [],
+              "description": "Comparison of the magnitude of sensible heat flux reduction caused by anthropogenic aerosols versus large-scale irrigation development.",
+              "evidence_block_ids": [
+                "P000003:S12:P0105",
+                "P000003:S00:P0004"
+              ],
+              "owner_paper_id": "P000003"
+            },
+            "conditioning": [],
+            "blocks": [
+              "P000003:S00:P0004",
+              "P000003:S12:P0105"
+            ]
+          },
+          {
+            "id": "P000003_CL013",
+            "source": {
+              "concept": "irrigated area",
+              "state": "rapid expansion"
+            },
+            "target": {
+              "concept": "sensible heat flux",
+              "state": "decreasing trend"
+            },
+            "description": "Rapid expansion of irrigated land between 1960 and 1990 caused a basin-scale downward trend in sensible heat flux of approximately –3.4 to –5.0 W m⁻² per decade, exceeding the concurrent cooling effect attributed to atmospheric aerosols.",
+            "relation": "causal",
+            "scope": {
+              "id": "P000003_T004",
+              "paper_id": "P000003",
+              "from_context_id": "P000003_C002",
+              "to_context_id": "P000003_C003",
+              "label": "Pre-irrigation vs irrigation expansion trends",
+              "aliases": [],
+              "description": "Temporal comparison of heat flux and evaporation changes during the rapid irrigation expansion phase relative to the pre-irrigation baseline.",
+              "evidence_block_ids": [
+                "P000003:S07:P0075"
+              ],
+              "owner_paper_id": "P000003"
+            },
+            "conditioning": [],
+            "blocks": [
+              "P000003:S00:P0004",
+              "P000003:S12:P0105"
+            ]
+          }
+        ],
+        "reference_text": {
+          "P000003:S00:P0004": "[1] Changes in both land cover and the atmosphere have impacted the heat fluxes of south Asia in ways that may have altered the timing and magnitude of the monsoon. Century-long budgets of water and energy in the Krishna Basin (258,948 km<sup>2</sup>) in southern India demonstrate that irrigation impacted the sensible heat flux of the land surface (_H_) as much as or more than did the atmospheric brown cloud (ABC) over 1960–2005. Annual discharge of the Krishna River fell from 226 mm during pre-irrigation land cover (1901–1960) to 64 mm by 1990–2005, when 14–20% of the basin area was irrigated. Over the same period, annual evaporation increased by \\(166\\pm 32\\) mm (+28%) causing _H_ to decrease by \\(12.7\\pm 2\\) W m<sup>-2</sup> (–18%) compared to a decrease of \\(11.2\\pm 1.8\\) W m<sup>-2</sup> caused by the atmospheric brown cloud (ABC). The rate of change in _H_ during irrigation expansion (1960–1990) was between –3.4 and –5.0 W m<sup>-2</sup> per decade (da<sup>-1</sup>) due to irrigation expansion and –1.8 to –2.3 W m<sup>-2</sup> da<sup>-1</sup> due to the ABC. The trend in _H_ caused by irrigation was negligible over 1990–2005 as irrigated area and evaporation stabilized. Previous work using the Parallel Climate Model estimated that the ABC decreased the latent heat flux by 2.4 W m<sup>-2</sup>; this decrease was more than offset by irrigation, resulting in a net increase in the latent heat flux of 12.9 W m<sup>-2</sup>. The maximum surface air temperature (Tmax) either decreased or remained the same in areas experiencing irrigation expansion but increased in a majority of unirrigated areas during the post-monsoon season. The results provide observational evidence that irrigation changed both the basin-scale sensible heat flux and surface air temperatures.",
+          "P000003:S12:P0105": "heat flux (\\(\\gamma=1,H_{ABC}=R_{nABC}\\)), the ABC reduced _H_ by \\(11.4\\pm 1.8\\mathrm{Wm}^{-2}\\) and irrigation reduced _H_ by \\(12.7\\pm 2.0\\mathrm{Wm}^{-2}\\) (Table 2, Figure 11). The PCM output suggests that a reduction in incoming solar radiation of 11.4 W m<sup>-2</sup> decreased the latent heat flux over the Krishna Basin by approximately 2.4 W m<sup>-2</sup>, giving a value of \\(\\gamma\\) of ∼0.8. Assuming \\(\\gamma\\) of 0.8, the ABC reduced _H_ by \\(9.0\\pm 1.5\\mathrm{Wm}^{-2}\\) in 1990-2005 compared to 1901-1959. The trend in _H_ due to irrigation during the period of irrigation expansion was larger than the trend in _H_ caused by the ABC (Table 4). Over the steady-state period (1990-2005), there was no statistically significant trend in _H_ due to irrigation, while the trend in _H<sub>ABC</sub>_ was between \\(-2.7\\pm 0.3\\) and \\(-5.5\\pm 0.4\\mathrm{Wm}^{-2}\\) da<sup>-1</sup>."
+        }
+      }
+    ],
+    "IN_CWA_HUMID_SUBTROPICAL": [
+      {
+        "region": "IN_CWA_HUMID_SUBTROPICAL",
+        "paper": "P000002",
+        "test": "accuracy_selected_effect",
+        "claims": [
+          "P000002_CL001"
+        ],
+        "reference_blocks": [
+          "P000002:S01:P0018"
+        ],
+        "decision": "match",
+        "expected": "model-estimated irrigation versus no irrigation in the Indo-Gangetic Plain. Mean land surface temperature fell by 2.07 °C in the simulation.",
+        "reason": "The Transition identifies the control and irrigation method. The Claim preserves the surface measure, mean, direction and size. It cannot quantify air cooling.",
+        "reviewer": "AI pilot, source and Claim comparison",
+        "fingerprint": "2b0c043da9277e804f70d35ffe3377e22591a8b2d016b5fc4cd65b8191c028af",
+        "current": "match",
+        "records": [
+          {
+            "id": "P000002_CL001",
+            "source": {
+              "concept": "model-estimated irrigation",
+              "state": "applied"
+            },
+            "target": {
+              "concept": "land surface temperature",
+              "state": "decrease"
+            },
+            "description": "Applying model-estimated irrigation in regional climate simulations decreases the mean land surface temperature by approximately 2.07 °C averaged over the Indo-Gangetic Plain during the pre-monsoon season compared to a no-irrigation control.",
+            "relation": "causal",
+            "scope": {
+              "id": "P000002_T001",
+              "paper_id": "P000002",
+              "from_context_id": "P000002_C004",
+              "to_context_id": "P000002_C006",
+              "label": "Model-estimated irrigation effect on land surface temperature",
+              "aliases": [],
+              "description": "Compares land surface temperature cooling between model-estimated irrigation and the no-irrigation control over the Indo-Gangetic Plain during pre-monsoon.",
+              "evidence_block_ids": [
+                "P000002:S01:P0018",
+                "P000002:S01:P0023"
+              ],
+              "owner_paper_id": "P000002"
+            },
+            "conditioning": [
+              "P000002_F001",
+              "P000002_F002"
+            ],
+            "blocks": [
+              "P000002:S01:P0018",
+              "P000002:S01:P0023"
+            ]
+          }
+        ],
+        "reference_text": {
+          "P000002:S01:P0018": "We compute the mean land surface temperature (LST) differences over the simulation period between three experiments (CTL, MOD, and AGR). The difference between MOD and CTL exhibits large cooling of about 2.07 °C averaged over Indo- Gangetic Plain in response to model-estimated irrigation (Fig. 2a), in agreement with earlier studies<sup>12</sup>. In contrast, the difference between AGR and CTL shows the limited irrigation cooling effect of 0.42 °C averaged over the same area (Fig. 2b). Finally, the difference between MOD and AGR provides the magnitude by which the cooling effect is overestimated with model-estimated irrigation data compared to realistic irrigation data (Fig. 2c). The influence of model-estimated irrigation is 4.9 times higher than the census-based irrigation on land surface temperature, with the mean overestimation value of 1.65 °C spatially averaged over the Indo-Gangetic Plain. Similarly, the moistening effect is also overestimated by model-estimated irrigation application over Indo-Gangetic Plain as census-based irrigation reduces relative humidity by only 2.47%, around 10% lesser than model- estimated irrigation (Supplementary Fig. 7). The high temperature during April–May results in soil moisture drying, leading to"
+        }
+      },
+      {
+        "region": "IN_CWA_HUMID_SUBTROPICAL",
+        "paper": "P000002",
+        "test": "accuracy_selected_effect",
+        "claims": [
+          "P000002_CL002"
+        ],
+        "reference_blocks": [
+          "P000002:S01:P0018"
+        ],
+        "decision": "match",
+        "expected": "census-based irrigation versus no irrigation in the Indo-Gangetic Plain. Mean land surface temperature fell by 0.42 °C in the simulation.",
+        "reason": "The Transition identifies the control and irrigation method. The Claim preserves the surface measure, mean, direction and size. It cannot quantify air cooling.",
+        "reviewer": "AI pilot, source and Claim comparison",
+        "fingerprint": "2b0c043da9277e804f70d35ffe3377e22591a8b2d016b5fc4cd65b8191c028af",
+        "current": "match",
+        "records": [
+          {
+            "id": "P000002_CL002",
+            "source": {
+              "concept": "agricultural census-based irrigation",
+              "state": "presence"
+            },
+            "target": {
+              "concept": "land surface temperature",
+              "state": "decreased by 0.42 c"
+            },
+            "description": "Applying agricultural census-based irrigation in WRF-CLM4 model simulations reduces the mean land surface temperature by 0.42 °C averaged over the Indo-Gangetic Plain during the pre-monsoon season compared to a no-irrigation control scenario.",
+            "relation": "causal",
+            "scope": {
+              "id": "P000002_T002",
+              "paper_id": "P000002",
+              "from_context_id": "P000002_C004",
+              "to_context_id": "P000002_C005",
+              "label": "Agricultural census-based irrigation effect on land surface temperature",
+              "aliases": [],
+              "description": "Compares land surface temperature cooling between agricultural census-based irrigation and the no-irrigation control over the Indo-Gangetic Plain during pre-monsoon.",
+              "evidence_block_ids": [
+                "P000002:S01:P0018",
+                "P000002:S01:P0023"
+              ],
+              "owner_paper_id": "P000002"
+            },
+            "conditioning": [],
+            "blocks": [
+              "P000002:S01:P0018",
+              "P000002:S01:P0023"
+            ]
+          }
+        ],
+        "reference_text": {
+          "P000002:S01:P0018": "We compute the mean land surface temperature (LST) differences over the simulation period between three experiments (CTL, MOD, and AGR). The difference between MOD and CTL exhibits large cooling of about 2.07 °C averaged over Indo- Gangetic Plain in response to model-estimated irrigation (Fig. 2a), in agreement with earlier studies<sup>12</sup>. In contrast, the difference between AGR and CTL shows the limited irrigation cooling effect of 0.42 °C averaged over the same area (Fig. 2b). Finally, the difference between MOD and AGR provides the magnitude by which the cooling effect is overestimated with model-estimated irrigation data compared to realistic irrigation data (Fig. 2c). The influence of model-estimated irrigation is 4.9 times higher than the census-based irrigation on land surface temperature, with the mean overestimation value of 1.65 °C spatially averaged over the Indo-Gangetic Plain. Similarly, the moistening effect is also overestimated by model-estimated irrigation application over Indo-Gangetic Plain as census-based irrigation reduces relative humidity by only 2.47%, around 10% lesser than model- estimated irrigation (Supplementary Fig. 7). The high temperature during April–May results in soil moisture drying, leading to"
+        }
+      },
+      {
+        "region": "IN_CWA_HUMID_SUBTROPICAL",
+        "paper": "P000002",
+        "test": "accuracy_selected_effect",
+        "claims": [
+          "P000002_CL005"
+        ],
+        "reference_blocks": [
+          "P000002:S01:P0024"
+        ],
+        "decision": "match",
+        "expected": "Census-based irrigation versus control. Pre-monsoon 95th percentile of daily maximum temperature fell by less than 1 °C.",
+        "reason": "The description supplies the percentile and magnitude. T004 names the heat comparison. Do not substitute the prior studies cited in the same block.",
+        "reviewer": "AI pilot, source and Claim comparison",
+        "fingerprint": "2b0c043da9277e804f70d35ffe3377e22591a8b2d016b5fc4cd65b8191c028af",
+        "current": "match",
+        "records": [
+          {
+            "id": "P000002_CL005",
+            "source": {
+              "concept": "agricultural census-based irrigation",
+              "state": "applied"
+            },
+            "target": {
+              "concept": "extreme dry heat conditions",
+              "state": "decrease"
+            },
+            "description": "Applying realistic agricultural census-based irrigation during the pre-monsoon season reduces extreme dry heat, represented by the 95th percentile of daily maximum temperature, by less than 1 °C over the Indo-Gangetic Plain.",
+            "relation": "causal",
+            "scope": {
+              "id": "P000002_T004",
+              "paper_id": "P000002",
+              "from_context_id": "P000002_C004",
+              "to_context_id": "P000002_C005",
+              "label": "Census-based irrigation effect on heat stress extremes",
+              "aliases": [],
+              "description": "Evaluates the impact of realistic irrigation volumes on extreme dry and moist heat conditions represented by the 95th percentile of temperature metrics.",
+              "evidence_block_ids": [
+                "P000002:S01:P0022",
+                "P000002:S01:P0024"
+              ],
+              "owner_paper_id": "P000002"
+            },
+            "conditioning": [],
+            "blocks": [
+              "P000002:S01:P0024"
+            ]
+          }
+        ],
+        "reference_text": {
+          "P000002:S01:P0024": "(Tmax_95) and daily wet-bulb temperature (Tw_95) during the pre- monsoon season represent extreme dry heat and moist heat conditions, respectively. The difference in average Tmax_95 during 2004–2016 in AGR and CTL scenarios shows that irrigation reduces extreme dry heat by less than 1 °C (Supplementary Fig. 15a) in contrast with upto 3 °C reductions during annual maximum daytime temperature shown in model-driven study<sup>1</sup>. Extreme moist heat conditions represented by Tw_95 have increased by 0.22 °C over Indo-Gangetic Plain with irrigation application, which is lower than the previous model-simulated estimates of 3–6 °C shown in the model-driven study<sup>12</sup> (Supplementary Fig. 15b). Here, the extreme dry heat and moist heat response to model-estimated irrigation are higher than census-based irrigation and consistent with previous model-driven studies (Supplementary Fig. 16). Further, irrigation prescribed in the AGR experiment does not substantially reduce the planetary boundary layer (PBL) height compared to the MOD experiment (Supplementary Fig. 17a, b)."
+        }
+      },
+      {
+        "region": "IN_CWA_HUMID_SUBTROPICAL",
+        "paper": "P000002",
+        "test": "accuracy_selected_effect",
+        "claims": [
+          "P000002_CL006"
+        ],
+        "reference_blocks": [
+          "P000002:S01:P0024"
+        ],
+        "decision": "match",
+        "expected": "Census-based irrigation versus control. Pre-monsoon 95th percentile of daily wet-bulb temperature rose by 0.22 °C.",
+        "reason": "The description supplies the percentile and magnitude. T004 names the heat comparison. Do not substitute the prior studies cited in the same block.",
+        "reviewer": "AI pilot, source and Claim comparison",
+        "fingerprint": "2b0c043da9277e804f70d35ffe3377e22591a8b2d016b5fc4cd65b8191c028af",
+        "current": "match",
+        "records": [
+          {
+            "id": "P000002_CL006",
+            "source": {
+              "concept": "agricultural census-based irrigation",
+              "state": "applied"
+            },
+            "target": {
+              "concept": "extreme moist heat conditions",
+              "state": "increase"
+            },
+            "description": "Applying realistic agricultural census-based irrigation during the pre-monsoon season increases extreme moist heat, represented by the 95th percentile of daily wet-bulb temperature, by 0.22 °C over the Indo-Gangetic Plain.",
+            "relation": "causal",
+            "scope": {
+              "id": "P000002_T004",
+              "paper_id": "P000002",
+              "from_context_id": "P000002_C004",
+              "to_context_id": "P000002_C005",
+              "label": "Census-based irrigation effect on heat stress extremes",
+              "aliases": [],
+              "description": "Evaluates the impact of realistic irrigation volumes on extreme dry and moist heat conditions represented by the 95th percentile of temperature metrics.",
+              "evidence_block_ids": [
+                "P000002:S01:P0022",
+                "P000002:S01:P0024"
+              ],
+              "owner_paper_id": "P000002"
+            },
+            "conditioning": [],
+            "blocks": [
+              "P000002:S01:P0024"
+            ]
+          }
+        ],
+        "reference_text": {
+          "P000002:S01:P0024": "(Tmax_95) and daily wet-bulb temperature (Tw_95) during the pre- monsoon season represent extreme dry heat and moist heat conditions, respectively. The difference in average Tmax_95 during 2004–2016 in AGR and CTL scenarios shows that irrigation reduces extreme dry heat by less than 1 °C (Supplementary Fig. 15a) in contrast with upto 3 °C reductions during annual maximum daytime temperature shown in model-driven study<sup>1</sup>. Extreme moist heat conditions represented by Tw_95 have increased by 0.22 °C over Indo-Gangetic Plain with irrigation application, which is lower than the previous model-simulated estimates of 3–6 °C shown in the model-driven study<sup>12</sup> (Supplementary Fig. 15b). Here, the extreme dry heat and moist heat response to model-estimated irrigation are higher than census-based irrigation and consistent with previous model-driven studies (Supplementary Fig. 16). Further, irrigation prescribed in the AGR experiment does not substantially reduce the planetary boundary layer (PBL) height compared to the MOD experiment (Supplementary Fig. 17a, b)."
+        }
+      },
+      {
+        "region": "IN_CWA_HUMID_SUBTROPICAL",
+        "paper": "P000001",
+        "test": "accuracy_selected_effect",
+        "claims": [
+          "P000001_CL001"
+        ],
+        "reference_blocks": [
+          "P000001:S07:P0053"
+        ],
+        "decision": "partial",
+        "expected": "Rabi peak maximum declined from 31.7 to 31.4 °C. This block alone cannot isolate the irrigation effect.",
+        "reason": "The numerical comparison matches. The Claim gives a causal interpretation beyond its cited passage.",
+        "reviewer": "AI pilot, source and Claim comparison",
+        "fingerprint": "ac708782457036a5882225f4b8b8d9a74e0159067dd4b578b7c8d506555c7500",
+        "current": "partial",
+        "records": [
+          {
+            "id": "P000001_CL001",
+            "source": {
+              "concept": "agricultural irrigation expansion",
+              "state": "green revolution implementation"
+            },
+            "target": {
+              "concept": "near-surface maximum air temperature",
+              "state": "reduced maximum temperature"
+            },
+            "description": "In northwestern India, mean peak growing season maximum air temperatures declined from 31.7°C in the pre-Green Revolution period to 31.4°C in the post-Green Revolution period, reflecting irrigation-induced cooling.",
+            "relation": "causal",
+            "scope": {
+              "id": "P000001_T001",
+              "paper_id": "P000001",
+              "from_context_id": "P000001_C011",
+              "to_context_id": "P000001_C012",
+              "label": "NW India pre- to post-Green Revolution temperature change",
+              "aliases": [],
+              "description": "Comparison of monthly and seasonal air temperatures between the pre-Green Revolution period (1947–1964) and the post-Green Revolution period (1980–2003) in northwestern India.",
+              "evidence_block_ids": [
+                "P000001:S07:P0052",
+                "P000001:S07:P0053"
+              ],
+              "owner_paper_id": "P000001"
+            },
+            "conditioning": [],
+            "blocks": [
+              "P000001:S07:P0053"
+            ]
+          }
+        ],
+        "reference_text": {
+          "P000001:S07:P0053": "were calculated for the pre-GR and post-GR periods. The results indicate a lower maximum and average temperature and DTR during both growing seasons and peak growing season months of the rabi and zaid seasons (Figure 3). For example, it was found that the mean peak growing season maximum temperature for the rabi crop was 31.7°C and 31.4°C during the pre- and post-GR periods, respectively. Moreover, the mean peak growing season DTR was 16°C and 15.8°C during the pre- and post-GR period, respectively. In other words, 0.34°C and 0.18°C cooling and decline had occurred for the mean growing season maximum temperature and DTR, respectively, during the post-GR period. For the zaid crop, the mean growing season maximum temperature was 36.2 and 35.9°C during the pre- and post-GR period, respectively. In addition, the mean growing season DTR was 15.56°C and 15.5°C during the pre- and post-GR period, respectively. Hence, for the zaid season, 0.3°C and 0.06°C declines occurred for maximum temperature and DTR, respectively, during the post-GR period."
+        }
+      },
+      {
+        "region": "IN_CWA_HUMID_SUBTROPICAL",
+        "paper": "P000011",
+        "test": "consistency_paired_cases",
+        "claims": [
+          "P000011_CL001",
+          "P000011_CL006"
+        ],
+        "reference_blocks": [
+          "P000011:S05:P0016",
+          "P000011:S16:P0074",
+          "P000011:S16:P0075",
+          "P000011:S16:P0076"
+        ],
+        "decision": "distinguished",
+        "expected": "Kolkata model. Conversion to built-up land warmed the area. Irrigated cropland cooled most areas by less than 0.3 °C.",
+        "reason": "T001 and T002 start at C002 but point to C003 and C004. Their land changes differ, so opposite signs can coexist.",
+        "reviewer": "AI pilot, source and Claim comparison",
+        "fingerprint": "7a173b6f37984eef2152ccbbb099f4c26304acaeb2d5125287556c0e5a1fc430",
+        "current": "distinguished",
+        "records": [
+          {
+            "id": "P000011_CL001",
+            "source": {
+              "concept": "land cover conversion",
+              "state": "wetlands and croplands to built-up areas"
+            },
+            "target": {
+              "concept": "regional air temperature",
+              "state": "increased by 1.2 to 4 c"
+            },
+            "description": "Converting wetlands and croplands to built-up areas in the urbanization simulation caused average temperatures to rise by 1.2–4 °C across most of the study domain during the dry season period.",
+            "relation": "causal",
+            "scope": {
+              "id": "P000011_T001",
+              "paper_id": "P000011",
+              "from_context_id": "P000011_C002",
+              "to_context_id": "P000011_C003",
+              "label": "Urbanization scenario versus real weather simulation",
+              "aliases": [],
+              "description": "Comparison of microclimate variables between the baseline real weather simulation and a scenario where all wetlands and croplands are converted to built-up areas.",
+              "evidence_block_ids": [
+                "P000011:S10:P0045"
+              ],
+              "owner_paper_id": "P000011"
+            },
+            "conditioning": [],
+            "blocks": [
+              "P000011:S05:P0016",
+              "P000011:S16:P0074"
+            ]
+          },
+          {
+            "id": "P000011_CL006",
+            "source": {
+              "concept": "land cover conversion",
+              "state": "wetlands and dry croplands to irrigated croplands"
+            },
+            "target": {
+              "concept": "regional air temperature",
+              "state": "decrease"
+            },
+            "description": "Converting wetlands and dry croplands to irrigated croplands reduces regional air temperature by less than 0.3 °C in most areas, partly due to enhanced evapotranspiration and heat capacity.",
+            "relation": "causal",
+            "scope": {
+              "id": "P000011_T002",
+              "paper_id": "P000011",
+              "from_context_id": "P000011_C002",
+              "to_context_id": "P000011_C004",
+              "label": "Irrigation expansion scenario versus real weather simulation",
+              "aliases": [],
+              "description": "Comparison of microclimate variables between the baseline real weather simulation and a scenario where wetlands and dry croplands are converted to irrigated cropland.",
+              "evidence_block_ids": [
+                "P000011:S10:P0045"
+              ],
+              "owner_paper_id": "P000011"
+            },
+            "conditioning": [
+              "P000011_F009",
+              "P000011_F013"
+            ],
+            "blocks": [
+              "P000011:S16:P0075",
+              "P000011:S16:P0076"
+            ]
+          }
+        ],
+        "reference_text": {
+          "P000011:S05:P0016": "To explore potential climatic consequences of land cover change in the Kolkata Metropolitan Development area, we projected microclimate conditions in this area using the Weather Research and Forecasting (WRF) model driven by future land use scenarios. Specifically, we considered two land conversion scenarios including an urbanization scenario that all the wetlands and croplands would be converted to built-up areas, and an irrigation expansion scenario in which all wetlands and dry croplands would be replaced by irrigated croplands. Results indicated that land use and land cover (LULC) change would dramatically increase regional temperature in this area under the urbanization scenario, but expanded irrigation tended to have a cooling effect. In the urbanization scenario, precipitation center tended to move eastward and lead to increased rainfall in eastern parts of this region. Increased irrigation stimulated rainfall in central and eastern areas but reduced rainfall in southwestern and northwestern parts of the study area. This study also demonstrated that urbanization significantly reduced latent heat fluxes and albedo of land surface; while increased sensible heat flux changes following urbanization suggested that developed land surfaces mainly acted as heat sources. In this study, climate change projection not only predicts future spatiotemporal patterns of multiple climate factors, but also provides valuable insights into policy making related to land use management, water resource management, and agriculture management to adapt and mitigate future climate changes in this populous region.",
+          "P000011:S16:P0074": "Model simulation indicated that changing land covers would substantially altered multiple meteorological factors and associated water and energy fluxes. Fig. 5 demonstrated differences in temperature of the two LULC change scenarios relative to the real weather simulation. Land conversion from wetlands and croplands to urban areas resulted in over 3.0 °C increases of temperature in most parts of domain 4. Land conversion has been considered as one of the most significant and far-reaching modifications to natural ecosystems (Van Asselen and Verburg, 2013). Built-up areas dramatically alter surface areas, thermal characteristics, and moisture pathways and tend to add extra energy supply to ecosystems (Grimmond, 2007). Our simulation showed that if the study area was totally urbanized, average temperature would increase by 1.2–4 °C (Fig. 5A). This result is consistent with the previous investigations for major Asian cities (Taniguchi et al., 2007).",
+          "P000011:S16:P0075": "Comparison between scenario 2 and real weather simulation indicated that expanding irrigated croplands mainly resulted in",
+          "P000011:S16:P0076": "reductions in temperature (Fig. 5B). In most parts of domain 4, decreased temperature was less than 0.3 °C. Reduction in temperature in scenario 2 could partly be attributed to the enhanced evapotranspiration and heat capacity in irrigated croplands when compared with wetlands (Kalnay and Cai, 2003)."
+        }
+      },
+      {
+        "region": "IN_CWA_HUMID_SUBTROPICAL",
+        "paper": "P000010",
+        "test": "consistency_paired_cases",
+        "claims": [
+          "P000010_CL001",
+          "P000010_CL002"
+        ],
+        "reference_blocks": [
+          "P000010:S03:P0040",
+          "P000010:S03:P0042",
+          "P000010:S03:P0043"
+        ],
+        "decision": "needs_review",
+        "expected": "River interlinking scenario. Keep Odisha and Chhattisgarh declines separate from increases in Bihar, Jharkhand and eastern Uttar Pradesh. Keep means distinct from medians.",
+        "reason": "Same source State, C005 and no explicit conditioning IDs. Both descriptions use broad eastern labels. Resolve the receiving area and statistic from the paper before local use. Opposite signs alone are not an error.",
+        "reviewer": "AI pilot, source and Claim comparison",
+        "fingerprint": "5aa0e236addce704bb63d6163a7ccd4f514410f50697495f9afb6d73068aeae3",
+        "current": "needs_review",
+        "records": [
+          {
+            "id": "P000010_CL001",
+            "source": {
+              "concept": "irrigated area fraction",
+              "state": "increase"
+            },
+            "target": {
+              "concept": "september monsoon precipitation",
+              "state": "decrease"
+            },
+            "description": "Expanding irrigated areas via river interlinking causes a statistically significant reduction in September rainfall of up to 12% across central, eastern, northern, and western arid regions of India.",
+            "relation": "causal",
+            "scope": {
+              "id": "P000010_C005",
+              "paper_id": "P000010",
+              "parent_ids": [
+                "P000010_C003"
+              ],
+              "label": "Irrigation run with increased interlinking irrigation",
+              "aliases": [],
+              "spatial_support_json": null,
+              "evidence_block_ids": [
+                "P000010:S00:P0018",
+                "P000010:S03:P0037",
+                "P000010:S03:P0038",
+                "P000010:S10:P0085"
+              ],
+              "owner_paper_id": "P000010"
+            },
+            "conditioning": [],
+            "blocks": [
+              "P000010:S03:P0039",
+              "P000010:S03:P0040",
+              "P000010:S03:P0042"
+            ]
+          },
+          {
+            "id": "P000010_CL002",
+            "source": {
+              "concept": "irrigated area fraction",
+              "state": "increase"
+            },
+            "target": {
+              "concept": "september monsoon precipitation",
+              "state": "increase"
+            },
+            "description": "The same irrigation expansion simultaneously increases September rainfall by up to 12% in eastern India and by 10% over parts of the Deccan plateau, altering spatial rainfall patterns.",
+            "relation": "causal",
+            "scope": {
+              "id": "P000010_C005",
+              "paper_id": "P000010",
+              "parent_ids": [
+                "P000010_C003"
+              ],
+              "label": "Irrigation run with increased interlinking irrigation",
+              "aliases": [],
+              "spatial_support_json": null,
+              "evidence_block_ids": [
+                "P000010:S00:P0018",
+                "P000010:S03:P0037",
+                "P000010:S03:P0038",
+                "P000010:S10:P0085"
+              ],
+              "owner_paper_id": "P000010"
+            },
+            "conditioning": [],
+            "blocks": [
+              "P000010:S03:P0042",
+              "P000010:S03:P0043"
+            ]
+          }
+        ],
+        "reference_text": {
+          "P000010:S03:P0040": "**Fig. 4 | Change in September precipitation after river-interlinking. a** Percentage change in mean daily precipitation between WRF irrigation run (IRR) and control run (CTL) (IRR-CTL) for the month of September. Hatch lines mark regions where the difference was found statistically significant at 90% confidence tested on 660 data points. **b** Violin plots of percentage change for all years in mean September rainfall for regions marked in (a). Median and mean change for all years are represented by red and black horizontal lines, respectively. Median percentage change is also written with the name of each region. There is a significant reduction in September precipitation of up to 12% in central (state of Madhya Pradesh), eastern (states of Odisha and Chhattisgarh), northern (state of Uttarakhand in western Himalaya), and western arid region (states of Rajasthan and Gujarat) of India.",
+          "P000010:S03:P0042": "Figure 4a shows the spatial distribution of mean percentage change in September rainfall for various regions in India for all years. The statistical significance of mean precipitation change was tested using a t-test on September precipitation from CTL and IRR runs (660 data points). Statistically significant regions have been hatched in the figure. The regions which experience statistically significant (_p\\<_0.05) declines in September monsoon rainfall are central India (R1), east peninsular India (R2), coastal Gujrat (R3), east-central India (R4), the dry western region of Rajasthan (R5), western Himalayan foothills in Uttarakhand (R6). Figure 4b shows the probability distribution of percentage change in these regions as violin plots with the median and mean value shown by a red and black colored horizontal line, respectively, and _p_-values of the t-test on mean precipitation change written below each violin plot. Notably, the distribution of precipitation changes in these regions contains huge tails on the positive changes, particularly R3, R4, R5, R7, and R8. They experience sporadic events of precipitation increase in the form of extreme precipitation (more than 100% increase) with a systematic precipitation decrease where most of the values in the distribution are negative. Due to this, while a region experiences multiple years of precipitation deficits, we underestimate the precipitation reduction due to the heavy tails of surplus years. For example, in R3, R4, and R5, the precipitation reduction with the highest frequency is between 20–30%, whereas the mean value in these regions reports negligible or a positive change which could be misleading. Hence, while the driest region of India, the western region of Rajasthan (Fig. 4, R4), shows a mean increase in September precipitation of around 10%, it experiences a 10% median decline in rainfall. The highest median reduction is about 12 % in region R4 (the state of Odisha), followed by 10% in R2 (the state of Andhra Pradesh), 10% in R5 (the state of Rajasthan), and 9% in R3 (the state of Gujarat). The rainfall in central India, a part of the core monsoon zone, also shows an 8% decline in the simulated September rainfall due to interlinking. The western Himalayan foothills in Uttarakhand and east- central India also shows a moderate decline (6.4%) in September rainfall due to excess irrigation from the proposed interlinking. It is<tbc>",
+          "P000010:S03:P0043": "<tbc>worth noting that while there is a reduction in September precipitation in generally dry parts of the country, there is also an increase in Sep- tember precipitation by up to 12% in east India (R8, states of Bihar, Jharkhand, and eastern Uttar Pradesh) and up to 10% in parts of the Deccan plateau (R7, states of Maharashtra and Telangana). Hence, there is conclusive evidence that river interlinking projects can alter the spatial pattern of ISM rainfall."
+        }
+      },
+      {
+        "region": "IN_CWA_HUMID_SUBTROPICAL",
+        "paper": "P000002",
+        "test": "completeness_reference_findings",
+        "claims": [
+          "P000002_CL008"
+        ],
+        "reference_blocks": [
+          "P000002:S01:P0029"
+        ],
+        "decision": "represented",
+        "expected": "Uttar Pradesh and Bihar. Satellite test for evapotranspiration and daytime land surface temperature was not significant.",
+        "reason": "CL008 records the test result. Avoid inferring absence of an effect from a nonsignificant result.",
+        "reviewer": "AI pilot, source and Claim comparison",
+        "fingerprint": "2b0c043da9277e804f70d35ffe3377e22591a8b2d016b5fc4cd65b8191c028af",
+        "current": "represented",
+        "records": [
+          {
+            "id": "P000002_CL008",
+            "source": {
+              "concept": "evapotranspiration",
+              "state": "from irrigated fields"
+            },
+            "target": {
+              "concept": "daytime land surface temperature",
+              "state": "no significant lowering effect"
+            },
+            "description": "Applying the same Granger causality framework to evapotranspiration and daytime land surface temperature over Uttar Pradesh and Bihar during April–May yields a statistically insignificant relationship, indicating that local evapotranspiration does not contribute to temperature reduction.",
+            "relation": "associative",
+            "scope": {
+              "id": "P000002_T005",
+              "paper_id": "P000002",
+              "from_context_id": "P000002_C010",
+              "to_context_id": "P000002_C011",
+              "label": "Aerosol versus evapotranspiration causal effects on land surface temperature",
+              "aliases": [],
+              "description": "Contrasts the statistical causal relationship between aerosol optical depth and land surface temperature against that of evapotranspiration and temperature using Granger tests.",
+              "evidence_block_ids": [
+                "P000002:S01:P0029",
+                "P000002:S02:P0043"
+              ],
+              "owner_paper_id": "P000002"
+            },
+            "conditioning": [
+              "P000002_F033",
+              "P000002_F034"
+            ],
+            "blocks": [
+              "P000002:S01:P0029"
+            ]
+          }
+        ],
+        "reference_text": {
+          "P000002:S01:P0029": "Indo-Gangetic Plain (Fig. 4c). A significant negative linear relationship is observed between AOD and daytime LST (_r_=−0.46, _p_=1.722×10<sup>−41</sup>). However, a weak positive linear relationship is witnessed between AOD and daytime LST over the Indian region as AOD and LST observed over the rest of India are different from the Indo-Gangetic plain (Supplementary Fig. 18a). We also perform the statistical Granger Causality test on the satellite observations of daytime LST and AOD from MODIS (Fig. 4d). The results showed a statistically significant causal relationship; AOD Granger causes LST, attributing a spatially prominent decrease of LST over Uttar Pradesh and Bihar during April and May to high aerosol concentrations. The same test, when performed with daytime LST and evapotranspiration from MODIS, showed statistically insignificant causal relation between them, indicating that evapotranspiration from irrigated fields does not contribute to the lowering of temperature over the Uttar Pradesh and Bihar (Fig. 4d). However, the results showed a statistically significant causal relationship for both the test: AOD Granger-causes LST and ET Granger-causes LST over Punjab and Haryana showing ET from limited irrigation have impact over temperature (Supplementary Fig. 18b)."
+        }
+      },
+      {
+        "region": "IN_CWA_HUMID_SUBTROPICAL",
+        "paper": "P000002",
+        "test": "completeness_reference_findings",
+        "claims": [],
+        "reference_blocks": [
+          "P000002:S01:P0029"
+        ],
+        "decision": "missing",
+        "expected": "Punjab and Haryana. The same test yielded a significant relationship.",
+        "reason": "Reviewed all eight Claims. No separate Claim captures this regional contrast. This records a test result, not a physical causal mechanism or a cooling magnitude.",
+        "reviewer": "AI pilot, source and Claim comparison",
+        "fingerprint": "2b0c043da9277e804f70d35ffe3377e22591a8b2d016b5fc4cd65b8191c028af",
+        "current": "missing",
+        "records": [],
+        "reference_text": {
+          "P000002:S01:P0029": "Indo-Gangetic Plain (Fig. 4c). A significant negative linear relationship is observed between AOD and daytime LST (_r_=−0.46, _p_=1.722×10<sup>−41</sup>). However, a weak positive linear relationship is witnessed between AOD and daytime LST over the Indian region as AOD and LST observed over the rest of India are different from the Indo-Gangetic plain (Supplementary Fig. 18a). We also perform the statistical Granger Causality test on the satellite observations of daytime LST and AOD from MODIS (Fig. 4d). The results showed a statistically significant causal relationship; AOD Granger causes LST, attributing a spatially prominent decrease of LST over Uttar Pradesh and Bihar during April and May to high aerosol concentrations. The same test, when performed with daytime LST and evapotranspiration from MODIS, showed statistically insignificant causal relation between them, indicating that evapotranspiration from irrigated fields does not contribute to the lowering of temperature over the Uttar Pradesh and Bihar (Fig. 4d). However, the results showed a statistically significant causal relationship for both the test: AOD Granger-causes LST and ET Granger-causes LST over Punjab and Haryana showing ET from limited irrigation have impact over temperature (Supplementary Fig. 18b)."
+        }
+      },
+      {
+        "region": "IN_CWA_HUMID_SUBTROPICAL",
+        "paper": "P000002",
+        "test": "redundancy_effect_lineage",
+        "claims": [
+          "P000002_CL005",
+          "P000002_CL006"
+        ],
+        "reference_blocks": [
+          "P000002:S01:P0024"
+        ],
+        "decision": "different_outcomes",
+        "expected": "One experiment, two distinct heat outcomes.",
+        "reason": "Separate dry and moist heat results even with identical passages. These are not two independent studies.",
+        "reviewer": "AI pilot, source and Claim comparison",
+        "fingerprint": "2b0c043da9277e804f70d35ffe3377e22591a8b2d016b5fc4cd65b8191c028af",
+        "current": "different_outcomes",
+        "records": [
+          {
+            "id": "P000002_CL005",
+            "source": {
+              "concept": "agricultural census-based irrigation",
+              "state": "applied"
+            },
+            "target": {
+              "concept": "extreme dry heat conditions",
+              "state": "decrease"
+            },
+            "description": "Applying realistic agricultural census-based irrigation during the pre-monsoon season reduces extreme dry heat, represented by the 95th percentile of daily maximum temperature, by less than 1 °C over the Indo-Gangetic Plain.",
+            "relation": "causal",
+            "scope": {
+              "id": "P000002_T004",
+              "paper_id": "P000002",
+              "from_context_id": "P000002_C004",
+              "to_context_id": "P000002_C005",
+              "label": "Census-based irrigation effect on heat stress extremes",
+              "aliases": [],
+              "description": "Evaluates the impact of realistic irrigation volumes on extreme dry and moist heat conditions represented by the 95th percentile of temperature metrics.",
+              "evidence_block_ids": [
+                "P000002:S01:P0022",
+                "P000002:S01:P0024"
+              ],
+              "owner_paper_id": "P000002"
+            },
+            "conditioning": [],
+            "blocks": [
+              "P000002:S01:P0024"
+            ]
+          },
+          {
+            "id": "P000002_CL006",
+            "source": {
+              "concept": "agricultural census-based irrigation",
+              "state": "applied"
+            },
+            "target": {
+              "concept": "extreme moist heat conditions",
+              "state": "increase"
+            },
+            "description": "Applying realistic agricultural census-based irrigation during the pre-monsoon season increases extreme moist heat, represented by the 95th percentile of daily wet-bulb temperature, by 0.22 °C over the Indo-Gangetic Plain.",
+            "relation": "causal",
+            "scope": {
+              "id": "P000002_T004",
+              "paper_id": "P000002",
+              "from_context_id": "P000002_C004",
+              "to_context_id": "P000002_C005",
+              "label": "Census-based irrigation effect on heat stress extremes",
+              "aliases": [],
+              "description": "Evaluates the impact of realistic irrigation volumes on extreme dry and moist heat conditions represented by the 95th percentile of temperature metrics.",
+              "evidence_block_ids": [
+                "P000002:S01:P0022",
+                "P000002:S01:P0024"
+              ],
+              "owner_paper_id": "P000002"
+            },
+            "conditioning": [],
+            "blocks": [
+              "P000002:S01:P0024"
+            ]
+          }
+        ],
+        "reference_text": {
+          "P000002:S01:P0024": "(Tmax_95) and daily wet-bulb temperature (Tw_95) during the pre- monsoon season represent extreme dry heat and moist heat conditions, respectively. The difference in average Tmax_95 during 2004–2016 in AGR and CTL scenarios shows that irrigation reduces extreme dry heat by less than 1 °C (Supplementary Fig. 15a) in contrast with upto 3 °C reductions during annual maximum daytime temperature shown in model-driven study<sup>1</sup>. Extreme moist heat conditions represented by Tw_95 have increased by 0.22 °C over Indo-Gangetic Plain with irrigation application, which is lower than the previous model-simulated estimates of 3–6 °C shown in the model-driven study<sup>12</sup> (Supplementary Fig. 15b). Here, the extreme dry heat and moist heat response to model-estimated irrigation are higher than census-based irrigation and consistent with previous model-driven studies (Supplementary Fig. 16). Further, irrigation prescribed in the AGR experiment does not substantially reduce the planetary boundary layer (PBL) height compared to the MOD experiment (Supplementary Fig. 17a, b)."
+        }
+      }
+    ]
+  },
+  "counts": {
+    "accuracy_selected_effect": {
+      "match": 6,
+      "partial": 1
+    },
+    "consistency_paired_cases": {
+      "distinguished": 2,
+      "needs_review": 1
+    },
+    "completeness_reference_findings": {
+      "represented": 5,
+      "missing": 1
+    },
+    "timeliness_phase_retention": {
+      "period_visible": 2
+    },
+    "redundancy_effect_lineage": {
+      "shared_estimate": 1,
+      "different_outcomes": 1
+    }
+  },
+  "BQ01_CL011_mentions": [
+    "The cooling effect is seasonally constrained; during early monsoon months, irrigated areas may still experience slight warming rather than cooling, though the rate remains lower than in unirrigated zones. [# Impacts of irrigation and anthropogenic aerosols on the water balance, heat fluxes, and surface temperature in a river basin (2007), pp. 11,14, Claim P000003_CL011]",
+    "During the early monsoon season (June–August), irrigated stations show a positive temperature trend of 0.06°C per decade instead of cooling, demonstrating that irrigation attenuates but does not eliminate warming during wetter periods. [# Impacts of irrigation and anthropogenic aerosols on the water balance, heat fluxes, and surface temperature in a river basin (2007), pp. 11,14, Claim P000003_CL011]"
+  ]
+}

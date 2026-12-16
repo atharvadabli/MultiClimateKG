@@ -1,0 +1,8 @@
+region,id,fingerprint,decision,reason,reviewer
+IN_BSH_SEMI_ARID,P000007_CL007,29244f51457da9b3efb0db6ea1b8aa6263cfdf5151e838ecfed49053d1da0c43,supported,The grid simulation reports 78% more annual evapotranspiration at full irrigation versus none.,"AI pilot, source-block review"
+IN_BSH_SEMI_ARID,P000007_CL008,31f57d383030478bd591ab2cdd7412effdfc6abaeaa914be701a11afa2b10373,unclear,The passage reports 90% for TR. Verify its expansion independently before accepting total runoff.,"AI pilot, source-block review"
+IN_BSH_SEMI_ARID,P000007_CL009,5c6cdb698943ad2070a64aff90d5fb42242b9d94deaa42fee96d4b260800de52,supported,The passage gives 28% more surface moisture in the upper 0.3 m.,"AI pilot, source-block review"
+IN_BSH_SEMI_ARID,P000007_CL010,555d6960ebe67123a2042fe1f7539450b3a5d9666495dc3dab4f8a9a4cdfaedd,supported,The simulation reports about 1 degree C of surface cooling in that cell.,"AI pilot, source-block review"
+IN_CWA_HUMID_SUBTROPICAL,P000001_CL001,246fa7a6eb37b7b9c2958edf9c592c96220e9e655b267eecf87ce886a7713671,partial,The values 31.7 and 31.4 refer to rabi. The cited block alone does not establish irrigation causation.,"AI pilot, source-block review"
+IN_CWA_HUMID_SUBTROPICAL,P000001_CL002,843a9a04118619f0c0b1db24b38fb5efe3a8361be1e04bfd40920b8db8a69a18,partial,Both rabi values match. The explanation of evaporative cooling is qualified and invokes earlier work. Check attribution.,"AI pilot, source-block review"
+IN_CWA_HUMID_SUBTROPICAL,P000001_CL003,b5d8033c92c9cadb5cd39eab7601a1684f42113af7b14fd183cc14ceb3848b02,partial,The cited passage reports both zaid changes but alone does not isolate an irrigation effect.,"AI pilot, source-block review"

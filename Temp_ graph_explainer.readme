@@ -1,0 +1,175 @@
+ClimateKG Frontend: Simple User Guide
+=====================================
+
+This file explains how to start and use the ClimateKG graph frontend.
+
+1. Start the frontend
+----------------------
+
+Open PowerShell and move to the project folder:
+
+    cd C:\Users\DELL\Desktop\climatekg-main
+
+Start the local server:
+
+    python .\visualizer\server.py --port 8765
+
+Keep this PowerShell window open. The server must keep running while you use the frontend.
+
+You should see a message similar to:
+
+    ClimateKG visualizer: http://127.0.0.1:8765
+
+2. Open the frontend
+--------------------
+
+Open Chrome, Edge, or Firefox and enter this address exactly:
+
+    http://127.0.0.1:8765
+
+Do not open `visualizer/index.html` directly by double-clicking it. The frontend needs the Python server to load the graph data.
+
+3. If the page is blank or says that artifacts are unavailable
+---------------------------------------------------------------
+
+Stop the server with:
+
+    Ctrl+C
+
+Start it again from the project root:
+
+    cd C:\Users\DELL\Desktop\climatekg-main
+    python .\visualizer\server.py --port 8765
+
+Then refresh the browser with:
+
+    Ctrl+F5
+
+The server must be started from the project root, not from inside the `visualizer` folder.
+
+4. What should appear
+---------------------
+
+The page has four main areas:
+
+- Left navigation: Graph, Entities, and Query traces.
+- Paper selector: choose an indexed paper.
+- Main graph area: shows the selected graph view.
+- Right inspector: appears after clicking a node, relationship, or ID.
+
+If the paper selector is empty, the server did not find the indexed paper files. Check that these folders exist:
+
+    climatekg\runtime\india_koppen\graphs\IN_BSH_SEMI_ARID\data
+    climatekg\runtime\india_koppen\graphs\IN_CWA_HUMID_SUBTROPICAL\data
+
+5. How to see the community graph
+----------------------------------
+
+1. Select a paper from the Paper dropdown.
+2. In the left panel, find the Graph view buttons.
+3. Click `Communities`.
+4. The main area will show connected graph communities.
+5. Larger circles have more connections.
+6. Different colors show different groups.
+7. Click a circle to inspect the object.
+8. Click a connecting line to inspect the relationship.
+
+6. Meaning of the graph views
+------------------------------
+
+Claims
+    Shows scientific relationships from an input State to an output State through a Claim.
+
+Contexts
+    Shows study settings, parent Contexts, and Context transitions.
+
+Provenance
+    Shows how one Claim is connected to its Facets, States, and supporting SourceBlocks.
+
+Communities
+    Shows the complete connected knowledge graph for the selected paper.
+
+7. What the right inspector is for
+-----------------------------------
+
+When you click an object, the right panel can show:
+
+- Object ID
+- Object type
+- Scientific description
+- Connected Contexts, Facets, Claims, or States
+- Supporting SourceBlocks
+- Source page number
+- Relationship type
+- From-node and to-node information
+
+This is useful for checking whether every Claim is connected to its Context, conditions, evidence, and scientific States.
+
+8. How to compare the two regional KGs
+---------------------------------------
+
+The paper explorer shows one paper at a time. To compare the complete regional graphs, open:
+
+    http://127.0.0.1:8765/comparison
+
+You can also click `Compare CWA vs BSH` in the top bar of the main frontend.
+
+This page shows one complete CWA graph and one complete BSH graph side by side. The nodes are placed by a simple force-directed simulation: connected nodes pull together and unrelated nodes push apart. It provides:
+
+- `Hairball` view for seeing overall connection density.
+- `Circular` view for a circular arrangement of nodes.
+- `Type rings` view for grouping nodes by type.
+- Node type filtering.
+- A visible-node limit.
+- Counts of nodes, edges, Claims, Contexts, and SourceBlocks.
+- Clickable nodes and relationship lines.
+- Separate `Zoom +`, `Zoom −`, `Reset` buttons for CWA and BSH, plus independent mouse-wheel zoom in each graph.
+- A text box that lists the selected node's stored relationships.
+- A metrics table for average degree, connected components, shortest-path distance, 1-hop/2-hop/3-hop reach, and Claim evidence coverage.
+- Additional comparison metrics for density, isolated nodes, sampled diameter, causal/associative relations, contradiction relations, Claim scope coverage, Claim endpoint coverage, Context-Facet coverage, duplicate labels, query path success, and query grounding success.
+
+The graph can look like a dense hairball when many entities are connected. That is useful: it shows high connection density. Use `Pause layout` when the shape becomes easy to inspect, or `Restart layout` to let it settle again.
+
+The path and hop values are calculated on the visible graph and use a sample of nodes for speed. `Claim evidence coverage` means the share of visible Claims connected to at least one SourceBlock. These are structural diagnostics, not scientific truth probabilities. A scientific coherence score needs a separate validated matrix calculation.
+
+The table shows `N/A` for Leiden modularity and the scientific coherence score because the current browser artifact does not contain Leiden assignments or an evidence-aware scientific validation score. Showing `N/A` is intentional; it prevents the frontend from pretending that graph connectivity proves scientific correctness.
+
+For a code-generated evaluation report, run:
+
+    python scripts\evaluate_region_kgs.py
+
+The detailed explanation is in `scripts\REGION_KG_EVALUATION_README.md`. The output JSON and CSV are saved under `climatekg\runtime\evaluation\region_kg_metrics`.
+
+Use the comparison page to judge the overall CWA and BSH knowledge graphs. Use the paper explorer to inspect detailed evidence from one paper.
+
+9. Common problems
+------------------
+
+Problem: `This site can’t be reached`
+
+    The Python server is not running. Start it again with the command in section 1.
+
+Problem: The page loads but says `Artifacts unavailable`
+
+    Start the server from `C:\Users\DELL\Desktop\climatekg-main` and refresh with Ctrl+F5.
+
+Problem: The page loads but the Paper dropdown is empty
+
+    The indexed paper folders are missing or the server is using an old process. Stop the server, restart it, and check the two folders listed in section 4.
+
+Problem: The graph area is empty
+
+    Select a paper first. Then click `Claims`, `Contexts`, `Provenance`, or `Communities`.
+
+Problem: The right panel is not visible
+
+    Click a graph circle or line. On a narrow screen, the inspector may open as a panel over the right side of the page.
+
+10. Stopping the frontend
+------------------------
+
+Return to the PowerShell window running the server and press:
+
+    Ctrl+C
+
+The frontend is local to this computer. It does not need internet access after the files and Python environment are available.

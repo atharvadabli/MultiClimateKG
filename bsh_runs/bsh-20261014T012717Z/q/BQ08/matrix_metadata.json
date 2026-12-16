@@ -1,0 +1,6 @@
+{
+  "matrix_query_id": "BSH_MATRIX_008_INCOMPLETE_L_PRIME_ALBEDO_DATA_INSUFFICIENT_REASONING",
+  "run_query_id": "BQ08",
+  "target_climate_variable": "albedo",
+  "matrix_row": "Ask about watershed L' which would require reasoning from missing data"
+}

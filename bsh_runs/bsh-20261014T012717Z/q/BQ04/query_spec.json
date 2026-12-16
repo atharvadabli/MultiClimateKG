@@ -1,0 +1,58 @@
+{
+  "query_id": "BQ04",
+  "mode": "a_to_b",
+  "context": {
+    "spatial_support": {
+      "kind": "region",
+      "name": "northwestern dry-zone command area, southern Central India transition-zone",
+      "geometry": null,
+      "resolution": "unresolved"
+    },
+    "facets": [
+      {
+        "id": "BQ04_F001",
+        "domain": "climate",
+        "notion": "monsoon season timing",
+        "description": "The comparison is for monsoon-season irrigation effects.",
+        "origin": "user",
+        "source": null,
+        "supporting_text_span": "monsoon-season",
+        "notion_embedding": null,
+        "content_embedding": null
+      },
+      {
+        "id": "BQ04_F002",
+        "domain": "land_surface",
+        "notion": "Option 2 land characteristics",
+        "description": "Southern Central India transition-zone cropland setting.",
+        "origin": "user",
+        "source": null,
+        "supporting_text_span": "Option 2 is a southern Central India transition-zone cropland setting.",
+        "notion_embedding": null,
+        "content_embedding": null
+      },
+      {
+        "id": "BQ04_F003",
+        "domain": "spatial_configuration",
+        "notion": "regional placement difference",
+        "description": "The two options differ in regional placement and irrigated land-management context.",
+        "origin": "user",
+        "source": null,
+        "supporting_text_span": "differ in regional placement and irrigated land-management context",
+        "notion_embedding": null,
+        "content_embedding": null
+      }
+    ]
+  },
+  "source": {
+    "concept": "irrigation-placement",
+    "state": ""
+  },
+  "target": {
+    "concept": "precipitation responses",
+    "state": ""
+  },
+  "intervention_description": "Comparison of Option 1 (northwestern dry-zone command area with heavily irrigated cropland, groundwater irrigation, paddy cultivation, high crop-water input) versus Option 2 (southern Central India transition-zone cropland setting), focusing on monsoon-season irrigation effects and differences in regional placement and irrigated land-management context.",
+  "user_question": "I am comparing two irrigation-placement options. What different precipitation responses should be considered for these two land settings?\n\nProvided land characteristics:\n- Option 1 is a northwestern dry-zone command area with heavily irrigated cropland.\n- Option 1 includes groundwater irrigation, paddy cultivation, and high crop-water input.\n- Option 2 is a southern Central India transition-zone cropland setting.\n- The comparison is for monsoon-season irrigation effects.\n- The two options differ in regional placement and irrigated land-management context.",
+  "ambiguities": []
+}

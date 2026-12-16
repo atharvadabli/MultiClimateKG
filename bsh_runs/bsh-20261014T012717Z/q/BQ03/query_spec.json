@@ -1,0 +1,83 @@
+{
+  "query_id": "BQ03",
+  "mode": "a_to_b",
+  "context": {
+    "spatial_support": {
+      "kind": "region",
+      "name": "Indira Gandhi Canal command area of western Rajasthan",
+      "geometry": null,
+      "resolution": "unresolved"
+    },
+    "facets": [
+      {
+        "id": "BQ03_F001",
+        "domain": "land_surface",
+        "notion": "arid canal-command landscape",
+        "description": "Arid western Rajasthan canal-command landscape.",
+        "origin": "user",
+        "source": null,
+        "supporting_text_span": "Arid western Rajasthan canal-command landscape.",
+        "notion_embedding": null,
+        "content_embedding": null
+      },
+      {
+        "id": "BQ03_F002",
+        "domain": "spatial_configuration",
+        "notion": "canal districts composition",
+        "description": "Canal districts include Barmer, Bikaner, Churu, Hanumangarh, Jaisalmer, Jodhpur, and Sriganganagar.",
+        "origin": "user",
+        "source": null,
+        "supporting_text_span": "Canal districts include Barmer, Bikaner, Churu, Hanumangarh, Jaisalmer, Jodhpur, and Sriganganagar.",
+        "notion_embedding": null,
+        "content_embedding": null
+      },
+      {
+        "id": "BQ03_F003",
+        "domain": "land_surface",
+        "notion": "historical baseline land cover",
+        "description": "Historical baseline includes desert wasteland, scrubland, and semi-arid surfaces.",
+        "origin": "user",
+        "source": null,
+        "supporting_text_span": "Historical baseline includes desert wasteland, scrubland, and semi-arid surfaces.",
+        "notion_embedding": null,
+        "content_embedding": null
+      },
+      {
+        "id": "BQ03_F004",
+        "domain": "land_surface",
+        "notion": "irrigation-induced land cover change",
+        "description": "Irrigation has converted parts of the landscape toward agricultural cropland and higher vegetation cover.",
+        "origin": "user",
+        "source": null,
+        "supporting_text_span": "Irrigation has converted parts of the landscape toward agricultural cropland and higher vegetation cover.",
+        "notion_embedding": null,
+        "content_embedding": null
+      },
+      {
+        "id": "BQ03_F005",
+        "domain": "spatial_configuration",
+        "notion": "available spatial data layers",
+        "description": "A canal network, crop map, and recent irrigated-cropland expansion map are available.",
+        "origin": "user",
+        "source": null,
+        "supporting_text_span": "A canal network, crop map, and recent irrigated-cropland expansion map are available.",
+        "notion_embedding": null,
+        "content_embedding": null
+      }
+    ]
+  },
+  "source": {
+    "concept": "canal expansion",
+    "state": "proposed"
+  },
+  "target": {
+    "concept": "monthly precipitation",
+    "state": ""
+  },
+  "intervention_description": "Estimate exact monthly precipitation for each block in a future July after proposed canal expansion in the Indira Gandhi Canal command area of western Rajasthan.",
+  "user_question": "I am reviewing proposed canal expansion in the Indira Gandhi Canal command area of western Rajasthan. Can I estimate exact monthly precipitation for each block in a future July after the expansion?\n\nProvided land characteristics:\n- Arid western Rajasthan canal-command landscape.\n- Canal districts include Barmer, Bikaner, Churu, Hanumangarh, Jaisalmer, Jodhpur, and Sriganganagar.\n- Historical baseline includes desert wasteland, scrubland, and semi-arid surfaces.\n- Irrigation has converted parts of the landscape toward agricultural cropland and higher vegetation cover.\n- A canal network, crop map, and recent irrigated-cropland expansion map are available.",
+  "ambiguities": [
+    "The user asks if they 'can estimate' precipitation, which is a feasibility question rather than a direct request for the scientific relationship itself, though the underlying query implies seeking data or models to perform this estimation.",
+    "The phrase 'each block' refers to administrative or spatial subdivisions within the command area, but the specific definition of 'block' is not provided in the text."
+  ]
+}

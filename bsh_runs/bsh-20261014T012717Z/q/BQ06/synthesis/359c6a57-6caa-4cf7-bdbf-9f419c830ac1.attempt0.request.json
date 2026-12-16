@@ -1,0 +1,112 @@
+{
+  "model": "qwen3.6:27b",
+  "stream": false,
+  "format": {
+    "$defs": {
+      "SynthesisItem": {
+        "additionalProperties": false,
+        "properties": {
+          "text": {
+            "title": "Text",
+            "type": "string"
+          },
+          "support_claim_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Support Claim Ids",
+            "type": "array"
+          },
+          "support_query_facet_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Support Query Facet Ids",
+            "type": "array"
+          },
+          "kind": {
+            "enum": [
+              "direct_finding",
+              "transfer_inference",
+              "mechanism",
+              "spatial_guidance",
+              "limitation"
+            ],
+            "title": "Kind",
+            "type": "string"
+          }
+        },
+        "required": [
+          "text",
+          "support_claim_ids",
+          "support_query_facet_ids",
+          "kind"
+        ],
+        "title": "SynthesisItem",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "direct_answer": {
+        "items": {
+          "$ref": "#/$defs/SynthesisItem"
+        },
+        "title": "Direct Answer",
+        "type": "array"
+      },
+      "mechanisms": {
+        "items": {
+          "$ref": "#/$defs/SynthesisItem"
+        },
+        "title": "Mechanisms",
+        "type": "array"
+      },
+      "spatial_guidance": {
+        "items": {
+          "$ref": "#/$defs/SynthesisItem"
+        },
+        "title": "Spatial Guidance",
+        "type": "array"
+      },
+      "conditions_and_limitations": {
+        "items": {
+          "$ref": "#/$defs/SynthesisItem"
+        },
+        "title": "Conditions And Limitations",
+        "type": "array"
+      },
+      "contradictory_evidence": {
+        "items": {
+          "$ref": "#/$defs/SynthesisItem"
+        },
+        "title": "Contradictory Evidence",
+        "type": "array"
+      }
+    },
+    "required": [
+      "direct_answer",
+      "mechanisms",
+      "spatial_guidance",
+      "conditions_and_limitations",
+      "contradictory_evidence"
+    ],
+    "title": "SynthesisOutput",
+    "type": "object"
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "TASK\n\nWrite a scientifically careful answer to one land-atmosphere question using only the supplied evidence package.\n\nINPUT\n\nYou will receive:\n- the user's question;\n- a structured version of that question;\n- environmental conditions stated by the user;\n- selected evidence paths. Each path contains one or more scientific relationship records identified by Claim IDs;\n- contradictory or alternative relationship records;\n- source-passage references containing SourceBlock IDs, pages, sections, and block types. The full passages are retained by the application for provenance but are not scientific input to this writing task.\n\nA Claim is one evidence-backed relationship from a source scientific state to an outcome state. A Query Facet is one environmental condition copied from the user's question. A path is an allowed sequence of Claims whose endpoints connect. SourceBlock references identify the passages supporting each Claim.\n\nHOW TO WRITE THE ANSWER\n\n- Base every scientific statement on one or more supplied Claim IDs.\n- Treat each supplied Claim's relationship and description as the complete allowed scientific content.\n- Before returning an item, check every clause against its listed Claims. Remove a clause when those Claims do not directly support it, or place it in a separate item with the Claim that does.\n- Preserve the evidence's exact comparison, range, and qualifier. Evidence for a change from one stated forcing value to another supports only that stated change, not every increase in the forcing.\n- Base every statement about the user's stated environment on one or more supplied Query Facet IDs.\n- Describe a multi-step mechanism only when that exact Claim sequence appears in a supplied path.\n- Distinguish direct paper findings from transfer to the user's setting.\n- State important missing information, contextual mismatch, uncertainty, and contradictory evidence.\n- Treat retrieval and applicability scores as ranking information, not as confidence that a finding is true.\n- Give directional or geographic guidance only when the evidence package explicitly allows spatial translation and supplies the required local geometry or environmental data.\n\nOUTPUT\n\nReturn valid JSON only. The JSON Schema supplied with this request is authoritative.\n\nEvery output field is a list of answer items:\n- `direct_answer`: Statements that directly answer the user's question.\n- `mechanisms`: Supported explanatory steps from supplied paths.\n- `spatial_guidance`: Supported statements about location, direction, distance, edge, patch, source region, or sink region.\n- `conditions_and_limitations`: Applicability conditions, missing information, mismatches, and uncertainty.\n- `contradictory_evidence`: Supported findings that disagree with or materially qualify the main answer.\n\nFor every item in any list, return:\n- `text`: One clear scientific statement or short paragraph.\n- `support_claim_ids`: The smallest set of supplied Claim IDs supporting the statement.\n- `support_query_facet_ids`: Query Facet IDs supporting statements about the user's environment. Use an empty list when the item makes no query-area statement.\n- `kind`: Exactly one of `direct_finding`, `transfer_inference`, `mechanism`, `spatial_guidance`, or `limitation`.\n\nUse empty lists for sections with no supported content. Do not place citation prose inside `text`; the application renders paper and page citations from the returned IDs."
+    },
+    {
+      "role": "user",
+      "content": "USER QUESTION\nI am considering restoration somewhere in dry western India. What is the exact surface albedo of the site?\n\nProvided land characteristics:\n- The site is in a dry western Indian landscape.\n- The baseline surface is unknown: it could be barren land, desert pavement, scrubland, grassland, cropland, irrigated vegetation, or a mixed mosaic.\n- Surface brightness, vegetation density, soil color, and season are not supplied.\n- No satellite or field albedo observation is supplied.\n\nSTRUCTURED QUESTION\n{\"query_id\": \"BQ06\", \"mode\": \"backward\", \"context\": {\"spatial_support\": {\"kind\": \"region\", \"name\": \"western India\", \"geometry\": null, \"resolution\": \"unresolved\"}, \"facets\": [{\"id\": \"BQ06_F001\", \"domain\": \"climate\", \"notion\": \"dry climate\", \"description\": \"The landscape is described as dry.\", \"origin\": \"user\", \"source\": null, \"supporting_text_span\": \"dry\"}]}, \"source\": null, \"target\": {\"concept\": \"surface albedo\", \"state\": \"\"}, \"intervention_description\": null, \"user_question\": \"I am considering restoration somewhere in dry western India. What is the exact surface albedo of the site?\\n\\nProvided land characteristics:\\n- The site is in a dry western Indian landscape.\\n- The baseline surface is unknown: it could be barren land, desert pavement, scrubland, grassland, cropland, irrigated vegetation, or a mixed mosaic.\\n- Surface brightness, vegetation density, soil color, and season are not supplied.\\n- No satellite or field albedo observation is supplied.\", \"ambiguities\": [\"The user asks for the 'exact' albedo of a site with unknown baseline surface characteristics (barren, desert, scrub, etc.), making a specific value impossible to determine without further specification.\", \"The term 'restoration' implies an intervention, but no specific source state or target restoration type is defined, only that the user is 'considering' it.\"]}\n\nUSER-STATED ENVIRONMENTAL CONDITIONS\n{\"spatial_support\": {\"kind\": \"region\", \"name\": \"western India\", \"geometry\": null, \"resolution\": \"unresolved\"}, \"facets\": [{\"id\": \"BQ06_F001\", \"domain\": \"climate\", \"notion\": \"dry climate\", \"description\": \"The landscape is described as dry.\", \"origin\": \"user\", \"source\": null, \"supporting_text_span\": \"dry\"}]}\n\nSELECTED EVIDENCE PATHS AND CLAIMS\n[{\"claim_ids\": [\"P000007_CL010\"], \"state_ids\": [\"state::land_surface_temperature::decreased_by_approximately_1_c\", \"state::irrigation_fraction::increased_from_0_to_100\"], \"A_path\": null, \"C_path\": 1.0, \"M_path\": 0.5911403913548117, \"length_factor\": 1.0, \"R_path\": 0.5911403913548117, \"context_unknown\": true, \"coherence_unknown\": false, \"claims\": [{\"claim\": {\"id\": \"P000007_CL010\", \"paper_id\": \"P000007\", \"scope_type\": \"transition\", \"scope_id\": \"P000007_T002\", \"from\": {\"concept\": \"irrigation fraction\", \"state\": \"increased from 0% to 100%\"}, \"to\": {\"concept\": \"land surface temperature\", \"state\": \"decreased by approximately 1 c\"}, \"relation\": \"causal\", \"description\": \"Simulating a full transition from no irrigation to 100% irrigated area in an Indo-Gangetic Plain grid cell cools land surface temperature by about 1 \\u00b0C compared to the reference run.\", \"evidence_role\": \"OWN_RESULT\", \"conditioning_facet_ids\": [\"P000007_F014\", \"P000007_F015\"], \"evidence_block_ids\": [\"P000007:S12:P0059\"]}, \"scores\": {\"claim_id\": \"P000007_CL010\", \"channels\": [\"claim_ann\", \"target_endpoint\"], \"R_claim\": 0.5911403913548117, \"A_claim\": null, \"applicability_known\": false, \"context_coverage\": 0.0, \"S_claim_semantic\": 0.406619760635518, \"S_transition\": null, \"S_endpoint\": 0.7756610220741053, \"conditioning_match\": {\"score\": null, \"known_coverage\": 0.0, \"matches\": []}, \"scope_context_id\": \"P000007_C002\"}, \"spatial_transfer\": {\"families\": [\"distance_decay\"], \"allowed\": false, \"method\": null, \"matched_phrases\": {\"distance_decay\": [\"within\"]}, \"parsed_scales\": [], \"blocking_reasons\": [\"query spatial data insufficient for relation-family translation\"]}}]}, {\"claim_ids\": [\"P000007_CL003\"], \"state_ids\": [\"state::land_surface_temperature::decrease\", \"state::irrigation_scenario::activation\"], \"A_path\": null, \"C_path\": 1.0, \"M_path\": 0.573756000952844, \"length_factor\": 1.0, \"R_path\": 0.573756000952844, \"context_unknown\": true, \"coherence_unknown\": false, \"claims\": [{\"claim\": {\"id\": \"P000007_CL003\", \"paper_id\": \"P000007\", \"scope_type\": \"transition\", \"scope_id\": \"P000007_T001\", \"from\": {\"concept\": \"irrigation scenario\", \"state\": \"activation\"}, \"to\": {\"concept\": \"land surface temperature\", \"state\": \"decrease\"}, \"relation\": \"causal\", \"description\": \"Implementing irrigation cools the mean annual land surface temperature by 0.2 to 0.65 \\u00b0C across the basins, with greater cooling observed in regions with higher irrigated area fractions and semiarid climates.\", \"evidence_role\": \"OWN_RESULT\", \"conditioning_facet_ids\": [], \"evidence_block_ids\": [\"P000007:S04:P0019\", \"P000007:S15:P0082\", \"P000007:S15:P0083\"]}, \"scores\": {\"claim_id\": \"P000007_CL003\", \"channels\": [\"claim_ann\", \"target_endpoint\"], \"R_claim\": 0.573756000952844, \"A_claim\": null, \"applicability_known\": false, \"context_coverage\": 0.0, \"S_claim_semantic\": 0.371992098984059, \"S_transition\": null, \"S_endpoint\": 0.7755199029216289, \"conditioning_match\": {\"score\": null, \"known_coverage\": null, \"matches\": []}, \"scope_context_id\": \"P000007_C002\"}, \"spatial_transfer\": {\"families\": [\"unknown\"], \"allowed\": false, \"method\": null, \"matched_phrases\": {}, \"parsed_scales\": [], \"blocking_reasons\": [\"query spatial data insufficient for relation-family translation\"]}}]}, {\"claim_ids\": [\"P000012_CL005\"], \"state_ids\": [\"state::land_surface_temperature::higher_than_eastern_southern_regions\", \"state::sparse_vegetation_and_aridity::western_regions\"], \"A_path\": 0.46452295631890306, \"C_path\": 1.0, \"M_path\": 0.5509774365642671, \"length_factor\": 1.0, \"R_path\": 0.2559416676978442, \"context_unknown\": false, \"coherence_unknown\": false, \"claims\": [{\"claim\": {\"id\": \"P000012_CL005\", \"paper_id\": \"P000012\", \"scope_type\": \"transition\", \"scope_id\": \"P000012_T001\", \"from\": {\"concept\": \"sparse vegetation and aridity\", \"state\": \"western regions\"}, \"to\": {\"concept\": \"land surface temperature\", \"state\": \"higher than eastern/southern regions\"}, \"relation\": \"causal\", \"description\": \"The western part of Rajasthan experiences higher land surface temperatures compared to the eastern and southern parts due to sparse vegetation, unsuitable soil conditions, and arid climatic characteristics.\", \"evidence_role\": \"AUTHORS_INTERPRETATION_OF_OWN_RESULT\", \"conditioning_facet_ids\": [], \"evidence_block_ids\": [\"P000012:S38:P0153\"]}, \"scores\": {\"claim_id\": \"P000012_CL005\", \"channels\": [\"claim_ann\", \"context_scope\", \"target_endpoint\"], \"R_claim\": 0.5509774365642671, \"A_claim\": 0.46452295631890306, \"applicability_known\": true, \"context_coverage\": 1.0, \"S_claim_semantic\": 0.5208164316064982, \"S_transition\": null, \"S_endpoint\": 0.7756610220741053, \"conditioning_match\": {\"score\": null, \"known_coverage\": null, \"matches\": []}, \"scope_context_id\": \"P000012_C004\"}, \"spatial_transfer\": {\"families\": [\"unknown\"], \"allowed\": false, \"method\": null, \"matched_phrases\": {}, \"parsed_scales\": [], \"blocking_reasons\": [\"query spatial data insufficient for relation-family translation\"]}}]}, {\"claim_ids\": [\"P000012_CL016\"], \"state_ids\": [\"state::land_surface_temperature::increased_compared_to_other_years\", \"state::drought_year_2002::low_rainfall_and_vegetation_cover\"], \"A_path\": 0.46452295631890306, \"C_path\": 1.0, \"M_path\": 0.5216063243589664, \"length_factor\": 1.0, \"R_path\": 0.24229811182586372, \"context_unknown\": false, \"coherence_unknown\": false, \"claims\": [{\"claim\": {\"id\": \"P000012_CL016\", \"paper_id\": \"P000012\", \"scope_type\": \"transition\", \"scope_id\": \"P000012_T004\", \"from\": {\"concept\": \"drought year 2002\", \"state\": \"low rainfall and vegetation cover\"}, \"to\": {\"concept\": \"land surface temperature\", \"state\": \"increased compared to other years\"}, \"relation\": \"causal\", \"description\": \"The prevalence of drought, low rainfall, and reduced vegetation cover in 2002 contributed to an increase in land surface temperature relative to other years.\", \"evidence_role\": \"OWN_RESULT\", \"conditioning_facet_ids\": [], \"evidence_block_ids\": [\"P000012:S38:P0154\"]}, \"scores\": {\"claim_id\": \"P000012_CL016\", \"channels\": [\"claim_ann\", \"context_scope\", \"target_endpoint\"], \"R_claim\": 0.5216063243589664, \"A_claim\": 0.46452295631890306, \"applicability_known\": true, \"context_coverage\": 1.0, \"S_claim_semantic\": 0.39598920473396976, \"S_transition\": null, \"S_endpoint\": 0.7756610220741053, \"conditioning_match\": {\"score\": null, \"known_coverage\": null, \"matches\": []}, \"scope_context_id\": \"P000012_C001\"}, \"spatial_transfer\": {\"families\": [\"unknown\"], \"allowed\": false, \"method\": null, \"matched_phrases\": {}, \"parsed_scales\": [], \"blocking_reasons\": [\"query spatial data insufficient for relation-family translation\"]}}]}]\n\nCONTRADICTORY OR ALTERNATIVE EVIDENCE\n[]\n\nSOURCE PASSAGE REFERENCES FOR PROVENANCE\n{\"P000007_CL010\": [{\"id\": \"P000007:S12:P0059\", \"page\": 6, \"section_path\": [\"### 3.1. A Single-Grid Sensitivity Analysis\"], \"block_type\": \"paragraph\"}], \"P000007_CL003\": [{\"id\": \"P000007:S15:P0083\", \"page\": 11, \"section_path\": [\"### 3.4. Changes in LST With and Without Irrigation\"], \"block_type\": \"paragraph\"}, {\"id\": \"P000007:S15:P0082\", \"page\": 11, \"section_path\": [\"### 3.4. Changes in LST With and Without Irrigation\"], \"block_type\": \"paragraph\"}], \"P000012_CL005\": [{\"id\": \"P000012:S38:P0153\", \"page\": 21, \"section_path\": [\"### 4.2. Spatiotemporal Variation in Land Surface Temperature\"], \"block_type\": \"paragraph\"}], \"P000012_CL016\": [{\"id\": \"P000012:S38:P0154\", \"page\": 21, \"section_path\": [\"### 4.2. Spatiotemporal Variation in Land Surface Temperature\"], \"block_type\": \"paragraph\"}], \"P000007_F014\": [{\"id\": \"P000007:S12:P0059\", \"page\": 6, \"section_path\": [\"### 3.1. A Single-Grid Sensitivity Analysis\"], \"block_type\": \"paragraph\"}], \"P000007_F015\": [{\"id\": \"P000007:S12:P0059\", \"page\": 6, \"section_path\": [\"### 3.1. A Single-Grid Sensitivity Analysis\"], \"block_type\": \"paragraph\"}]}\n"
+    }
+  ],
+  "options": {
+    "temperature": 0.0,
+    "num_ctx": 32768
+  },
+  "think": "medium"
+}

@@ -1,0 +1,6 @@
+{
+  "matrix_query_id": "BSH_MATRIX_004_COMPLETE_L_PRIME_PRECIP_REASONING",
+  "run_query_id": "BQ04",
+  "target_climate_variable": "precipitation",
+  "matrix_row": "Ask about watershed L' which if given data can be answered via reasoning"
+}

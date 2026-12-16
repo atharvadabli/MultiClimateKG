@@ -12,7 +12,7 @@ python .\visualizer\server.py --port 8765
 
 Open <http://127.0.0.1:8765>.
 
-The server reads finalized paper artifacts from `climatekg/runtime/data/papers`, finalized paper-specific prompt replays from `climatekg/runtime/prompt_examples`, and query reports from `climatekg/runtime/outputs`. It does not modify those artifacts. Embedding arrays are removed from browser responses to keep the interface responsive.
+The server reads finalized paper artifacts from the indexed India Köppen graph folders for BSh and Cwa, plus any prompt replays. It reads query reports from the India Köppen graph folders. It does not modify those artifacts. Embedding arrays are removed from browser responses to keep the interface responsive.
 
 ## Views
 

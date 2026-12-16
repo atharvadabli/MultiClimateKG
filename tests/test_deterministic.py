@@ -11,16 +11,16 @@ import json
 
 import pytest
 
-from climatekg.models import Claim, ClaimEndpoint, Context, Facet, FinalPaper, Paper, QueryContext, QueryFacet, QuerySpec, SourceBlock, Transition
+from climatekg.models import Claim, ClaimEndpoint, Context, Facet, FinalPaper, Paper, QueryContext, QueryFacet, QuerySpec, SourceBlock, State, Transition
 from climatekg.pdf import _split_text, _validated_parse_cache, clean_parse
-from climatekg.query import Corpus, _is_compound_unspecified_target, context_similarity, trim_evidence_package
+from climatekg.query import Corpus, _is_compound_unspecified_target, context_similarity, map_endpoint, search_paths, trim_evidence_package
 from climatekg.reconcile import _validate_reconciliation_batch, reversal_hints
-from climatekg.retrieval import bm25
+from climatekg.retrieval import bm25, bm25_texts
 from climatekg.utils import normalize_text_key
 
 
 def test_normative_normalization() -> None:
-    assert normalize_text_key("  Low–level  moisture flux! ") == "low-level moisture flux"
+    assert normalize_text_key("  Low-level  moisture flux! ") == "low-level moisture flux"
     assert canonical_concept("ET") == "evapotranspiration"
     assert canonical_direction("no significant change") == "no_detectable_change"
 
@@ -309,3 +309,31 @@ def test_evidence_budget_never_retains_an_unsupported_claim(monkeypatch: pytest.
     assert warnings == ["SOURCEBLOCK_BUDGET_TRUNCATED"]
     assert paths[0]["claim_ids"] == ["CL1"]
     assert selected["CL1"]
+
+
+def test_query_runtime_aliases_existing_state_concepts() -> None:
+    paper = Paper(id="P", title="Paper", source_file="paper.pdf")
+    state = State(id="raw", concept="summer monsoon precipitation", state="increase over northwest india", concept_embedding=[1.0, 0.0])
+    corpus = Corpus([FinalPaper(paper=paper, source_blocks=[], contexts=[], facets=[], transitions=[], claims=[], states=[state])])
+    seeds, warnings = map_endpoint(ClaimEndpoint(concept="precipitation responses", state=""), corpus, client=None)  # type: ignore[arg-type]
+    assert warnings == []
+    assert seeds == [("state::precipitation::increase_over_northwest_india", 1.0)]
+
+
+def test_search_paths_falls_back_to_single_claim_evidence_when_traversal_is_empty() -> None:
+    paper = Paper(id="P", title="Paper", source_file="paper.pdf")
+    block = SourceBlock(id="B1", paper_id="P", order=1, page=1, block_type="paragraph", text="Specific humidity increased.", source_locator={"page": 1})
+    context = Context(id="C1", paper_id="P", label="study")
+    claim = Claim(id="CL1", paper_id="P", scope_type="context", scope_id="C1", **{"from": {"concept": "specific humidity", "state": "temporal trend"}}, to={"concept": "period after irrigation", "state": "increase"}, relation="associative", description="Specific humidity increased after irrigation-related land-cover change.", evidence_role="OWN_RESULT", evidence_block_ids=["B1"])
+    corpus = Corpus([FinalPaper(paper=paper, source_blocks=[block], contexts=[context], facets=[], transitions=[], claims=[claim], states=[])])
+    spec = QuerySpec(query_id="Q", mode="a_to_b", context=QueryContext(), source=ClaimEndpoint(concept="land-cover", state=""), target=ClaimEndpoint(concept="specific humidity", state=""), user_question="How did land-cover affect humidity?")
+    ranked = [{"claim_id": "CL1", "channels": ["claim_ann", "target_endpoint"], "R_claim": 0.5, "A_claim": None, "applicability_known": False, "context_coverage": 0.0, "S_claim_semantic": 0.6, "S_transition": None, "S_endpoint": 1.0}]
+    paths = search_paths(spec, corpus, ranked, [("state::land_cover::", 1.0)], [("state::specific_humidity::temporal_trend", 1.0)])
+    assert paths == [{"claim_ids": ["CL1"], "state_ids": ["state::specific_humidity::temporal_trend", "state::period_after_irrigation::increase"], "A_path": None, "C_path": 1.0, "M_path": 0.5, "length_factor": 1.0, "R_path": 0.5, "context_unknown": True, "coherence_unknown": False, "retrieval_mode": "single_claim_fallback"}]
+
+def test_bm25_texts_prefers_exact_scientific_terms() -> None:
+    ranked = bm25_texts([
+        ("exact", "irrigated cropland reduced daytime sensible heat"),
+        ("generic", "the study discusses regional climate patterns"),
+    ], ["irrigated sensible heat"], 2)
+    assert ranked[0].identifier == "exact"

@@ -1,0 +1,120 @@
+{
+  "issues": {},
+  "contexts_without_facets": [
+    "P000003_C012",
+    "P000003_C013",
+    "P000003_C015",
+    "P000006_C003",
+    "P000012_C006"
+  ],
+  "paper_dates": [
+    {
+      "id": "P000001",
+      "title": "# Journal of Arid Environments",
+      "doi_candidate": "10.1016/j.jaridenv.2012.09.006",
+      "stored": 2012,
+      "checked": null,
+      "sha256": "b476ca80b8965c46e655f378d471834c2b924f12c440a56f9394ab1160258e27"
+    },
+    {
+      "id": "P000002",
+      "title": "# LAND-ATMOSPHERE INTERACTIONS AT A SEMI-ARID REGIONS IN THE DECCAN PLATEAU",
+      "doi_candidate": null,
+      "stored": 2018,
+      "checked": null,
+      "sha256": "aaca9ff6c53cec4e7db02c0d35a3021eb39a83a6dc2e7c6df10e1ce69ddbb204"
+    },
+    {
+      "id": "P000003",
+      "title": "# Impacts of irrigation and anthropogenic aerosols on the water balance, heat fluxes, and surface temperature in a river basin",
+      "doi_candidate": "10.1029/2008wr006847",
+      "stored": 2007,
+      "checked": null,
+      "sha256": "a50b24e6f202345fcc00d81c68efff65ce6830c7bc9c31da675bf7e6b622fa9c"
+    },
+    {
+      "id": "P000004",
+      "title": "# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model",
+      "doi_candidate": "10.3389/fenvs.2021.766328",
+      "stored": 2002,
+      "checked": null,
+      "sha256": "8518d3d38f6359498b130a482ef2d0feab9549f925fd21350f1de3820f813494"
+    },
+    {
+      "id": "P000005",
+      "title": "# Global and Planetary Change",
+      "doi_candidate": "10.1016/j.gloplacha.2008.12.007",
+      "stored": 2008,
+      "checked": null,
+      "sha256": "fc03feb70091d582ff9812c65c8ec1bc3dddc868b5279e85e68520837ca4104d"
+    },
+    {
+      "id": "P000006",
+      "title": "## Changes in moisture and energy fluxes due to agricultural land use and irrigation in the Indian Monsoon Belt",
+      "doi_candidate": "10.1029/2006gl026550",
+      "stored": 2006,
+      "checked": null,
+      "sha256": "6a84f384ae409f360331ff869d280119d42ada44336be680ff041d4df61dc539"
+    },
+    {
+      "id": "P000007",
+      "title": "# JGR Atmospheres",
+      "doi_candidate": "10.1029/2018jd029132",
+      "stored": 2019,
+      "checked": null,
+      "sha256": "6334bcfffb2e9f31c5497eb66799ce211f0353f4febe8d4d1872d54bcfa0414c"
+    },
+    {
+      "id": "P000008",
+      "title": "# Land Use Land Cover as a Potential Driver of Surface Air Temperature Change Over India",
+      "doi_candidate": "10.1002/met.70061",
+      "stored": 2024,
+      "checked": null,
+      "sha256": "87a899daf79f49d891cd267cf7e13939c706c7b9918305aa3d64b74eb5a366fc"
+    },
+    {
+      "id": "P000009",
+      "title": "# Irrigation-Induced Land–Atmosphere Feedbacks and Their Impacts on Indian Summer Monsoon<sup>©</sup>",
+      "doi_candidate": "10.1175/jcli-d-17-0762.1",
+      "stored": 2017,
+      "checked": null,
+      "sha256": "cbff952ee51969c91f7e35768d8a0c9493da344f5b2c788255149d322a135da7"
+    },
+    {
+      "id": "P000010",
+      "title": "Geophysical Research Letters",
+      "doi_candidate": "10.1029/2019gl083875",
+      "stored": 2019,
+      "checked": null,
+      "sha256": "eb0214de992ab5028f4a35727918e44d8796339529f59cffab4780facff9a013"
+    },
+    {
+      "id": "P000011",
+      "title": "# Greening of human-dominated ecosystems in India",
+      "doi_candidate": "10.1038/s43247-023-01078-9",
+      "stored": 2000,
+      "checked": {
+        "year": 2023,
+        "source": "PDF page 1, Communications Earth & Environment 4:419"
+      },
+      "sha256": "526d0ccd7f3163469f7761674623e5a352d65f003f22033fe0e19cff5946de78"
+    },
+    {
+      "id": "P000012",
+      "title": "# Spatiotemporal Responses of Vegetation to Hydroclimatic Factors over Arid and Semi-arid Climate",
+      "doi_candidate": "10.3390/su152115191",
+      "stored": 2023,
+      "checked": null,
+      "sha256": "c28b5a737c4e8d438c1e09a91351990d4bdb09aa7ba94a21abad0db2ebff5294"
+    }
+  ],
+  "year_conflicts": [
+    "P000011"
+  ],
+  "recent_record_ids": [
+    "P000008",
+    "P000012"
+  ],
+  "repeated_claims": [],
+  "repeated_pdfs": []
+}

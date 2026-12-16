@@ -1,0 +1,36 @@
+{
+  "query_id": "BQ06",
+  "mode": "backward",
+  "context": {
+    "spatial_support": {
+      "kind": "region",
+      "name": "western India",
+      "geometry": null,
+      "resolution": "unresolved"
+    },
+    "facets": [
+      {
+        "id": "BQ06_F001",
+        "domain": "climate",
+        "notion": "dry climate",
+        "description": "The landscape is described as dry.",
+        "origin": "user",
+        "source": null,
+        "supporting_text_span": "dry",
+        "notion_embedding": null,
+        "content_embedding": null
+      }
+    ]
+  },
+  "source": null,
+  "target": {
+    "concept": "surface albedo",
+    "state": ""
+  },
+  "intervention_description": null,
+  "user_question": "I am considering restoration somewhere in dry western India. What is the exact surface albedo of the site?\n\nProvided land characteristics:\n- The site is in a dry western Indian landscape.\n- The baseline surface is unknown: it could be barren land, desert pavement, scrubland, grassland, cropland, irrigated vegetation, or a mixed mosaic.\n- Surface brightness, vegetation density, soil color, and season are not supplied.\n- No satellite or field albedo observation is supplied.",
+  "ambiguities": [
+    "The user asks for the 'exact' albedo of a site with unknown baseline surface characteristics (barren, desert, scrub, etc.), making a specific value impossible to determine without further specification.",
+    "The term 'restoration' implies an intervention, but no specific source state or target restoration type is defined, only that the user is 'considering' it."
+  ]
+}

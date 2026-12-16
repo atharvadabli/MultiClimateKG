@@ -10,10 +10,11 @@ from typing import Any, Callable
 
 from .canonicalize import canonical_concept, canonical_direction, state_id
 from .config import QUERY_PIPELINE, ROOT, STATE_ALIASES
-from .embeddings import DOMAIN_ORDER, effective_facets, facet_content_text, facet_notion_text
+from .embeddings import DOMAIN_ORDER, claim_text, context_text, effective_facets, facet_content_text, facet_notion_text
 from .extraction_models import ParsedQuery, ParsedQueryFacetBatch, SynthesisOutput
 from .models import Claim, ClaimEndpoint, Context, Facet, FinalPaper, QueryContext, QueryFacet, QuerySpec, SourceBlock, State, Transition
 from .ollama import OllamaClient, stage_prompt_version
+from .retrieval import bm25_texts
 from .utils import cosine, normalize_text_key, token_count, write_json
 from .vector_index import FaissIndexes
 
@@ -241,10 +242,15 @@ def retrieve_contexts(spec: QuerySpec, vectors: dict[str, list[float] | None], c
     query_vector = vectors["context"] or []
     top_k = QUERY_PIPELINE["context_retrieval"]["ann_top_k"]
     if indexes:
-        candidates = [corpus.contexts[identifier] for identifier, _ in indexes.search("contexts", query_vector, top_k)]
-        ann = sorted(((max(0.0, cosine(query_vector, context.retrieval_embedding or [])), context) for context in candidates), key=lambda x: (-x[0], x[1].id))
+        dense_candidates = [corpus.contexts[identifier] for identifier, _ in indexes.search("contexts", query_vector, top_k)]
     else:
-        ann = sorted(((max(0.0, cosine(query_vector, context.retrieval_embedding or [])), context) for context in corpus.contexts.values()), key=lambda x: (-x[0], x[1].id))[:top_k]
+        dense_candidates = list(corpus.contexts.values())
+    lexical_top_k = QUERY_PIPELINE["context_retrieval"]["lexical_top_k"]
+    lexical_queries = [spec.user_question] + [f"{facet.notion} {facet.description}" for facet in spec.context.facets]
+    lexical_ids = {item.identifier for item in bm25_texts([(context.id, context_text(context, list(corpus.contexts.values()), list(corpus.facets.values()))) for context in corpus.contexts.values()], lexical_queries, lexical_top_k)}
+    candidates_by_id = {context.id: context for context in dense_candidates}
+    candidates_by_id.update({identifier: corpus.contexts[identifier] for identifier in lexical_ids})
+    ann = sorted(((max(0.0, cosine(query_vector, context.retrieval_embedding or [])), context) for context in candidates_by_id.values()), key=lambda x: (-x[0], x[1].id))
     reports = {}
     for ann_score, context in ann:
         reports[context.id] = {"context_id": context.id, "paper_id": context.paper_id, "coarse_ann_score": ann_score, "context_similarity": context_similarity(spec.context.facets, corpus.effective_facets(context.id))}
@@ -257,7 +263,7 @@ def map_endpoint(endpoint: ClaimEndpoint | None, corpus: Corpus, client: OllamaC
     if endpoint is None:
         return [], []
     concept, direction = canonical_concept(endpoint.concept), canonical_direction(endpoint.state)
-    exact = [(state.id, 1.0) for state in corpus.states.values() if state.concept == concept and _compatible(direction, state.state)]
+    exact = [(_endpoint_state_id(ClaimEndpoint(concept=state.concept, state=state.state)), 1.0) for state in corpus.states.values() if _state_matches_endpoint(state, endpoint)]
     if exact:
         return sorted(exact), []
     vector = client.embed([endpoint.concept], QUERY_PIPELINE["embeddings"]["model"], QUERY_PIPELINE["embeddings"]["dimension"])[0]
@@ -268,7 +274,7 @@ def map_endpoint(endpoint: ClaimEndpoint | None, corpus: Corpus, client: OllamaC
     else:
         states = list(corpus.states.values())
     candidates = sorted(((max(0.0, cosine(vector, state.concept_embedding or [])), state) for state in states if _compatible(direction, state.state)), key=lambda x: (-x[0], x[1].id))[:top_k]
-    seeds = [(state.id, score) for score, state in candidates[:QUERY_PIPELINE["state_mapping"]["seed_top_k"]]]
+    seeds = [(_endpoint_state_id(ClaimEndpoint(concept=state.concept, state=state.state)), score) for score, state in candidates[:QUERY_PIPELINE["state_mapping"]["seed_top_k"]]]
     warnings = []
     if len(candidates) > 1 and candidates[0][0] - candidates[1][0] < QUERY_PIPELINE["state_mapping"]["candidate_margin"]:
         warnings.append("STATE_MAPPING_AMBIGUOUS")
@@ -283,7 +289,15 @@ def _compatible(query_state: str, candidate_state: str) -> bool:
 
 
 def _claim_state_ids(claim: Claim) -> tuple[str, str]:
-    return state_id(claim.from_.concept, claim.from_.state), state_id(claim.to.concept, claim.to.state)
+    return _endpoint_state_id(claim.from_), _endpoint_state_id(claim.to)
+
+
+def _endpoint_state_id(endpoint: ClaimEndpoint) -> str:
+    return state_id(canonical_concept(endpoint.concept), canonical_direction(endpoint.state))
+
+
+def _state_matches_endpoint(state: State, endpoint: ClaimEndpoint) -> bool:
+    return canonical_concept(state.concept) == canonical_concept(endpoint.concept) and _compatible(canonical_direction(endpoint.state), canonical_direction(state.state))
 
 
 def _conditioning(claim: Claim, spec: QuerySpec, corpus: Corpus) -> dict[str, Any]:
@@ -312,9 +326,19 @@ def rank_claims(spec: QuerySpec, vectors: dict[str, list[float] | None], corpus:
         elif claim.scope_type == "transition" and corpus.transitions[claim.scope_id].from_context_id in retained_contexts:
             channel_map[claim.id].add("context_scope")
         from_id, to_id = _claim_state_ids(claim)
-        if from_id in source_map: channel_map[claim.id].add("source_endpoint")
-        if to_id in target_map: channel_map[claim.id].add("target_endpoint")
+        if from_id in source_map:
+            channel_map[claim.id].add("source_endpoint")
+        if to_id in target_map or (spec.target and not spec.target.state.strip() and from_id in target_map):
+            channel_map[claim.id].add("target_endpoint")
     claim_top_k = QUERY_PIPELINE["mechanism_retrieval"]["claim_semantic_top_k"]
+    lexical_top_k = QUERY_PIPELINE["mechanism_retrieval"]["claim_lexical_top_k"]
+    lexical_queries = [spec.user_question, spec.intervention_description or ""]
+    for endpoint in (spec.source, spec.target):
+        if endpoint:
+            lexical_queries.append(f"{endpoint.concept} {endpoint.state}")
+    lexical_claims = bm25_texts([(claim.id, claim_text(claim)) for claim in corpus.claims.values()], lexical_queries, lexical_top_k)
+    lexical_scores = {item.identifier: item.score for item in lexical_claims}
+    for item in lexical_claims: channel_map[item.identifier].add("claim_lexical")
     semantic_claims = [corpus.claims[identifier] for identifier, _ in indexes.search("claims", vectors["claim"] or [], claim_top_k)] if indexes else list(corpus.claims.values())
     semantic = sorted(((max(0.0, cosine(vectors["claim"] or [], claim.claim_embedding or [])), claim) for claim in semantic_claims), key=lambda x: (-x[0], x[1].id))[:claim_top_k]
     for _, claim in semantic: channel_map[claim.id].add("claim_ann")
@@ -327,6 +351,12 @@ def rank_claims(spec: QuerySpec, vectors: dict[str, list[float] | None], corpus:
         for claim in corpus.claims.values():
             if claim.scope_type == "transition" and claim.scope_id in transition_scores: channel_map[claim.id].add("transition_ann")
     semantic_scores = {claim.id: score for score, claim in semantic}
+    rrf_k = QUERY_PIPELINE["mechanism_retrieval"]["rrf_k"]
+    semantic_ranks = {claim.id: rank for rank, (_, claim) in enumerate(semantic, 1)}
+    lexical_ranks = {item.identifier: item.rank for item in lexical_claims}
+    rrf_raw = {claim_id: (1 / (rrf_k + semantic_ranks[claim_id]) if claim_id in semantic_ranks else 0.0) + (1 / (rrf_k + lexical_ranks[claim_id]) if claim_id in lexical_ranks else 0.0) for claim_id in set(semantic_ranks) | set(lexical_ranks)}
+    rrf_max = max(rrf_raw.values(), default=0.0)
+    hybrid_scores = {claim_id: score / rrf_max for claim_id, score in rrf_raw.items()} if rrf_max else {}
     rows = []
     for claim_id, channels in channel_map.items():
         claim = corpus.claims[claim_id]
@@ -338,17 +368,26 @@ def rank_claims(spec: QuerySpec, vectors: dict[str, list[float] | None], corpus:
         beta = QUERY_PIPELINE["conditioning"]["weight_beta"]
         applicability = None if context_score is None else context_score if conditioning["score"] is None else (1 - beta) * context_score + beta * conditioning["score"]
         from_id, to_id = _claim_state_ids(claim)
-        source_score, target_score = source_map.get(from_id, 0.0), target_map.get(to_id, 0.0)
+        source_score = source_map.get(from_id, 0.0)
+        target_score = target_map.get(to_id, 0.0)
+        if spec.target and not spec.target.state.strip():
+            # Some extracted observational-trend Claims encode the climate
+            # variable as FROM and the reported trend/magnitude as TO. For
+            # broad outcome questions, either endpoint may establish target
+            # variable relevance while the Claim direction remains unchanged.
+            target_score = max(target_score, target_map.get(from_id, 0.0))
         if spec.mode == "forward": endpoint_score = source_score
         elif spec.mode == "backward": endpoint_score = target_score
         elif spec.mode == "a_to_b": endpoint_score = (source_score + target_score) / 2
         else: endpoint_score = (source_score + target_score) / (bool(source_seeds) + bool(target_seeds)) if source_seeds or target_seeds else None
-        components = {"context": applicability, "mechanism": semantic_scores.get(claim_id, max(0.0, cosine(vectors["claim"] or [], claim.claim_embedding or []))), "intervention": transition_scores.get(claim.scope_id) if claim.scope_type == "transition" and spec.intervention_description else None, "endpoint": endpoint_score}
+        dense_score = semantic_scores.get(claim_id, max(0.0, cosine(vectors["claim"] or [], claim.claim_embedding or [])))
+        mechanism_score = hybrid_scores.get(claim_id, dense_score)
+        components = {"context": applicability, "mechanism": mechanism_score, "intervention": transition_scores.get(claim.scope_id) if claim.scope_type == "transition" and spec.intervention_description else None, "endpoint": endpoint_score}
         weights = QUERY_PIPELINE["claim_ranking"]["weights"]
         present = [(weights[name], score) for name, score in components.items() if score is not None]
         rank = sum(weight * score for weight, score in present) / sum(weight for weight, _ in present)
         coverage = context_report["context_similarity"]["coverage"] if context_report else 0.0
-        rows.append({"claim_id": claim_id, "channels": sorted(channels), "R_claim": rank, "A_claim": applicability, "applicability_known": applicability is not None, "context_coverage": coverage, "S_claim_semantic": components["mechanism"], "S_transition": components["intervention"], "S_endpoint": endpoint_score, "conditioning_match": conditioning, "scope_context_id": scope_context})
+        rows.append({"claim_id": claim_id, "channels": sorted(channels), "R_claim": rank, "A_claim": applicability, "applicability_known": applicability is not None, "context_coverage": coverage, "S_claim_semantic": dense_score, "S_claim_hybrid": mechanism_score, "S_transition": components["intervention"], "S_endpoint": endpoint_score, "conditioning_match": conditioning, "scope_context_id": scope_context})
     rows.sort(key=lambda x: (-x["R_claim"], -x["applicability_known"], -x["context_coverage"], -(x["A_claim"] if x["A_claim"] is not None else -1), -(x["S_endpoint"] if x["S_endpoint"] is not None else -1), x["claim_id"]))
     return rows[:QUERY_PIPELINE["mechanism_retrieval"]["candidate_claim_top_k"]]
 
@@ -396,6 +435,36 @@ def _path_score(claim_rows: list[dict[str, Any]], claim_ids: list[str] | None = 
     return {"A_path": a_path, "C_path": c_path, "M_path": mean_rank, "length_factor": factor, "R_path": rank, "context_unknown": a_path is None, "coherence_unknown": c_path is None}
 
 
+def _single_claim_paths(ranked: list[dict[str, Any]], corpus: Corpus, *, fallback: bool = False) -> list[dict[str, Any]]:
+    paths = []
+    for row in ranked[:QUERY_PIPELINE["path_search"]["max_paths"]]:
+        claim_id = row["claim_id"]
+        path = {
+            "claim_ids": [claim_id],
+            "state_ids": list(_claim_state_ids(corpus.claims[claim_id])),
+            **_path_score([row], [claim_id], corpus),
+        }
+        if fallback:
+            path["retrieval_mode"] = "single_claim_fallback"
+        paths.append(path)
+    return paths
+
+
+def _fallback_claim_rows(spec: QuerySpec, ranked: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    rows = []
+    has_context = bool(spec.context.facets)
+    for row in ranked:
+        channels = set(row["channels"])
+        endpoint = row["S_endpoint"] or 0.0
+        applicable = row["A_claim"] is not None
+        if has_context and applicable and (endpoint > 0 or "context_scope" in channels or "transition_ann" in channels):
+            rows.append(row)
+        elif not has_context and (endpoint > 0 or "transition_ann" in channels or "claim_ann" in channels):
+            rows.append(row)
+    rows.sort(key=lambda x: (-(x["A_claim"] is not None), -x["context_coverage"], -(x["S_endpoint"] or 0.0), -x["R_claim"], x["claim_id"]))
+    return rows
+
+
 def search_paths(spec: QuerySpec, corpus: Corpus, ranked: list[dict[str, Any]], source_seeds: list[tuple[str, float]], target_seeds: list[tuple[str, float]]) -> list[dict[str, Any]]:
     rows = {x["claim_id"]: x for x in ranked}
     outgoing: dict[str, list[str]] = defaultdict(list)
@@ -406,7 +475,7 @@ def search_paths(spec: QuerySpec, corpus: Corpus, ranked: list[dict[str, Any]], 
         incoming[to_id].append(claim_id)
     starts = [x[0] for x in (source_seeds if spec.mode in ("forward", "a_to_b") else target_seeds)]
     if spec.mode == "global" or not starts:
-        return [dict(claim_ids=[x["claim_id"]], state_ids=list(_claim_state_ids(corpus.claims[x["claim_id"]])), **_path_score([x], [x["claim_id"]], corpus)) for x in ranked[:QUERY_PIPELINE["path_search"]["max_paths"]]]
+        return _single_claim_paths(ranked, corpus)
     targets = {x[0] for x in target_seeds}
     beam = [{"state": state, "states": [state], "claims": []} for state in starts]
     completed = []
@@ -428,7 +497,15 @@ def search_paths(spec: QuerySpec, corpus: Corpus, ranked: list[dict[str, Any]], 
         beam = expanded[:QUERY_PIPELINE["path_search"]["beam_width"]]
         if not beam: break
     completed.sort(key=lambda x: (-x["R_path"], len(x["claims"]), tuple(x["claims"])))
-    return [{"claim_ids": x["claims"], "state_ids": x["states"], **{k: x[k] for k in ("A_path", "C_path", "M_path", "length_factor", "R_path", "context_unknown", "coherence_unknown")}} for x in completed[:QUERY_PIPELINE["path_search"]["max_paths"]]]
+    if completed:
+        path_limit = QUERY_PIPELINE["path_search"]["max_paths"]
+        paths = [{"claim_ids": x["claims"], "state_ids": x["states"], **{k: x[k] for k in ("A_path", "C_path", "M_path", "length_factor", "R_path", "context_unknown", "coherence_unknown")}} for x in completed[:path_limit]]
+        seen = {claim_id for path in paths for claim_id in path["claim_ids"]}
+        if len(paths) < path_limit:
+            supplemental = [row for row in _fallback_claim_rows(spec, ranked) if row["claim_id"] not in seen]
+            paths.extend(_single_claim_paths(supplemental, corpus, fallback=True)[: path_limit - len(paths)])
+        return paths
+    return _single_claim_paths(_fallback_claim_rows(spec, ranked), corpus, fallback=True)
 
 
 SPATIAL_RULES = {
@@ -451,7 +528,7 @@ def spatial_report(claim: Claim, corpus: Corpus) -> dict[str, Any]:
 
 def parse_spatial_scales(text: str) -> list[dict[str, Any]]:
     records = []
-    normalized = text.replace("×", "x").replace("–", "-").replace("—", "-")
+    normalized = text.replace("Ãƒâ€”", "x").replace("Ã¢â‚¬â€œ", "-").replace("Ã¢â‚¬â€", "-")
     occupied: list[tuple[int, int]] = []
     for match in re.finditer(r"(\d+(?:\.\d+)?)\s*x\s*(\d+(?:\.\d+)?)\s*(km|m)\b", normalized, re.I):
         records.append({"kind": "rectangle", "value": None, "min": None, "max": None, "x": float(match.group(1)), "y": float(match.group(2)), "unit": match.group(3).lower(), "source_text": match.group(0)})
@@ -684,6 +761,7 @@ def run_query(
     client: OllamaClient | None = None,
     stage_callback: Callable[[str, dict[str, Any]], None] | None = None,
     indexes: FaissIndexes | None = None,
+    max_mechanism_hops: int | None = None,
 ) -> dict[str, Any]:
     client = client or OllamaClient()
     artifact_dir = output_root / query_id
@@ -708,6 +786,11 @@ def run_query(
     ranked = rank_claims(spec, vectors, corpus, context_reports, source_seeds, target_seeds, indexes)
     stage("claims_ranked", {"candidate_count": len(ranked), "top_claims": [{key: row[key] for key in ("claim_id", "R_claim", "A_claim", "context_coverage", "channels")} for row in ranked[:10]]})
     paths = search_paths(spec, corpus, ranked, source_seeds, target_seeds)
+    if max_mechanism_hops is not None:
+        if max_mechanism_hops < 0:
+            raise ValueError("max_mechanism_hops must be non-negative or None")
+        paths = [path for path in paths if max(0, len(path.get("claim_ids") or []) - 1) <= max_mechanism_hops]
+        stage("paths_depth_filtered", {"max_mechanism_hops": max_mechanism_hops, "path_count": len(paths)})
     stage("paths_searched", {"path_count": len(paths), "top_paths": [{key: row[key] for key in ("claim_ids", "R_path", "A_path", "C_path", "context_unknown", "coherence_unknown")} for row in paths[:5]]})
     alternatives = retrieve_alternatives(paths, ranked, corpus, spec)
     stage("alternatives_retrieved", {"count": len(alternatives), "claim_ids": [row["claim_id"] for row in alternatives]})
@@ -717,9 +800,11 @@ def run_query(
     stage("evidence_trimmed", {"path_count": len(synthesis_paths), "alternative_count": len(synthesis_alternatives), "source_block_count": sum(len(items) for items in selected_blocks.values()), "warnings": more})
     answer, synthesis, more = synthesize(spec, synthesis_paths, ranked, synthesis_alternatives, selected_blocks, corpus, client, artifact_dir); warnings.extend(more)
     stage("answer_synthesized", {"answer_characters": len(answer), "grounded_item_count": len(synthesis.get("items", [])), "provenance_claim_count": len(synthesis.get("provenance", {})), "warnings": more})
-    report = {"query_id": query_id, "query_pipeline_version": "0.1", "query_spec": _query_spec_payload(spec), "context_gate_disabled_reason": "empty_query_context" if not spec.context.facets else None, "context_candidates": list(context_reports.values()), "state_mapping": {"source_seeds": source_seeds, "target_seeds": target_seeds}, "claim_candidates": ranked, "paths": paths, "contradictions_and_alternatives": alternatives, "synthesis_package": {"paths": synthesis_paths, "contradictions_and_alternatives": synthesis_alternatives}, "source_blocks": selected_blocks, "synthesis": synthesis, "answer": answer, "prompt_versions": {"query_parse": stage_prompt_version("query_parse"), "final_synthesis": stage_prompt_version("final_synthesis")}, "models": {"generation": QUERY_PIPELINE["ollama"]["model"], "embedding": QUERY_PIPELINE["embeddings"]}, "state_alias_registry_version": STATE_ALIASES["version"], "effective_parameters": QUERY_PIPELINE, "warnings": list(dict.fromkeys(warnings))}
+    report = {"query_id": query_id, "query_pipeline_version": "0.1", "graph_depth_condition": "full" if max_mechanism_hops is None else f"{max_mechanism_hops}-hop", "max_mechanism_hops": max_mechanism_hops, "query_spec": _query_spec_payload(spec), "context_gate_disabled_reason": "empty_query_context" if not spec.context.facets else None, "context_candidates": list(context_reports.values()), "state_mapping": {"source_seeds": source_seeds, "target_seeds": target_seeds}, "claim_candidates": ranked, "paths": paths, "contradictions_and_alternatives": alternatives, "synthesis_package": {"paths": synthesis_paths, "contradictions_and_alternatives": synthesis_alternatives}, "source_blocks": selected_blocks, "synthesis": synthesis, "answer": answer, "prompt_versions": {"query_parse": stage_prompt_version("query_parse"), "final_synthesis": stage_prompt_version("final_synthesis")}, "models": {"generation": QUERY_PIPELINE["ollama"]["model"], "embedding": QUERY_PIPELINE["embeddings"]}, "state_alias_registry_version": STATE_ALIASES["version"], "effective_parameters": QUERY_PIPELINE, "warnings": list(dict.fromkeys(warnings))}
     write_json(artifact_dir / "query_report.json", report)
     (artifact_dir / "answer.md").write_text(answer, encoding="utf-8")
     stage("artifacts_written", {"query_report": str(artifact_dir / "query_report.json"), "answer": str(artifact_dir / "answer.md")})
     return report
+
+
 

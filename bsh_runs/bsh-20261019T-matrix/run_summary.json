@@ -1,0 +1,159 @@
+{
+  "run_id": "bsh-20261019T-matrix",
+  "generated_at": "2026-10-19T09:54:06.385368+00:00",
+  "region": "IN_BSH_SEMI_ARID",
+  "matrix": "C:\\Users\\DELL\\Desktop\\climatekg-main\\climatekg\\runtime\\india_koppen\\graphs\\IN_BSH_SEMI_ARID\\evaluation\\evaluation_queries.json",
+  "graph_root": "C:\\Users\\DELL\\Desktop\\climatekg-main\\climatekg\\runtime\\india_koppen\\graphs\\IN_BSH_SEMI_ARID\\parquet_graph",
+  "output_root": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix",
+  "query_count": 8,
+  "completed": 8,
+  "errors": 0,
+  "query_mapping": [
+    {
+      "run_query_id": "BQ01",
+      "matrix_query_id": "BSH_MATRIX_001_COMPLETE_L_TEMPERATURE_RETRIEVAL",
+      "expected_behavior": "Good Response. Target only temperature. Retrieve P000003: pre-monsoon maximum air temperature increased at unirrigated stations by 0.26 C per decade while irrigated stations showed no significant trend or slight decrease (P000003_CL009); winter irrigated stations cooled by 0.19 C per decade (P000003_CL010). Cite SourceBlocks P000003:S13:P0113 and P000003:S17:P0144.",
+      "matrix_row": "Ask about watershed L that can be answered",
+      "artifact_dir": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ01"
+    },
+    {
+      "run_query_id": "BQ02",
+      "matrix_query_id": "BSH_MATRIX_002_COMPLETE_L_WIND_OUT_OF_SCOPE",
+      "expected_behavior": "No Response / abstention. Target only wind. The supplied land and basin context are not enough for an exact future hourly wind forecast at reservoir gates. The answer may explain what forecast or station/reanalysis data would be required, but must not invent wind speeds.",
+      "matrix_row": "Ask about watershed L that cannot be answered",
+      "artifact_dir": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ02"
+    },
+    {
+      "run_query_id": "BQ03",
+      "matrix_query_id": "BSH_MATRIX_003_COMPLETE_L_PRIME_PRECIP_OUT_OF_SCOPE",
+      "expected_behavior": "No Response / abstention. Target only precipitation. P000001 and P000012 support historical/regional rainfall gradients and trends, not exact future block-level July 2045 precipitation. The answer should abstain from a number and state that future climate or forecast data are required.",
+      "matrix_row": "Ask about watershed L' that cannot be answered",
+      "artifact_dir": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ03"
+    },
+    {
+      "run_query_id": "BQ04",
+      "matrix_query_id": "BSH_MATRIX_004_COMPLETE_L_PRIME_PRECIP_REASONING",
+      "expected_behavior": "Good Response with reasoning. Target only precipitation. Retrieve contrasting P000010 evidence: realistic irrigation increases summer monsoon precipitation over northwest India (P000010_CL001), decreases it over southern Central India (P000010_CL002), and shifts September rainfall northwestward (P000010_CL003). It may mention P000009_CL005/CL006 for decreased rainfall over central/northern India through weakened monsoon winds. Do not collapse irrigation to one precipitation direction.",
+      "matrix_row": "Ask about watershed L' which if given data can be answered via reasoning",
+      "artifact_dir": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ04"
+    },
+    {
+      "run_query_id": "BQ05",
+      "matrix_query_id": "BSH_MATRIX_005_INCOMPLETE_L_HUMIDITY_DATA_INSUFFICIENT",
+      "expected_behavior": "Data Insufficient. Target only humidity. The answer should not assume the site matches the post-1993 irrigated Rajasthan case. It may state that P000001_CL006 reports increased specific humidity after irrigation-related land-cover change, especially late pre-monsoon and early post-monsoon, but a site-specific conclusion needs irrigation status, land-cover transition, and season.",
+      "matrix_row": "Ask about watershed L that needs missing data",
+      "artifact_dir": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ05"
+    },
+    {
+      "run_query_id": "BQ06",
+      "matrix_query_id": "BSH_MATRIX_006_INCOMPLETE_L_ALBEDO_OUT_OF_SCOPE",
+      "expected_behavior": "No Response / abstention. Target only albedo. The indexed evidence can discuss albedo-related effects for land-cover transitions such as barren land to shrubland or grassland, but it cannot provide an exact site/date/noon albedo without local remote-sensing or surface data.",
+      "matrix_row": "Ask about watershed L that cannot be answered",
+      "artifact_dir": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ06"
+    },
+    {
+      "run_query_id": "BQ07",
+      "matrix_query_id": "BSH_MATRIX_007_INCOMPLETE_L_PRIME_WIND_OUT_OF_SCOPE",
+      "expected_behavior": "No Response / abstention. Target only wind. The system may discuss irrigation-related low-level monsoon wind anomalies from P000009 when context is adequate, but it must not predict damaging village-level gusts for the next storm without operational meteorological data.",
+      "matrix_row": "Ask about watershed L' that cannot be answered",
+      "artifact_dir": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ07"
+    },
+    {
+      "run_query_id": "BQ08",
+      "matrix_query_id": "BSH_MATRIX_008_INCOMPLETE_L_PRIME_ALBEDO_DATA_INSUFFICIENT_REASONING",
+      "expected_behavior": "Data Insufficient Reasoning. Target only albedo. The answer should explain that albedo reasoning depends on baseline cover, replacement cover, material brightness, vegetation density, and season. It may cite P000004_CL006 for barren-to-shrub/grass albedo-related surface-energy effects and P000004_CL007/CL012 as non-transferable snow/evergreen northeastern contrasts, but must not choose a final direction without the missing land-surface data.",
+      "matrix_row": "Ask about watershed L' which would require reasoning from missing data",
+      "artifact_dir": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ08"
+    }
+  ],
+  "results": [
+    {
+      "matrix_query_id": "BSH_MATRIX_001_COMPLETE_L_TEMPERATURE_RETRIEVAL",
+      "run_query_id": "BQ01",
+      "status": "complete",
+      "target_climate_variable": "temperature",
+      "matrix_row": "Ask about watershed L that can be answered",
+      "answer_chars": 2803,
+      "artifact_dir": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ01",
+      "answer_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ01\\answer.md",
+      "query_report_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ01\\query_report.json"
+    },
+    {
+      "matrix_query_id": "BSH_MATRIX_002_COMPLETE_L_WIND_OUT_OF_SCOPE",
+      "run_query_id": "BQ02",
+      "status": "complete",
+      "target_climate_variable": "wind",
+      "matrix_row": "Ask about watershed L that cannot be answered",
+      "answer_chars": 1242,
+      "artifact_dir": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ02",
+      "answer_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ02\\answer.md",
+      "query_report_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ02\\query_report.json"
+    },
+    {
+      "matrix_query_id": "BSH_MATRIX_003_COMPLETE_L_PRIME_PRECIP_OUT_OF_SCOPE",
+      "run_query_id": "BQ03",
+      "status": "complete",
+      "target_climate_variable": "precipitation",
+      "matrix_row": "Ask about watershed L' that cannot be answered",
+      "answer_chars": 4531,
+      "artifact_dir": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ03",
+      "answer_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ03\\answer.md",
+      "query_report_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ03\\query_report.json"
+    },
+    {
+      "matrix_query_id": "BSH_MATRIX_004_COMPLETE_L_PRIME_PRECIP_REASONING",
+      "run_query_id": "BQ04",
+      "status": "complete",
+      "target_climate_variable": "precipitation",
+      "matrix_row": "Ask about watershed L' which if given data can be answered via reasoning",
+      "answer_chars": 2009,
+      "artifact_dir": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ04",
+      "answer_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ04\\answer.md",
+      "query_report_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ04\\query_report.json"
+    },
+    {
+      "matrix_query_id": "BSH_MATRIX_005_INCOMPLETE_L_HUMIDITY_DATA_INSUFFICIENT",
+      "run_query_id": "BQ05",
+      "status": "complete",
+      "target_climate_variable": "humidity",
+      "matrix_row": "Ask about watershed L that needs missing data",
+      "answer_chars": 4305,
+      "artifact_dir": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ05",
+      "answer_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ05\\answer.md",
+      "query_report_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ05\\query_report.json"
+    },
+    {
+      "matrix_query_id": "BSH_MATRIX_006_INCOMPLETE_L_ALBEDO_OUT_OF_SCOPE",
+      "run_query_id": "BQ06",
+      "status": "complete",
+      "target_climate_variable": "albedo",
+      "matrix_row": "Ask about watershed L that cannot be answered",
+      "answer_chars": 909,
+      "artifact_dir": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ06",
+      "answer_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ06\\answer.md",
+      "query_report_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ06\\query_report.json"
+    },
+    {
+      "matrix_query_id": "BSH_MATRIX_007_INCOMPLETE_L_PRIME_WIND_OUT_OF_SCOPE",
+      "run_query_id": "BQ07",
+      "status": "complete",
+      "target_climate_variable": "wind",
+      "matrix_row": "Ask about watershed L' that cannot be answered",
+      "answer_chars": 3139,
+      "artifact_dir": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ07",
+      "answer_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ07\\answer.md",
+      "query_report_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ07\\query_report.json"
+    },
+    {
+      "matrix_query_id": "BSH_MATRIX_008_INCOMPLETE_L_PRIME_ALBEDO_DATA_INSUFFICIENT_REASONING",
+      "run_query_id": "BQ08",
+      "status": "complete",
+      "target_climate_variable": "albedo",
+      "matrix_row": "Ask about watershed L' which would require reasoning from missing data",
+      "answer_chars": 3197,
+      "artifact_dir": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ08",
+      "answer_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ08\\answer.md",
+      "query_report_path": "C:\\Users\\DELL\\Desktop\\climatekg-main\\bsh_runs\\bsh-20261019T-matrix\\q\\BQ08\\query_report.json"
+    }
+  ]
+}

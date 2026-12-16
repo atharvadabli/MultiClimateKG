@@ -1,0 +1,112 @@
+{
+  "model": "qwen3.6:27b",
+  "stream": false,
+  "format": {
+    "$defs": {
+      "SynthesisItem": {
+        "additionalProperties": false,
+        "properties": {
+          "text": {
+            "title": "Text",
+            "type": "string"
+          },
+          "support_claim_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Support Claim Ids",
+            "type": "array"
+          },
+          "support_query_facet_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Support Query Facet Ids",
+            "type": "array"
+          },
+          "kind": {
+            "enum": [
+              "direct_finding",
+              "transfer_inference",
+              "mechanism",
+              "spatial_guidance",
+              "limitation"
+            ],
+            "title": "Kind",
+            "type": "string"
+          }
+        },
+        "required": [
+          "text",
+          "support_claim_ids",
+          "support_query_facet_ids",
+          "kind"
+        ],
+        "title": "SynthesisItem",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "direct_answer": {
+        "items": {
+          "$ref": "#/$defs/SynthesisItem"
+        },
+        "title": "Direct Answer",
+        "type": "array"
+      },
+      "mechanisms": {
+        "items": {
+          "$ref": "#/$defs/SynthesisItem"
+        },
+        "title": "Mechanisms",
+        "type": "array"
+      },
+      "spatial_guidance": {
+        "items": {
+          "$ref": "#/$defs/SynthesisItem"
+        },
+        "title": "Spatial Guidance",
+        "type": "array"
+      },
+      "conditions_and_limitations": {
+        "items": {
+          "$ref": "#/$defs/SynthesisItem"
+        },
+        "title": "Conditions And Limitations",
+        "type": "array"
+      },
+      "contradictory_evidence": {
+        "items": {
+          "$ref": "#/$defs/SynthesisItem"
+        },
+        "title": "Contradictory Evidence",
+        "type": "array"
+      }
+    },
+    "required": [
+      "direct_answer",
+      "mechanisms",
+      "spatial_guidance",
+      "conditions_and_limitations",
+      "contradictory_evidence"
+    ],
+    "title": "SynthesisOutput",
+    "type": "object"
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "TASK\n\nWrite a scientifically careful answer to one land-atmosphere question using only the supplied evidence package.\n\nINPUT\n\nYou will receive:\n- the user's question;\n- a structured version of that question;\n- environmental conditions stated by the user;\n- selected evidence paths. Each path contains one or more scientific relationship records identified by Claim IDs;\n- contradictory or alternative relationship records;\n- source-passage references containing SourceBlock IDs, pages, sections, and block types. The full passages are retained by the application for provenance but are not scientific input to this writing task.\n\nA Claim is one evidence-backed relationship from a source scientific state to an outcome state. A Query Facet is one environmental condition copied from the user's question. A path is an allowed sequence of Claims whose endpoints connect. SourceBlock references identify the passages supporting each Claim.\n\nHOW TO WRITE THE ANSWER\n\n- Base every scientific statement on one or more supplied Claim IDs.\n- Treat each supplied Claim's relationship and description as the complete allowed scientific content.\n- Before returning an item, check every clause against its listed Claims. Remove a clause when those Claims do not directly support it, or place it in a separate item with the Claim that does.\n- Preserve the evidence's exact comparison, range, and qualifier. Evidence for a change from one stated forcing value to another supports only that stated change, not every increase in the forcing.\n- Base every statement about the user's stated environment on one or more supplied Query Facet IDs.\n- Describe a multi-step mechanism only when that exact Claim sequence appears in a supplied path.\n- Distinguish direct paper findings from transfer to the user's setting.\n- State important missing information, contextual mismatch, uncertainty, and contradictory evidence.\n- Treat retrieval and applicability scores as ranking information, not as confidence that a finding is true.\n- Give directional or geographic guidance only when the evidence package explicitly allows spatial translation and supplies the required local geometry or environmental data.\n\nOUTPUT\n\nReturn valid JSON only. The JSON Schema supplied with this request is authoritative.\n\nEvery output field is a list of answer items:\n- `direct_answer`: Statements that directly answer the user's question.\n- `mechanisms`: Supported explanatory steps from supplied paths.\n- `spatial_guidance`: Supported statements about location, direction, distance, edge, patch, source region, or sink region.\n- `conditions_and_limitations`: Applicability conditions, missing information, mismatches, and uncertainty.\n- `contradictory_evidence`: Supported findings that disagree with or materially qualify the main answer.\n\nFor every item in any list, return:\n- `text`: One clear scientific statement or short paragraph.\n- `support_claim_ids`: The smallest set of supplied Claim IDs supporting the statement.\n- `support_query_facet_ids`: Query Facet IDs supporting statements about the user's environment. Use an empty list when the item makes no query-area statement.\n- `kind`: Exactly one of `direct_finding`, `transfer_inference`, `mechanism`, `spatial_guidance`, or `limitation`.\n\nUse empty lists for sections with no supported content. Do not place citation prose inside `text`; the application renders paper and page citations from the returned IDs."
+    },
+    {
+      "role": "user",
+      "content": "USER QUESTION\nI am comparing two irrigation-placement options. What different precipitation responses should be considered for these two land settings?\n\nProvided land characteristics:\n- Option 1 is a northwestern dry-zone command area with heavily irrigated cropland.\n- Option 1 includes groundwater irrigation, paddy cultivation, and high crop-water input.\n- Option 2 is a southern Central India transition-zone cropland setting.\n- The comparison is for monsoon-season irrigation effects.\n- The two options differ in regional placement and irrigated land-management context.\n\nSTRUCTURED QUESTION\n{\"query_id\": \"BQ04\", \"mode\": \"a_to_b\", \"context\": {\"spatial_support\": {\"kind\": \"region\", \"name\": \"northwestern dry-zone command area, southern Central India transition-zone\", \"geometry\": null, \"resolution\": \"unresolved\"}, \"facets\": [{\"id\": \"BQ04_F001\", \"domain\": \"climate\", \"notion\": \"monsoon season timing\", \"description\": \"The comparison is for monsoon-season irrigation effects.\", \"origin\": \"user\", \"source\": null, \"supporting_text_span\": \"monsoon-season\"}, {\"id\": \"BQ04_F002\", \"domain\": \"land_surface\", \"notion\": \"Option 2 land characteristics\", \"description\": \"Southern Central India transition-zone cropland setting.\", \"origin\": \"user\", \"source\": null, \"supporting_text_span\": \"Option 2 is a southern Central India transition-zone cropland setting.\"}, {\"id\": \"BQ04_F003\", \"domain\": \"spatial_configuration\", \"notion\": \"regional placement difference\", \"description\": \"The two options differ in regional placement and irrigated land-management context.\", \"origin\": \"user\", \"source\": null, \"supporting_text_span\": \"differ in regional placement and irrigated land-management context\"}]}, \"source\": {\"concept\": \"irrigation-placement\", \"state\": \"\"}, \"target\": {\"concept\": \"precipitation responses\", \"state\": \"\"}, \"intervention_description\": \"Comparison of Option 1 (northwestern dry-zone command area with heavily irrigated cropland, groundwater irrigation, paddy cultivation, high crop-water input) versus Option 2 (southern Central India transition-zone cropland setting), focusing on monsoon-season irrigation effects and differences in regional placement and irrigated land-management context.\", \"user_question\": \"I am comparing two irrigation-placement options. What different precipitation responses should be considered for these two land settings?\\n\\nProvided land characteristics:\\n- Option 1 is a northwestern dry-zone command area with heavily irrigated cropland.\\n- Option 1 includes groundwater irrigation, paddy cultivation, and high crop-water input.\\n- Option 2 is a southern Central India transition-zone cropland setting.\\n- The comparison is for monsoon-season irrigation effects.\\n- The two options differ in regional placement and irrigated land-management context.\", \"ambiguities\": []}\n\nUSER-STATED ENVIRONMENTAL CONDITIONS\n{\"spatial_support\": {\"kind\": \"region\", \"name\": \"northwestern dry-zone command area, southern Central India transition-zone\", \"geometry\": null, \"resolution\": \"unresolved\"}, \"facets\": [{\"id\": \"BQ04_F001\", \"domain\": \"climate\", \"notion\": \"monsoon season timing\", \"description\": \"The comparison is for monsoon-season irrigation effects.\", \"origin\": \"user\", \"source\": null, \"supporting_text_span\": \"monsoon-season\"}, {\"id\": \"BQ04_F002\", \"domain\": \"land_surface\", \"notion\": \"Option 2 land characteristics\", \"description\": \"Southern Central India transition-zone cropland setting.\", \"origin\": \"user\", \"source\": null, \"supporting_text_span\": \"Option 2 is a southern Central India transition-zone cropland setting.\"}, {\"id\": \"BQ04_F003\", \"domain\": \"spatial_configuration\", \"notion\": \"regional placement difference\", \"description\": \"The two options differ in regional placement and irrigated land-management context.\", \"origin\": \"user\", \"source\": null, \"supporting_text_span\": \"differ in regional placement and irrigated land-management context\"}]}\n\nSELECTED EVIDENCE PATHS AND CLAIMS\n[]\n\nCONTRADICTORY OR ALTERNATIVE EVIDENCE\n[]\n\nSOURCE PASSAGE REFERENCES FOR PROVENANCE\n{}\n"
+    }
+  ],
+  "options": {
+    "temperature": 0.0,
+    "num_ctx": 32768
+  },
+  "think": "low"
+}

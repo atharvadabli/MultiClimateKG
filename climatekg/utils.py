@@ -1,8 +1,9 @@
-from __future__ import annotations
+﻿from __future__ import annotations
 
 import hashlib
 import json
 import math
+import time
 import re
 import unicodedata
 from pathlib import Path
@@ -35,10 +36,16 @@ def sha256_file(path: Path) -> str:
 
 
 def write_json(path: Path, value: Any) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(value, indent=2, ensure_ascii=False), encoding="utf-8")
-
-
+    payload = json.dumps(value, indent=2, ensure_ascii=False)
+    for attempt in range(3):
+        path.parent.mkdir(parents=True, exist_ok=True)
+        try:
+            path.write_text(payload, encoding="utf-8")
+            return
+        except FileNotFoundError:
+            if attempt == 2:
+                raise
+            time.sleep(0.05 * (attempt + 1))
 def read_json(path: Path) -> Any:
     return json.loads(path.read_text(encoding="utf-8"))
 
@@ -55,4 +62,5 @@ def cosine(left: list[float], right: list[float]) -> float:
 def l2_normalize(vector: list[float]) -> list[float]:
     norm = math.sqrt(sum(x * x for x in vector))
     return [x / norm for x in vector] if norm else vector
+
 

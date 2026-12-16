@@ -1,0 +1,13 @@
+{"kind":"deck","id":"pr/dr6yg1","name":"Deck"}
+{"kind":"layout","id":"ly/wbm5kbuh","editable":false,"name":"Master","type":"master"}
+{"kind":"layout","id":"ly/3mx8zmto","editable":false,"name":"Title Slide","type":"title","placeholders":[{"name":"title","type":"title"},{"name":"subtitle","type":"subtitle"}]}
+{"kind":"layout","id":"ly/j69cfuxs","editable":false,"name":"Section Header","type":"sectionHeader","placeholders":[{"name":"title","type":"title"}]}
+{"kind":"layout","id":"ly/wfyl87al","editable":false,"name":"Title and Body","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"}]}
+{"kind":"layout","id":"ly/gbyh83yp","editable":false,"name":"Title and Two Column","type":"twoColTx","placeholders":[{"name":"title","type":"title"},{"name":"Left column","type":"body"},{"name":"Right column","type":"body"}]}
+{"kind":"layout","id":"ly/e5sj694f","editable":false,"name":"Title and One Column","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"}]}
+{"kind":"layout","id":"ly/14rmd4bm","editable":false,"name":"Blank","type":"blank"}
+{"kind":"slide","id":"sl/dkxj38","slideIndex":0,"layout":{"id":"ly/14rmd4bm","name":"Blank"},"title":"ClimateKG terms in one irrigation study","textShapes":2,"backgroundColor":"rgba(255,255,255,1)"}
+{"kind":"textbox","id":"sh/yh0j6p0f","slideIndex":0,"position":{"left":42,"top":18,"width":1200,"height":56},"name":"Title","text":"ClimateKG terms in one irrigation study","geometry":"rect","lineWidth":0,"style":{"fontSize":42,"typeface":"Arial","color":"#102E3C","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/lkr2hkj6","slideIndex":0,"position":{"left":44,"top":73,"width":1200,"height":35},"name":"Subtitle","text":"How do the concept and the state fit together in one State node?","geometry":"rect","lineWidth":0,"style":{"fontSize":24,"typeface":"Arial","color":"#006A61","alignment":"left"}}
+{"kind":"table","id":"tb/h87u9oru","slideIndex":0,"position":{"left":42,"top":116,"width":1196,"height":546},"name":"","rows":13,"cols":3,"preview":"Term | What it means | Example from Rajasthan, India"}
+{"kind":"notes","id":"nt/dkxj38","slideIndex":0,"text":"Notes\nThe lowercase state is a field. A State node holds that field together with its concept. The two fields are not separate nodes.\nThe study compares 1972–73 with 2006–07. The Claim records the authors’ interpretation. A longer path would need other findings under compatible conditions.\n\n\nSources\nclimatekg/runtime/india_koppen/graphs/IN_BSH_SEMI_ARID/data/P000001/final/final_paper.json under P000001_CL001 and P000001_T001\nclimatekg/models.py and climatekg/parquet_graph.py"}

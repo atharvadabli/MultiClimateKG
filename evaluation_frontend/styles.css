@@ -1,4 +1,4 @@
-﻿:root {
+:root {
   --bg: #f6f7f9;
   --surface: #ffffff;
   --surface-2: #eef2f5;
@@ -284,3 +284,5 @@ button, .danger {
   .pair-grid { grid-template-columns: 1fr; }
   .check { grid-template-columns: 1fr; }
 }
+
+.answer.missing{background:#fff3ea;border-color:#f0c6aa;color:#81401f}

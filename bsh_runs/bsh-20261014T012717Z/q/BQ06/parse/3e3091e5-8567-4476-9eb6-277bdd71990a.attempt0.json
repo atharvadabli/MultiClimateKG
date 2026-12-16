@@ -1,0 +1,17 @@
+{
+  "model": "qwen3.6:27b",
+  "created_at": "2026-10-14T01:37:38.1002444Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \"source\": null,\n  \"target\": {\n    \"concept\": \"surface albedo\",\n    \"state\": \"\",\n    \"supporting_text_span\": \"exact surface albedo\"\n  },\n  \"intervention_description\": null,\n  \"explicit_context_facets\": [\n    {\n      \"domain\": \"climate\",\n      \"notion\": \"dry climate\",\n      \"description\": \"The landscape is described as dry.\",\n      \"supporting_text_span\": \"dry\"\n    }\n  ],\n  \"spatial_reference\": {\n    \"text\": \"western India\",\n    \"kind_hint\": \"region\"\n  },\n  \"global_requested\": false,\n  \"ambiguities\": [\n    \"The user asks for the 'exact' albedo of a site with unknown baseline surface characteristics (barren, desert, scrub, etc.), making a specific value impossible to determine without further specification.\",\n    \"The term 'restoration' implies an intervention, but no specific source state or target restoration type is defined, only that the user is 'considering' it.\"\n  ]\n}"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 9478822800,
+  "load_duration": 8557500,
+  "prompt_eval_count": 932,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 1077687000,
+  "eval_count": 244,
+  "eval_duration": 8181306000
+}
