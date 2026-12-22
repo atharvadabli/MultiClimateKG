@@ -30,3 +30,7 @@ The [atmospheric answer](BSH/air_temperature_and_monsoon/answers/winter_stations
 ## Full graph failure
 
 The [complete graph answer](BSH/all_papers/answers/winter_stations.md) declined even though P000003_CL010 ranked third among 156 candidates and appeared in the returned paths. Its ID is absent from the synthesis package, selected source blocks and synthesis request. On the surface graph it ranked second with the same R_claim score (0.59744) and reached synthesis. Inspect path selection and evidence packaging before seeking more publications for this question. This trace identifies where evidence disappeared, without assigning a cause to a particular threshold.
+
+### Where the evidence was lost
+
+The [per-Claim trace](claim_trace.csv) locates the winter station Claim in returned path 19 of 20 for the complete graph and path 8 of 20 for the surface subset. Both reports record a synthesis limit of 16 paths and 16 packaged paths. The full graph therefore excludes path 19 during evidence selection. The pipeline did not recover the Claim as an alternative. Changing the scientific pipeline or tuning this limit on the benchmark is outside this evaluation.

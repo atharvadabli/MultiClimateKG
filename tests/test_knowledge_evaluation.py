@@ -7,6 +7,19 @@ from knowledge_evaluation.references import coverage, references
 
 
 class TestEvaluation(unittest.TestCase):
+    def test_retrieved_claim_lost_before_synthesis(self):
+        from knowledge_evaluation.results import trace
+        report = {
+            "claim_candidates": [{"claim_id":"a"},{"claim_id":"b"}],
+            "paths": [{"claim_ids":["a"]},{"claim_ids":["b"]}],
+            "synthesis_package": {"paths":[{"claim_ids":["a"]}]},
+            "source_blocks": {"a":["passage"]},
+            "synthesis": {"items":[{"support_claim_ids":["a"]}]},
+        }
+        self.assertEqual(trace(report,"b"),[2,[2],False,False,False])
+        self.assertEqual(trace(report,"a"),[1,[1],True,True,True])
+        self.assertEqual(trace(report,"missing"),[None,[],False,False,False])
+
     def test_partitions(self):
         for region in GROUPS:
             plan = groups(region)

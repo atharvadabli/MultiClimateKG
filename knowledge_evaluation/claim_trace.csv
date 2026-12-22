@@ -1,0 +1,4 @@
+region,graph,id,requirement,claim,rank,returned_path_positions,in_synthesis_paths,has_selected_passages,in_synthesis_items
+BSH,air_temperature_and_monsoon,winter_stations,1,P000003_CL010,,[],False,False,False
+BSH,all_papers,winter_stations,1,P000003_CL010,3,[19],False,False,False
+BSH,surface_water_energy_and_vegetation,winter_stations,1,P000003_CL010,2,[8],True,True,True
