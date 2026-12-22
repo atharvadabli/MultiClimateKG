@@ -1,0 +1,25 @@
+﻿region,local_id,extracted_title,extracted_doi,block_text_sha256,claims
+BSH,P000001,# Journal of Arid Environments,,579f8ead74035108188c6a44846645034b7c2213ea6466b493ad161573cefbd1,9
+BSH,P000002,# LAND-ATMOSPHERE INTERACTIONS AT A SEMI-ARID REGIONS IN THE DECCAN PLATEAU,,bc4465a65b521dbc2aeeed3394f861e4d954577442fc8e5741991c8f466f96e0,2
+BSH,P000003,"# Impacts of irrigation and anthropogenic aerosols on the water balance, heat fluxes, and surface temperature in a river basin",10.1029/2008WR006847,29516f8fae1ed6fea266aad777564afceceeb4c5d62d9f5afc0f0beb28251cf7,15
+BSH,P000004,# Quantifying Temperature and Precipitation Change Caused by Land Cover Change: A Case Study of India Using the WRF Model,10.3389/fenvs.2021.766328,b56cde465b3733d12404d716bf49211ccaab3a5adae55bc10c6096683a4d29eb,12
+BSH,P000005,# Global and Planetary Change,,c25f925cf4492328f0799cd22c909b641de917973994996d9a0467a54e758cd7,17
+BSH,P000006,## Changes in moisture and energy fluxes due to agricultural land use and irrigation in the Indian Monsoon Belt,10.1029/2006GL026550,1ff631345a45fc0273cfdaf2df519e2d6d7c76613b307c3fe6c583825566b807,17
+BSH,P000007,# JGR Atmospheres,10.1029/2018JD029132,474fb17f02163231ee83eab991935a2b1c3d36471b9417c6ffe6aaf9bbee74e6,10
+BSH,P000008,# Land Use Land Cover as a Potential Driver of Surface Air Temperature Change Over India,10.1002/met.70061,6334a5bb4c5a3775201f195b64e5c2d019624db44667f2993ffe70a03759c5da,12
+BSH,P000009,# Irrigation-Induced Land–Atmosphere Feedbacks and Their Impacts on Indian Summer Monsoon<sup>©</sup>,10.1175/JCLI-D-17-0762.s1,6dbb15a3402590b577014123a7d7b2f4e5441f2fcb0239989c23c612c91294aa,18
+BSH,P000010,Geophysical Research Letters,10.1029/2019GL083875,8004eb53e3d175bb37d01cea93641370a81a1f151b68fd46d9ebdd00738d6184,14
+BSH,P000011,# Greening of human-dominated ecosystems in India,10.1038/s43247-023-01078-9,4d0a375b0a94258831029d2acec1802089c2c0786bfc53abf8b195449aaf8c86,15
+BSH,P000012,# Spatiotemporal Responses of Vegetation to Hydroclimatic Factors over Arid and Semi-arid Climate,10.3390/su152115191,2b2f1671d7c52017fbb510e46c3b793600ddea8d1a4b7d08730be10ba71f8a30,16
+CWA,P000001,## Impacts of the agricultural Green Revolution-induced land use changes on air temperatures in India,10.1029/2007JD008834,54d66633979c0d97e08ced2ae6bfc955f69c471de761e8994482dd818063d157,16
+CWA,P000002,# Limited influence of irrigation on pre-monsoon heat stress in the Indo-Gangetic Plain,10.1038/s41467-022-31962-5,7cab9fecf5f8da0fad26f729ed56e0c0b19dbc5e88ce9ea7d9925eedcc2679a5,8
+CWA,P000003,# Moist heat stress extremes in India enhanced by irrigation,,6b72f884a072c8ab7d3b49843727713adc4d36347aad7aeb8298d1a2d41d4191,17
+CWA,P000004,# A case-study of land–atmosphere coupling during monsoon onset in northern India,,2043e907ec2a29814a929836f0f9902363b1d029e06f5da73acec4a28e6d6133,22
+CWA,P000005,# Global and Planetary Change,,c25f925cf4492328f0799cd22c909b641de917973994996d9a0467a54e758cd7,18
+CWA,P000006,## Changes in moisture and energy fluxes due to agricultural land use and irrigation in the Indian Monsoon Belt,10.1029/2006GL026550,1ff631345a45fc0273cfdaf2df519e2d6d7c76613b307c3fe6c583825566b807,17
+CWA,P000007,# JGR Atmospheres,10.1029/2018JD029132,474fb17f02163231ee83eab991935a2b1c3d36471b9417c6ffe6aaf9bbee74e6,3
+CWA,P000008,# Irrigation-Induced Land–Atmosphere Feedbacks and Their Impacts on Indian Summer Monsoon<sup>©</sup>,10.1175/JCLI-D-17-0762.s1,cd1b14564c95b884b73da4bf0f251b84f0b687c12aa46535f93264cc29f3bcc9,17
+CWA,P000009,Geophysical Research Letters,10.1029/2019GL083875,8004eb53e3d175bb37d01cea93641370a81a1f151b68fd46d9ebdd00738d6184,17
+CWA,P000010,River interlinking alters land-atmosphere feedback and changes the Indian summer monsoon,10.1038/s41467-023-41668-x,e72d488420473cf48a20ef16fde5d94d3b28757e01a65584f1f98cc80503e60f,13
+CWA,P000011,# Physics and Chemistry of the Earth,,209036edd95b3e7b048a971553a608ec5ca99cca78290ec73b6f8818e315603b,14
+CWA,P000012,SCIENTIFIC REPORTS,,fdc4da12f383e864ca6b27bd120d6513ad3d7acbf47e47cf8bb1176f0d1c74df,6
