@@ -1,0 +1,4 @@
+region,graph,id,ranked_count,paths,reference_in_candidates,reference_in_synthesis,synthesis_claims,answer_file
+BSH,air_temperature_and_monsoon,winter_stations,73,20,none,none,,BSH/air_temperature_and_monsoon/answers/winter_stations.md
+BSH,all_papers,winter_stations,156,20,full,none,,BSH/all_papers/answers/winter_stations.md
+BSH,surface_water_energy_and_vegetation,winter_stations,84,20,full,full,P000003_CL010 P000003_CL013 P000003_CL014 P000003_CL015,BSH/surface_water_energy_and_vegetation/answers/winter_stations.md

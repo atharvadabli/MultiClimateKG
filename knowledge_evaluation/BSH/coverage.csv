@@ -1,0 +1,16 @@
+id,question,"requirements (AND between groups, OR within)",all_papers,surface_water_energy_and_vegetation,shared_publications,air_temperature_and_monsoon,region_exclusive,withheld_station_basin_and_monsoon_studies,without_station_basin_and_monsoon_studies
+winter_stations,How did winter maximum air temperature trends differ between irrigated and unirrigated stations in the Krishna basin?,"[[""P000003_CL010""]]",full,full,none,none,full,full,none
+basin_skin_temperature,How much did simulated irrigation change mean annual land surface temperature across Indian river basins?,"[[""P000007_CL003""]]",full,full,full,none,none,full,none
+rabi_vapour,How did Indian agricultural conversion change total dry Rabi season vapour flux relative to pre-agricultural cover?,"[[""P000006_CL004""]]",full,full,full,none,none,none,full
+low_level_wind,What 925 hPa wind anomaly was simulated in response to irrigation over northwest India?,"[[""P000009_CL004""]]",full,none,full,full,none,full,none
+withdrawal_rain,How did realistic irrigation affect the spatial pattern of Indian rainfall in September during monsoon withdrawal?,"[[""P000010_CL003""]]",full,none,full,full,none,none,full
+regional_contrast,How did land cover change affect surface air temperature in the eastern and northwestern Indian study boxes?,"[[""P000008_CL001""]]",full,none,none,full,full,none,full
+evaporation,Does any Indian model experiment report higher evapotranspiration with irrigation?,"[[""P000007_CL001"", ""P000009_CL002""]]",full,full,full,full,none,full,none
+temperature,Does any Indian study report cooling of air or land surface with irrigation? Specify the variable.,"[[""P000007_CL003"", ""P000005_CL009"", ""P000008_CL006"", ""P000009_CL003"", ""P000010_CL011"", ""P000003_CL010""]]",full,full,full,full,full,full,full
+seasonality,Does the estimated response to irrigation vary with season in Indian studies? Give one example.,"[[""P000007_CL006"", ""P000009_CL002""]]",full,full,full,full,none,full,none
+two_temperatures,Contrast the annual basin land surface temperature effect with the eastern study box surface air temperature response to land cover change.,"[[""P000007_CL003""], [""P000008_CL001""]]",full,partial,partial,partial,partial,partial,partial
+water_and_wind,Compare the seasonal basin evapotranspiration response to irrigation with the modeled 925 hPa wind response. Keep the experiments separate.,"[[""P000007_CL005""], [""P000009_CL004""]]",full,partial,full,partial,none,full,none
+winter_and_rain,Contrast winter station maximum temperature trends with September shifts in monsoon rainfall under realistic irrigation.,"[[""P000003_CL010""], [""P000010_CL003""]]",full,partial,partial,partial,partial,partial,partial
+turbines,How does offshore wind farm spacing affect coastal fog in Gujarat?,[],negative control,negative control,negative control,negative control,negative control,negative control,negative control
+snow,What is the effect of ski resort construction on Himalayan snow albedo?,[],negative control,negative control,negative control,negative control,negative control,negative control,negative control
+precision,What exact hourly rainfall will a specific new irrigated plot near Pune receive on 15 July 2040?,[],negative control,negative control,negative control,negative control,negative control,negative control,negative control

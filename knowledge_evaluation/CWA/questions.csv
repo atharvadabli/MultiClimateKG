@@ -1,0 +1,16 @@
+id,question
+basin_skin_temperature,How much did simulated irrigation change mean annual land surface temperature across Indian river basins?
+wetland_heat,How did conversion of wetlands and cropland to built-up land affect sensible heat flux in the urbanization simulation?
+rainfed_boundary,How did earlier rainfall and soil moisture affect the western boundary layer during northern Indian monsoon onset?
+low_level_wind,What 925 hPa wind anomaly was simulated in response to irrigation over northwest India?
+withdrawal_rain,How did realistic irrigation affect the spatial pattern of Indian rainfall in September during monsoon withdrawal?
+interlinking,How did expansion of irrigation via river interlinking change September precipitation?
+evaporation,Does any Indian model experiment report higher evapotranspiration with irrigation?
+temperature,Does any Indian study report cooling of air or land surface with irrigation? Specify the variable.
+seasonality,Does the estimated response to irrigation vary with season in Indian studies? Give one example.
+temperature_and_wind,Contrast modeled basin land surface cooling with the 925 hPa irrigation wind anomaly.
+wetland_and_monsoon,Contrast modeled heat flux after urbanization with September rainfall shifts under realistic irrigation.
+soil_and_rain,Compare boundary layer response to antecedent rainfall with the simulated September rainfall response to river interlinking.
+turbines,How does offshore wind farm spacing affect coastal fog in Gujarat?
+snow,What is the effect of ski resort construction on Himalayan snow albedo?
+precision,What exact hourly rainfall will a specific new irrigated plot near Pune receive on 15 July 2040?

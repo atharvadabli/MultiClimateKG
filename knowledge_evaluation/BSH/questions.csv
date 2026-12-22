@@ -1,0 +1,16 @@
+id,question
+winter_stations,How did winter maximum air temperature trends differ between irrigated and unirrigated stations in the Krishna basin?
+basin_skin_temperature,How much did simulated irrigation change mean annual land surface temperature across Indian river basins?
+rabi_vapour,How did Indian agricultural conversion change total dry Rabi season vapour flux relative to pre-agricultural cover?
+low_level_wind,What 925 hPa wind anomaly was simulated in response to irrigation over northwest India?
+withdrawal_rain,How did realistic irrigation affect the spatial pattern of Indian rainfall in September during monsoon withdrawal?
+regional_contrast,How did land cover change affect surface air temperature in the eastern and northwestern Indian study boxes?
+evaporation,Does any Indian model experiment report higher evapotranspiration with irrigation?
+temperature,Does any Indian study report cooling of air or land surface with irrigation? Specify the variable.
+seasonality,Does the estimated response to irrigation vary with season in Indian studies? Give one example.
+two_temperatures,Contrast the annual basin land surface temperature effect with the eastern study box surface air temperature response to land cover change.
+water_and_wind,Compare the seasonal basin evapotranspiration response to irrigation with the modeled 925 hPa wind response. Keep the experiments separate.
+winter_and_rain,Contrast winter station maximum temperature trends with September shifts in monsoon rainfall under realistic irrigation.
+turbines,How does offshore wind farm spacing affect coastal fog in Gujarat?
+snow,What is the effect of ski resort construction on Himalayan snow albedo?
+precision,What exact hourly rainfall will a specific new irrigated plot near Pune receive on 15 July 2040?

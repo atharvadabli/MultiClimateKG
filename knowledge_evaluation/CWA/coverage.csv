@@ -1,0 +1,16 @@
+id,question,"requirements (AND between groups, OR within)",all_papers,surface_water_energy_and_vegetation,shared_publications,air_temperature_and_monsoon,region_exclusive
+basin_skin_temperature,How much did simulated irrigation change mean annual land surface temperature across Indian river basins?,"[[""P000007_CL003""]]",full,full,full,none,none
+wetland_heat,How did conversion of wetlands and cropland to built-up land affect sensible heat flux in the urbanization simulation?,"[[""P000011_CL002""]]",full,full,none,none,full
+rainfed_boundary,How did earlier rainfall and soil moisture affect the western boundary layer during northern Indian monsoon onset?,"[[""P000004_CL001""]]",full,full,none,none,full
+low_level_wind,What 925 hPa wind anomaly was simulated in response to irrigation over northwest India?,"[[""P000008_CL005""]]",full,none,full,full,none
+withdrawal_rain,How did realistic irrigation affect the spatial pattern of Indian rainfall in September during monsoon withdrawal?,"[[""P000009_CL003""]]",full,none,full,full,none
+interlinking,How did expansion of irrigation via river interlinking change September precipitation?,"[[""P000010_CL001""]]",full,none,none,full,full
+evaporation,Does any Indian model experiment report higher evapotranspiration with irrigation?,"[[""P000007_CL001"", ""P000008_CL002""]]",full,full,full,full,none
+temperature,Does any Indian study report cooling of air or land surface with irrigation? Specify the variable.,"[[""P000007_CL003"", ""P000008_CL003"", ""P000005_CL009"", ""P000002_CL002"", ""P000003_CL009"", ""P000003_CL010"", ""P000009_CL014""]]",full,full,full,full,full
+seasonality,Does the estimated response to irrigation vary with season in Indian studies? Give one example.,"[[""P000007_CL003"", ""P000008_CL002""]]",full,full,full,full,none
+temperature_and_wind,Contrast modeled basin land surface cooling with the 925 hPa irrigation wind anomaly.,"[[""P000007_CL003""], [""P000008_CL005""]]",full,partial,full,partial,none
+wetland_and_monsoon,Contrast modeled heat flux after urbanization with September rainfall shifts under realistic irrigation.,"[[""P000011_CL002""], [""P000009_CL003""]]",full,partial,partial,partial,partial
+soil_and_rain,Compare boundary layer response to antecedent rainfall with the simulated September rainfall response to river interlinking.,"[[""P000004_CL001""], [""P000010_CL001""]]",full,partial,none,partial,full
+turbines,How does offshore wind farm spacing affect coastal fog in Gujarat?,[],negative control,negative control,negative control,negative control,negative control
+snow,What is the effect of ski resort construction on Himalayan snow albedo?,[],negative control,negative control,negative control,negative control,negative control
+precision,What exact hourly rainfall will a specific new irrigated plot near Pune receive on 15 July 2040?,[],negative control,negative control,negative control,negative control,negative control

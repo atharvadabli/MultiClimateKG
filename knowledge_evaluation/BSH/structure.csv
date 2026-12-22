@@ -1,0 +1,8 @@
+graph,papers,claims,distinct_node_ids,edges,node_types,edge_types
+all_papers,12,157,2733,3933,7,11
+surface_water_energy_and_vegetation,7,84,1637,2386,7,11
+shared_publications,5,76,999,1475,7,11
+air_temperature_and_monsoon,5,73,1099,1547,7,10
+region_exclusive,7,81,1736,2458,7,11
+withheld_station_basin_and_monsoon_studies,3,43,804,1164,7,11
+without_station_basin_and_monsoon_studies,9,114,1932,2769,7,11

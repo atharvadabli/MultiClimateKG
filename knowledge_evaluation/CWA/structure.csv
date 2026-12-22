@@ -1,0 +1,6 @@
+graph,papers,claims,distinct_node_ids,edges,node_types,edge_types
+all_papers,12,168,2653,4050,7,11
+surface_water_energy_and_vegetation,6,80,1330,1983,7,11
+shared_publications,5,72,989,1453,7,11
+air_temperature_and_monsoon,6,88,1329,2067,7,11
+region_exclusive,7,96,1671,2597,7,11
