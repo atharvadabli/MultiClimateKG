@@ -1,0 +1,17 @@
+# Water and wind
+
+Generated answer, pending scientific verification.
+
+Irrigation implementation increases seasonal basin evapotranspiration, with vapor fluxes rising nearly 250% from the wet Kharif season to the dry Rabi season. Groundwater-based irrigation contributes a larger proportion of total vapor fluxes during the dry Rabi season (35%) compared to the wet Kharif season (14%). Evapotranspiration magnitudes are relatively lower in summer Kharif than in winter Rabi, where latent heat flux peaks at approximately 275 W m⁻². Annual basin-scale evaporation increases by roughly 166 mm (28%) relative to pre-irrigation baselines. [## Changes in moisture and energy fluxes due to agricultural land use and irrigation in the Indian Monsoon Belt (2006), pp. 3, Claim P000006_CL009; ## Changes in moisture and energy fluxes due to agricultural land use and irrigation in the Indian Monsoon Belt (2006), pp. 3, Claim P000006_CL010; ## Changes in moisture and energy fluxes due to agricultural land use and irrigation in the Indian Monsoon Belt (2006), pp. 4, Claim P000006_CL014; # Impacts of irrigation and anthropogenic aerosols on the water balance, heat fluxes, and surface temperature in a river basin (2007), pp. 8,9, Claim P000003_CL002; # Impacts of irrigation and anthropogenic aerosols on the water balance, heat fluxes, and surface temperature in a river basin (2007), pp. 1, Claim P000003_CL014]
+
+The supplied evidence package does not contain any claims or data regarding the modeled 925 hPa wind response to irrigation. Consequently, a direct comparison between the seasonal evapotranspiration response and the 925 hPa wind response cannot be made from the provided sources. [User-stated conditions: water_and_wind_F003]
+
+Irrigation shifts surface energy partitioning toward latent heat, increasing latent heat flux by approximately 12.9 W m⁻² (28%) while decreasing sensible heat flux by roughly 12.7 W m⁻² or at a decadal rate of 3.4 to 5.0 W m⁻² per decade during rapid expansion phases. [# Impacts of irrigation and anthropogenic aerosols on the water balance, heat fluxes, and surface temperature in a river basin (2007), pp. 1,9, Claim P000003_CL003; # Impacts of irrigation and anthropogenic aerosols on the water balance, heat fluxes, and surface temperature in a river basin (2007), pp. 1,9, Claim P000003_CL004; # Impacts of irrigation and anthropogenic aerosols on the water balance, heat fluxes, and surface temperature in a river basin (2007), pp. 1,10, Claim P000003_CL013]
+
+During summer, irrigation-driven evapotranspiration modifies the Bowen ratio and alters land-atmosphere coupling by increasing convectively available potential energy. In winter, irrigation-induced vapor flux increases produce substantial atmospheric moisture impacts within the shallower planetary boundary layer. [## Changes in moisture and energy fluxes due to agricultural land use and irrigation in the Indian Monsoon Belt (2006), pp. 4, Claim P000006_CL016; ## Changes in moisture and energy fluxes due to agricultural land use and irrigation in the Indian Monsoon Belt (2006), pp. 4, Claim P000006_CL017]
+
+Spatial transfer is not allowed for these claims due to insufficient query spatial data; the findings originate from specific regional studies and may not apply to other basins without local environmental data. Applicability and retrieval scores in the evidence package serve only as ranking information and do not indicate confidence in the findings.
+
+## Pipeline warnings
+
+None
